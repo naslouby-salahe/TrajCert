@@ -1,0 +1,22 @@
+\section{Implications for monitoring}\label{sec:end}
+A useful design starts with the decision that will be taken. Fix the population and deadline, the largest tolerable risk $\beta$, and the tolerable probability of ever issuing a false certificate $\delta$. Identify the finest recording scheme for which a dependence assumption can be defended. A later deadline may reduce missingness while delaying action. More bands at the same deadline preserve the cohort and change the observable information. These are distinct interventions.
+
+\subsection{Choosing a defensible range}
+One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort. For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is
+\[
+ \tau+h(rq+cv)-rh(q)-ch(v).
+\]
+For an interval of plausible rates the larger endpoint cost covers the entire interval by convexity. This translates a subject-matter judgment into nats. It can also admit rates on the opposite side of $q$, so an analyst with credible directional information may prefer to retain that restriction explicitly. Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.
+
+Report the floor and safety frontier alongside the chosen range. If the range crosses the frontier, the conclusion depends on how much hidden selection is credible. If the range lies below the floor, reconsider the model. A cap of $\log 2$ nats always permits the unrestricted interval because a binary label carries at most this much entropy. The retrospective replay shows the opposite danger of setting the cap at the smallest compatible value. That choice silently equates the risks of unresolved and resolved cases. Observed frequencies alone cannot validate it.
+
+\subsection{Choosing a partition}
+When the decision window is narrow, collecting more mature cases can be more valuable than recording finer time bands. A practical comparison uses historical data to estimate the timing contrast, checks whether the budget range intersects the decision window, and reserves new observations for monitoring. At a fixed information cap, little is gained from splitting a band whose subgroups have similar resolved risks. With strong contrast, a few broad bands can capture enough information for a decision while leaving fewer probabilities to estimate.
+
+Drift can break the guarantee in two ways. If observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Even with stable observed frequencies, a change in the hidden harm rate can move the true risk outside the assumed interval. A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. Such follow-up would directly inform the sensitivity range that matters most for a decision.
+
+\subsection{Conclusion}
+For binary risk, the observable timing contrast is exactly the increase in the minimum information required by every candidate completion. The safety frontier translates that increase into a range of decisions. In the strong-contrast experiment, two bands sufficed to certify a target beyond the reach of endpoint data. The matched control showed the cost of estimating extra probabilities when the contrast vanishes. The guarantee requires a stable observation law, a valid dependence cap and conservative numerical bounds. The simulations isolate the timing mechanism. The retrospective replay shows how the minimum compatible budget can miss cohort risk, a reason to validate assumptions through follow-up. Timing is most useful when its observable contrast moves the safety frontier far enough to absorb sampling uncertainty.
+
+\section*{Code and data availability}
+The study code, synthetic specifications and aggregate results are available in the \href{https://github.com/naslouby-salahe/TrajCert/tree/873c0dec9001d7e56dd3d151ca776d7ca84739a1}{TrajCert repository at revision \texttt{873c0de}}. The external data are distributed separately through Zenodo~\cite{Wakili2025}.

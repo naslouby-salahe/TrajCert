@@ -1,0 +1,86 @@
+\section{Study design and numerical diagnostics}\label{sec:diagnostics}
+
+\subsection{Population and stream designs}
+
+Table~\ref{tab:laws} specifies the generating laws. The first six form the decision grid. Their parameters span weak and strong selection while keeping harm relatively rare. The slopes determine relative band probabilities, so multiplying the time unit by a constant has no effect on the designs. Pairing the first two and the next two isolates timing under equal and unequal resolution probabilities. The last two grid laws stress the amount of missing mass and the prevalence of harm. The risk thresholds were $.03,.05,.06,.07,.08,.10$. The information budgets were $0,.0025,.005,.01,.02,.03,.05,.075,.10,.15,.20,.30,.40,.50$ and $\log 2$, covering independence through an unrestricted binary outcome.
+
+\begin{table}[htbp]
+\caption{Parameters for the synthetic populations. The two slopes apply to resolved outcomes. The last four laws extend the numerical and comparator checks.}\label{tab:laws}
+\centering
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Law & $\theta$ & $q_1$ & $q_0$ & $\lambda_1$ & $\lambda_0$\\
+\midrule
+Independent & .05 & .10 & .10 & 0 & 0\\
+Timing alone & .05 & .10 & .10 & .45 & $-.15$\\
+Terminal selection & .05 & .30 & .05 & 0 & 0\\
+Late harm & .05 & .30 & .05 & .45 & $-.15$\\
+High unresolvedness & .05 & .70 & .40 & .35 & $-.10$\\
+Low prevalence & .01 & .30 & .05 & .45 & $-.15$\\
+\midrule
+Strong contrast & .02 & .30 & .20 & 1.50 & $-.60$\\
+Matched control & .02 & .30 & .20 & 0 & 0\\
+Near degeneracy & .01 & .90 & .01 & .80 & $-.80$\\
+Intrinsic failure & .15 & .10 & .10 & 0 & 0\\
+\midrule
+Early harm & .05 & .05 & .30 & $-.45$ & .15\\
+High prevalence & .20 & .30 & .05 & .45 & $-.15$\\
+Equal endpoints, flat & .05 & .20 & .10 & 0 & 0\\
+Equal endpoints, tilted & .05 & .20 & .10 & .60 & $-.20$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:powerall} extends Figure~\ref{fig:power} with final counts for all 32 conditions. The design fixed the laws, budgets, horizons and looks before the power simulations. Independent pseudorandom streams used PCG64 with seeds derived from the generating law, finest resolution and replicate index. The 100 indices starting at one million were disjoint from pilot indices. Histories recur across budgets and partitions of a given law. All intervals describe individual conditions, with no simultaneous claim across the design. In the first four replicates the optimizer sought the full bound. In the rest it could stop as soon as the comparison with $\beta$ was decided.
+
+\begin{table}[htbp]
+\caption{Streams ever certified through the final look, out of 100 per entry. A dash indicates an untested partition. Looks are in thousands of matured cases, with $*$ denoting increments of 250 through 2,000 and 500 thereafter through 10,000.}\label{tab:powerall}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrlrrrr@{}}
+\toprule
+Law & $\rho$ & $\beta$ & Looks & $K=1$ & 2 & 4 & 8\\
+\midrule
+Strong contrast & .08 & .09 & 2,5,10,20,50 & 96 & 100 & 100 & 99\\
+Matched control & .08 & .09 & 2,5,10,20,50 & 94 & 28 & 0 & 0\\
+Strong contrast & .08 & .07 & 10,20,50 & 0 & 100 & 100 & 99\\
+Low prevalence & .02 & .05 & .5,1,2,5,10,20 & 100 & 99 & 99 & 99\\
+Late harm & .05 & .06 & 2,5,10,20 & 0 & -- & -- & 0\\
+Late harm & .05 & .04 & 2,5,10,20 & 0 & -- & -- & 0\\
+Late harm & .05 & .052 & 2,5,10,20 & 0 & -- & -- & 0\\
+Late harm & .02 & .06 & 2,5,10,20 & -- & -- & 16 & 0\\
+Late harm & .02 & .045 & 2,5,10,20 & 0 & 0 & -- & --\\
+Intrinsic failure & .05 & .05 & 2,5,10,20 & 0 & -- & -- & --\\
+Independent & .02 & .09 & 2,5,10,20 & 98 & -- & -- & 0\\
+Near degeneracy & .0493 & .05 & 2,5,10,20 & 99 & -- & -- & 99\\
+Independent & .02 & .065 & $*$ & 0 & -- & -- & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of the 20 conditions with a valid cap at the tested resolution and a population certificate, 15 met the prespecified power target, a lower endpoint of at least $.80$ for the two-sided 95\% interval. No stream certified a threshold below the true risk. Zero events in 100 trials still permits a one-sided 95\% upper limit of $.0295$. The running confidence region excluded the true observable law at some prefix in one to six streams per condition. Exclusion need not lead to a false certificate.
+
+The late-harm example at $\rho=.02$ is particularly instructive. The cap holds for the endpoint but fails for two bands, where the observed floor alone would still permit the model. At four and eight bands even the population floors exceed $.02$. Yet at four bands, 16 streams certified the true inequality $\theta\le .06$ under a false assumption. A confidence region can contain compatible alternatives even when the true law is incompatible.
+
+A reference procedure applied a Bernoulli confidence sequence to resolved labels under an assumption of ignorable resolution. Under independence it certified 98 streams at $\beta=.09$ by 20,000, matching the endpoint result. Under late harm at $\beta=.04$ it falsely certified seven streams. This comparison shows why treating resolution as ignorable can give false reassurance.
+
+\subsection{Stress tests and locality}
+
+Seven shorter tests used 500 streams per condition, updating the region at each observation and checking upper risk every 100 cases through 500. They covered independence, high unresolvedness, low prevalence, near degeneracy, a 32-band late-harm law, a completion at the late-harm floor, and late harm with $\beta$ set $.002$ above the population upper risk. The default design used eight bands, $\beta=.05$ and a cap $.01$ above true information. For the minimum-information completion the increment was $.002$.
+
+A failure meant an empty running intersection or a projected upper risk below truth at a look. There was one empty intersection under independence and one under high unresolvedness, with no other failures. The one-sided 95\% binomial upper limits were $.00946$ or less, below the design tolerance of $.06$ per condition. No stream certified. These short runs assess conservative behavior in small samples, where low failure rates alone provide little evidence of decision value.
+
+A separate control deliberately borrowed information across populations. Number the laws in Table~\ref{tab:laws} from one. Each law was paired with its successor in the cycle 1, 2, 3, 4, 11, 5, 6, 12, 10, 9, 13, 14, 7, 8. The design used four partitions and five budgets $\tau+d$ with $d=0,.0025,.01,.05,.15$. The risk threshold lay halfway between $q$ and $a+c$. Replacing the timing slopes alone preserved local endpoint probabilities. Equal-weight pooling of observable laws could also alter the endpoints. The control counted newly introduced noncoverage, underestimation of risk by the upper bound, or false certification. Of 280 comparisons per method, 62 substitutions and 43 pooled laws were incompatible. Among compatible alternatives, substitution introduced errors in 3 of 218 comparisons and pooling in 60 of 237. When the two laws coincided, all 280 comparisons agreed with the local result for each method. Even local intervals missed the true risk in 88 cases because the floor plus the selected increment need not cover the true information.
+
+\subsection{Accuracy and computational cost}
+
+A separate population solver evaluated joint mutual information at 100 decimal digits, minimized it by golden-section search and bracketed the two boundaries to width $10^{-14}$ with a $10^{-12}$ equality guard at the minimum. Across the same 14 laws, four partitions and five offsets, all 280 comparisons agreed in state and absolute upper-risk differences were below $4.62\times10^{-13}$. Numerical checks also agreed with nesting in 54 cases and the strict-gain conditions in 18. These tests concern the scalar population calculation. Thirty hand cases checked sequential decision logic.
+
+For the sequential calculation, 120 randomized count vectors gave bitwise identical endpoints for the raw confidence intervals as a separate arbitrary-precision bisection. A directional check compared six one- and two-band projections with a search for feasible risks on a $21\times21$ grid of $(a,b)$, refining up to eight candidates locally. With a deliberately loose gap target of $.005$ and a 400-node cap, the reported upper limits exceeded the best risks found by $.00387$ to $.11063$. These differences include any shortfall of the feasible search. They measure neither exact optimization error nor a uniform guarantee.
+
+The main solver used root tolerance $10^{-12}$ and identity tolerance $10^{-10}$, the latter also used for cohort containment. Projection used 128-bit ball arithmetic for entropy calculations, a target gap of $10^{-6}$ and a limit of two million nodes. The target gap is a stopping criterion. For instance, in a deterministic low-prevalence stream tracking expected category counts at $K=8$, $\rho=.02$ and $\beta=.05$, the reported upper bound fell from $.05403$ at 5,000 observations to $.04035$ at 10,000. At 10,000 the remaining gap to a feasible value was $.01669$. The upper bound sufficed for a decision despite substantial uncertainty about the optimum.
+
+Timing measurements used an AMD Ryzen 5 7600 with one logical CPU available, single-threaded BLAS, Linux under WSL2, Python 3.13.12, NumPy 2.5.2, SciPy 1.17.1 and python-flint 0.9.0. Each benchmark generated the late-harm law directly at its own $K$, doubling from 1 through 128, and set $\rho$ to true information plus $.01$ outside the timed region. After five warm-ups, medians over 30 runs ranged from $.250$ to $.292$ ms for population construction and solution. Generating a balanced 500-case history, updating confidence regions and projecting at its end took $.664$ s at eight bands and $6.002$ s at 128 bands (interquartile ranges $.056$ and $.110$ s). These measurements include generation and depend on search termination. The scaling laws differ across $K$ and do not give a refinement comparison.
+
+The scientific code corresponds to revision \texttt{eeb5afaadbe2} and the archived results to \texttt{ce8d86d} of the TrajCert repository.

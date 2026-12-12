@@ -1,0 +1,65 @@
+\documentclass[ejsv2,noshowframe]{imsart}
+\RequirePackage[numbers,sort&compress]{natbib}
+\RequirePackage{graphicx,booktabs,amsmath,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\RequirePackage[colorlinks,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
+\startlocaldefs
+% Select upright before small caps to avoid a transient italic small-cap request.
+\setpkgattr{tablename}{size}{\upshape\scshape}
+\setpkgattr{figurename}{size}{\upshape\scshape}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\clubpenalty=10000
+\widowpenalty=10000
+\definecolor{ink}{RGB}{22,58,89}
+\definecolor{sea}{RGB}{0,103,99}
+\tikzset{stage/.style={draw=ink,fill=ink!4,rounded corners=2pt,align=center,font=\small,inner sep=4pt},terminal/.style={stage,draw=sea,fill=sea!6},flow/.style={-Stealth,thick,ink}}
+\endlocaldefs
+\begin{document}
+\begin{frontmatter}
+\title{TrajCert: When does resolution timing sharpen risk bounds under informative missingness?}
+\runtitle{Risk bounds from resolution timing}
+\begin{aug}
+\author[A]{\fnms{Salaheddine}~\snm{Naslouby}\ead[label=e1]{naslouby.salahe@gmail.com}\orcid{0009-0002-7295-7816}},
+\author[B]{\fnms{Mohamed}~\snm{Lachgar}\ead[label=e2]{m.lachgar@uca.ac.ma}\orcid{0000-0002-6155-3309}}
+\and
+\author[A]{\fnms{Hamid}~\snm{Hrimech}\ead[label=e3]{hamid.hrimech@uhp.ac.ma}\orcid{0000-0002-3980-1214}}
+\address[A]{LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\printead[presep={,\ }]{e1,e3}}
+\address[B]{L2IS Laboratory, Higher Normal School, Cadi Ayyad University, Marrakech, Morocco\printead[presep={,\ }]{e2}}
+\runauthor{S. Naslouby, M. Lachgar and H. Hrimech}
+\end{aug}
+\begin{abstract}
+When adverse outcomes take longer to verify, even a large cohort can leave uncertainty about whether risk meets a safety threshold. We study binary outcomes observed upon resolution by a fixed horizon, under a bound on mutual information between outcome and resolution category. TrajCert gives a sharp risk interval by varying a single unobserved mass. Recording finer resolution times shifts the entire information profile by a nonnegative observable constant. This identity yields the exact range of dependence budgets for which timing changes a safety decision. Projecting a confidence sequence for observable probabilities gives an anytime-valid upper risk bound under a stable sampling law and conservative numerical enclosure. In a designed strong-contrast population, two timing bands reduced the sharp upper bound from 7.96\% to 5.91\%. At a 7\% threshold, all 100 simulated streams certified by 50,000 observations with two bands and none certified with endpoint data. Without timing contrast, extra categories reduced power. The distinction between population information and sampling cost guides the choice of timing resolution.
+\end{abstract}
+\begin{keyword}[class=MSC]
+\kwdgroup[type=primary]{\kwd{62D10}\kwd{62L12}}
+\kwdgroup[type=secondary]{\kwd{62B10}\kwd{62F25}}
+\end{keyword}
+\begin{keyword}
+\kwd{partial identification}\kwd{informative verification}\kwd{mutual information}\kwd{sensitivity analysis}\kwd{confidence sequences}
+\end{keyword}
+\end{frontmatter}
+\section{Introduction}
+Consider a monitoring service that sends suspected errors for adjudication. Routine decisions close within a day. Cases involving harm often require several reviews, and some files remain open at the reporting deadline. Suppose two services report the same fraction of open cases and the same error rate among closed cases. At one service, errors concentrate in the last days of review. At the other, they occur at a steady rate among closures. Should the two services receive the same upper bound on their overall error risk?
+
+The answer depends on what restricts the missing outcomes. With unrestricted missingness, every open case could be an error at either service. With a positive probability of verification independent of outcome, the closed cases identify overall risk. Between these extremes, the probability of remaining unresolved may depend on the unobserved outcome itself, a missing not at random (MNAR) mechanism~\cite{eggen2026,miao2025}. Even the complete distribution of observed closing times cannot determine how many open cases involve harm.
+
+TrajCert places an upper bound $\rho$ on the information that the resolution record can carry about the binary outcome. The record specifies a time band or an unresolved state. The intuition is that differences in error rates across observed bands already account for some of this dependence. At fixed $\rho$, less can then be attributed to the difference between closed and open cases. This argument requires a bound on the \emph{whole record}. A bound elicited solely for the indicator of closure would leave timing unrestricted.
+
+Models for informative assessment address when a label is observed~\cite{smith2024}, and procedures for delayed outcomes address when to stop~\cite{lindon2026}. Neither calculation tells a service how much a timing contrast changes the worst risk compatible with its incomplete records.
+
+Which risks are attainable under the information cap? Exactly when can timing move the largest attainable risk at or below a threshold $\beta$? Can a monitoring service act at a data-dependent time while limiting the probability of ever issuing a false certificate to $\delta$? These quantities have separate roles. Subject matter knowledge informs $\rho$, the decision maker sets $\beta$, and the sampling guarantee uses $\delta$.
+
+\input{intro}
+\input{related}
+\input{identification}
+\input{inference}
+\input{results}
+\input{discussion}
+\begin{appendix}
+\input{details}
+\end{appendix}
+\bibliographystyle{imsart-number}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,18 @@
+The main result separates two functions of the data. The resolved total and its error rate determine the shape of a convex information profile. Timing determines its vertical displacement. We derive the sharp risk set, the smallest compatible budget and the exact interval of budgets on which refinement reverses a decision. We then show how to preserve the population guarantee through sequential projection, including when the numerical search stops early. Figure~\ref{fig:framework} separates the population calculation from the sampling step. A key consequence is that recording more detail can improve identification and still delay a certificate.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[node distance=6mm and 6mm,every node/.style={text width=30mm}]
+\node[stage] (a) {Mature cases\\band and label\\or unresolved};
+\node[stage,right=of a] (b) {Dependence\\information cap\\$\rho$ in nats};
+\node[terminal,right=of b] (c) {Identification\\attainable risks\\at each law};
+\node[stage,below=of a] (d) {Sampling\\plausible laws\\at error $\delta$};
+\node[stage,below=of b] (e) {Projection\\enclose the union\\over laws};
+\node[terminal,below=of c] (f) {Decision\\compare upper\\risk with $\beta$};
+\draw[flow](a)--(b);\draw[flow](b)--(c);\draw[flow](a)--(d);
+\draw[flow](d)--(e);\draw[flow](e)--(f);\draw[flow](c.south)--++(0,-3mm)-|(e.north);
+\end{tikzpicture}
+\caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. A single upper bound covers their union at each monitoring time.}\label{fig:framework}
+\end{figure}
+
+Section~\ref{sec:related} locates the model among alternatives for incomplete data. Sections~\ref{sec:model} and~\ref{sec:value} derive the interval and the value of timing. Section~\ref{sec:seq} constructs the sequential rule. Section~\ref{sec:experiments} examines its operating characteristics and a retrospective application, followed by practical implications in Section~\ref{sec:end}.
