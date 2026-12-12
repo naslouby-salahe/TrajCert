@@ -1,0 +1,12 @@
+{
+ "a": [
+  "Suppose a service has collected many cases and still cannot certify. Would a more powerful statistical method suffice, or must the service change what it records? To separate these possibilities, consider independent cases from any common joint law satisfying the cap.",
+  "A rule sees just the successive mature categories. Let $T_{\\rm cert}$ be its first certificate time, a stopping time for the mature prefixes and any law-independent auxiliary randomization, with value $\\infty$ if it never certifies. For fixed $0<\\beta<1$ and $0<\\delta<1$, call a rule \\emph{valid} if\n\\[\n \\sup_{\\theta>\\beta,\\ I(Y;Z)\\le\\rho}\n P(T_{\\rm cert}<\\infty)\\le\\delta ,\n\\]\nwhere the supremum ranges over full laws. The question is when a valid rule can have power one, meaning eventual certification with probability one.",
+  "Let $\\mathcal N$ be the set of observable distributions admitting at least one completion with $\\theta\\ge\\beta$ and $I(Y;Z)\\le\\rho$. This set includes equality even though the false-certificate criterion uses strict inequality. It is compact as the continuous image of a closed subset of the finite joint probability simplex. For a compatible $p$, membership in $\\mathcal N$ is equivalent to $U(p,\\rho)\\ge\\beta$."
+ ],
+ "b": [
+  "Suppose there are a large number of observed cases, none certifiable. Can some stronger method achieve certification, or does the nature of data recorded require change? To distinguish between these alternatives, assume cases are independent under some common joint distribution subject only to the cap.",
+  "The rule observes only the sequence of successively matured categories. Thus $T_{\\rm cert}$, the time of first certificate, is a stopping time relative to these sequences, augmented by an arbitrary (distribution-free) randomization. We take $T_{\\rm cert}=\\infty$ if no certificate ever occurs. A rule is valid for given $0<\\beta<1$ and $0<\\delta<1$ if\n\n\\[\n \\sup_{\\theta>\\beta,\\ I(Y;Z)\\le\\rho}\n P(T_{\\rm cert}<\\infty)\\le\\delta ,\n\\]\n \nthe supremum being over all possible laws. Under what conditions can a valid rule satisfy $P(T_{\\rm cert}<\\infty)=1$?",
+  "Denote by $\\mathcal N$ all distributions on the observable variables which can be completed to satisfy $\\theta\\ge\\beta$ and $I(Y;Z)\\le\\rho$. Equality is allowed here, despite the strict inequality in defining non-certification. $\\mathcal N$ is therefore a compact subset of the probability simplex on all pairs. If $p$ is admissible, then $p\\in\\mathcal N$ iff $U(p,\\rho)\\ge\\beta$."
+ ]
+}

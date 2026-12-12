@@ -1,0 +1,9 @@
+One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort.
+
+For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is [EQ1] For an interval of plausible rates the larger endpoint cost covers the entire interval by convexity.
+
+Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.
+
+A useful design starts with the decision that will be taken. Fix the population and deadline, the largest tolerable risk $\beta$, and the tolerable probability of ever issuing a false certificate $\delta$. Identify the finest recording scheme for which a dependence assumption can be defended.
+
+A later deadline may reduce missingness while delaying action. More bands at the same deadline preserve the cohort and change the observable information. These are distinct interventions.

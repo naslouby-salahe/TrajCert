@@ -1,0 +1,3 @@
+The most consequential case occurs when the threshold lies strictly above the refined upper risk and at or below the endpoint upper risk. Even an unlimited supply of endpoint observations then cannot match what timing makes attainable. This explains why differences between recording schemes can persist even if one replaces the statistical algorithm.
+
+Figure~[ref:fig:framework] shows how TrajCert turns this population argument into a monitoring rule. It projects uncertainty about the observed frequencies through all compatible completions. For a fixed decision, two direct checks can bypass the optimization.

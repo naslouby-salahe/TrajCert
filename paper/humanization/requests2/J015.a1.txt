@@ -1,0 +1,7 @@
+Suppose $0<c<1$. For $\beta<q$ no compatible budget certifies. For $\beta\ge a+c$ every compatible budget certifies. For $q\le\beta<a+c$ the certifying budgets are exactly [EQ1] In this last case a switch from a compatible coarse failure to a fine certificate occurs precisely for budgets in [EQ2] Its length is $\min\{\Delta,J(\beta-a)\}$.
+
+Every nonempty interval contains $a+cq=q$. On the increasing branch, the largest allowed hidden mass is at most $\beta-a<c$ exactly when $\rho\le S_p(\beta-a)$. This includes equality at the minimum. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $B_F-B_C=\Delta$ and $B_F-\tau_F=J(\beta-a)$.
+
+There are no gaps in the interval because the observed table leaves one continuous degree of freedom and the information cap cuts out a convex subset of it. The same argument shows why the compatibility floor is observable. At the minimizing completion the missing group has exactly the resolved harm rate, so only differences among observed bands contribute information.
+
+If $c=0$, risk equals $a$ and compatibility requires $\rho\ge h(a)-D$. If $r=0$, $Z$ is constant, the floor is zero and all risks in $[0,1]$ are possible. No division by a vanishing cell is needed. The sharpness argument explains why a general optimization over joint laws gives the same answer under these constraints.

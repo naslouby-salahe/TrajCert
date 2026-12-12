@@ -1,0 +1,1 @@
+A reference procedure applied a Bernoulli confidence sequence to resolved labels under an assumption of ignorable resolution. Under independence it certified 98 streams at $\beta=.09$ by 20,000, matching the endpoint result. Under late harm at $\beta=.04$ it falsely certified seven streams. This comparison shows why treating resolution as ignorable can give false reassurance.

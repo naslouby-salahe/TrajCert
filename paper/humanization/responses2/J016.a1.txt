@@ -1,0 +1,5 @@
+Calculation of $a, b, D$ requires $O(K)$ operations; all further calculations are $O(1)$. The number of bisections required to achieve an absolute error of less than $\epsilon$ is no more than $\lceil \log_2 \max(1, c/\epsilon) \rceil$ on each branch. This does not include the cost of computing logs or of drawing from the uncertainty.
+
+When $\beta=q$ the window may degenerate to a point. Slightly larger $\beta$ allows a very narrow window despite a large contrast. As $\beta$ increases, both endpoints of the certifying range move upwards. Equivalently, if one specifies a value for $\rho-\tau$, the range will be the same over all partitions. So it is important to clarify what is meant by "sensitive".
+
+The harm rates for the first and last pairs in Section~[ref:sec:model] are $.125$, and $\tau_F=.06914$. With $\beta=.18$, the end-point range is $.03538$ and the 2-band range is $.10451$. So a maximum of $.08$ is certified using 2 bands, but a maximum of $.05$ is inconsistent with the data. An analogous exercise for 8 bands is shown in Figure~[ref:fig:sensitivity].

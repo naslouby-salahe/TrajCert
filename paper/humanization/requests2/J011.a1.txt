@@ -1,0 +1,7 @@
+Consider a single population under a fixed adjudication protocol. Each case has a binary outcome $Y$, with $Y=1$ indicating harm, whether or not adjudication finishes. Its risk is $\theta=P(Y=1)$. A resolution time $T$, possibly infinite, is grouped using fixed cut points $0=t_0<t_1<\cdots<t_K=H$.
+
+Write $Z=k$ for resolution in $(t_{k-1},t_k]$ (including time zero in the first band), and $Z=*$ for $T>H$. Once a case reaches age $H$, $Z$ is observed and, if $Z\ne *$, so is an accurate label $Y$. Let $R=1\{Z\ne *\}$. The endpoint record retains $R$ and the same observed labels.
+
+The observable law $p$ has $2K+1$ masses [EQ1] Write $a=\sum_k a_k$, $b=\sum_k b_k$ and $r=a+b=1-c$. The sole free cell is $u=P(Y=1,Z=*)\in[0,c]$, since the other missing cell has mass $c-u$. Thus $\theta=a+u$.
+
+For example, suppose the early and late pairs are $(.01,.49)$ and $(.09,.21)$, with $c=.20$. Of every hundred cases in population proportions, ten are known errors and twenty remain open. Five hidden errors per hundred would give $u=.05$ and risk $.15$. Without a restriction the risk spans $[.10,.30]$.

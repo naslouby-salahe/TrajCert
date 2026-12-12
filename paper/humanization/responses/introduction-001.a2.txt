@@ -1,0 +1,1 @@
+Depending on the pattern of errors, various combinations of resolution rate and error rate will give different shapes to the information profile. Time will only affect this vertically. Hence there is likely to be a quite narrow range of times over which the benefit of an additional band would be appreciable.

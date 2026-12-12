@@ -1,0 +1,1239 @@
+{
+ "jobs": {
+  "J001": {
+   "spans": [
+    {
+     "unit": "threshold-002",
+     "rng": null,
+     "a": "A service deciding whether to act at $\\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\\pm,b_k^\\pm$ for individual cell limits. If $1-b^-\\le\\beta$, the support bound suffices. Otherwise consider the common case\n\\begin{equation}\\label{eq:rate}\n (1-\\beta)a^+<\\beta b^- .\n\\end{equation}\nThis condition puts every plausible resolved harm rate below $\\beta$. For a law that can exceed the threshold, $a<\\beta<a+c$ and the information cost of reaching it is\n\\[\n S_p(\\beta-a)=h(\\beta)-D-m(\\beta-a,1-\\beta-b).\n\\]\nThus the problem of finding the smallest cost at the threshold amounts to maximizing a concave sum of mass entropies over the rectangle and simplex with $a\\le\\beta$ and $b\\le1-\\beta$. Concavity follows by writing $m$ as the perspective of $h$. Even an upper bound on this maximum can settle the decision.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "threshold-003",
+     "rng": null,
+     "a": "Assume~\\eqref{eq:rate} and $1-b^->\\beta$. Define\n\\[\n G_0=h(\\beta)-\\sum_k m(a_k^+,b_k^+)-m(\\beta-a^-,1-\\beta-b^-).\n\\]\nChoose any $z,w_1,\\ldots,w_K\\in(0,1)$. Let $\\ell_{[s,t]}(v)=\\min\\{sv,tv\\}$ and set\n\\begin{align*}\n G_1={}&\\beta\\log\\frac z\\beta+(1-\\beta)\\log\\frac{1-z}{1-\\beta}\\\\\n &+\\sum_k\\left[\n \\ell_{[a_k^-,a_k^+]}\\left(\\log\\frac{w_k}{z}\\right)\n +\\ell_{[b_k^-,b_k^+]}\\left(\\log\\frac{1-w_k}{1-z}\\right)\n \\right].\n\\end{align*}\nIf $\\max(G_0,G_1)\\ge\\rho$, every compatible completion in the region has risk at most $\\beta$. Either check alone takes $O(K)$ operations for fixed weights.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "9f5ac0bd0c2130044fc1903ad06efb5b04fee037e76f933e31005cf840f00f51",
+     "words": 157,
+     "accepted": [
+      "A service deciding whether to act at $\\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\\pm,b_k^\\pm$ for individual cell limits. If $1-b^-\\le\\beta$, the support bound suffices. Otherwise consider the common case\n\\begin{equation}\\label{eq:rate}\n (1-\\beta)a^+<\\beta b^- .\n\\end{equation}\nThis condition puts every plausible resolved harm rate below $\\beta$. For a law that can exceed the threshold, $a<\\beta<a+c$ and the information cost of reaching it is\n\\[\n S_p(\\beta-a)=h(\\beta)-D-m(\\beta-a,1-\\beta-b).\n\\]\nThus the problem of finding the smallest cost at the threshold amounts to maximizing a concave sum of mass entropies over the rectangle and simplex with $a\\le\\beta$ and $b\\le1-\\beta$. Concavity follows by writing $m$ as the perspective of $h$. Even an upper bound on this maximum can settle the decision.",
+      "Suppose~\\eqref{eq:rate} holds and $1-b^->\\beta$. Define \n\\[\n G_0=h(\\beta)-\\sum_k m(a_k^+,b_k^+)-m(\\beta-a^-,1-\\beta-b^-).\n\\]\n Pick arbitrary $z,w_1,\\ldots,w_K\\in(0,1)$ and define $\\ell_{[s,t]}(v)=\\min\\{sv,tv\\}$, so that \n\\begin{align*}\n G_1={}&\\beta\\log\\frac z\\beta+(1-\\beta)\\log\\frac{1-z}{1-\\beta}\\\\\n &+\\sum_k\\left[\n \\ell_{[a_k^-,a_k^+]}\\left(\\log\\frac{w_k}{z}\\right)\n +\\ell_{[b_k^-,b_k^+]}\\left(\\log\\frac{1-w_k}{1-z}\\right)\n \\right].\n\\end{align*}\n Then if $\\max(G_0,G_1)\\ge\\rho$ every compatible completion in this region have risk no more than $\\beta$. Each of these tests requires $O(K)$ calculations, assuming fixed weights."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J002": {
+   "spans": [
+    {
+     "unit": "threshold-002",
+     "rng": [
+      1,
+      4
+     ],
+     "a": "A service deciding whether to act at $\\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\\pm,b_k^\\pm$ for individual cell limits. If $1-b^-\\le\\beta$, the support bound suffices.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "threshold-002",
+     "rng": [
+      5,
+      6
+     ],
+     "a": "Otherwise consider the common case\n\\begin{equation}\\label{eq:rate}\n (1-\\beta)a^+<\\beta b^- .\n\\end{equation}\nThis condition puts every plausible resolved harm rate below $\\beta$. For a law that can exceed the threshold, $a<\\beta<a+c$ and the information cost of reaching it is\n\\[\n S_p(\\beta-a)=h(\\beta)-D-m(\\beta-a,1-\\beta-b).\n\\]\nThus the problem of finding the smallest cost at the threshold amounts to maximizing a concave sum of mass entropies over the rectangle and simplex with $a\\le\\beta$ and $b\\le1-\\beta$.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "threshold-002",
+     "rng": [
+      7,
+      8
+     ],
+     "a": "Concavity follows by writing $m$ as the perspective of $h$. Even an upper bound on this maximum can settle the decision.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "75e9e631a0464a82c3c7f77b24a8bbf55f211021b215052165e7c12848d4ef3e",
+     "words": 122,
+     "accepted": [
+      "A service deciding whether to act at $\\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\\pm,b_k^\\pm$ for individual cell limits. If $1-b^-\\le\\beta$, the support bound suffices.",
+      "Otherwise consider the common case\n\\begin{equation}\\label{eq:rate}\n (1-\\beta)a^+<\\beta b^- .\n\\end{equation}\nThis condition puts every plausible resolved harm rate below $\\beta$. For a law that can exceed the threshold, $a<\\beta<a+c$ and the information cost of reaching it is\n\\[\n S_p(\\beta-a)=h(\\beta)-D-m(\\beta-a,1-\\beta-b).\n\\]\nThus the problem of finding the smallest cost at the threshold amounts to maximizing a concave sum of mass entropies over the rectangle and simplex with $a\\le\\beta$ and $b\\le1-\\beta$.",
+      "This is concave since $m$ is the perspective function of $h$. An upper bound on the value of this maximization can settle the decision."
+     ]
+    },
+    "2": {
+     "note": "next draft (Draft 2/5) of same request",
+     "words": 122
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J003": {
+   "spans": [
+    {
+     "unit": "threshold-004",
+     "rng": null,
+     "a": "A risk above $\\beta$ requires $a+c>\\beta$ and, because~\\eqref{eq:rate} gives $q<\\beta$, $S_p(\\beta-a)<\\rho$ by strict increase beyond the minimum. If $a+c\\le\\beta$ the claim holds trivially. Monotonicity of $m$ in both arguments gives $G_0\\le S_p(\\beta-a)$. For any $0<w<1$,\n\\[\n m(s,t)\\le -s\\log w-t\\log(1-w)\n\\]\nby nonnegativity of Bernoulli relative entropy. Apply this inequality with $w_k$ to the resolved pairs and $z$ to the terminal pair at risk $\\beta$. Collecting coefficients and minimizing each linear term over its own interval gives $G_1\\le S_p(\\beta-a)$. Either lower bound at least $\\rho$ excludes the proposed excess.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "threshold-005",
+     "rng": null,
+     "a": "The weights can be chosen after seeing the counts. The inequality holds for every choice on the same coverage event. A natural choice predicts the resolved rates in each band and the unresolved rate needed to reach $\\beta$. Taking the best of these checks and the search on the same region costs no extra error probability. If~\\eqref{eq:rate} fails, the full projection still applies.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "6b261a1c48a5a82557e38cd9c840186cbbb3eb9a2bcad100534eeecd46e6ec19",
+     "words": 147,
+     "accepted": [
+      "A risk above $\\beta$ requires $a+c>\\beta$, and from~\\eqref{eq:rate} we have $q<\\beta$, so $S_p(\\beta-a)<\\rho$ since $S_p$ increases strictly once past its minimum. Otherwise if $a+c\\le\\beta$ there is nothing to show. Since $m$ is increasing in both arguments, $G_0\\le S_p(\\beta-a)$. For all $0<w<1$, \n\\[\n m(s,t)\\le -s\\log w-t\\log(1-w)\n\\]\n as the relative entropy of a Bernoulli variable is non-negative. Applying this with $w_k$ to the pairs which are resolved and $z$ to the last one (at risk level $\\beta$), collecting terms and minimizing the resulting linear functions on their respective intervals, yields $G_1\\le S_p(\\beta-a)$. So if either $G_0$ or $G_1$ is at least $\\rho$, the claimed excess cannot occur.",
+      "It remains only to note that we may select the weights based on the observed numbers. The inequality will be satisfied for all possible selections, provided we are on the coverage event. In particular, selecting the weights to predict the resolved rates within each band and an appropriate unresolved rate so that the overall rate is $\\beta$, and taking the most favourable result over all such selections plus the result of searching, does not increase the error probability. Or, if~\\eqref{eq:rate} does not hold, then the argument using the full projection works."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J004": {
+   "spans": [
+    {
+     "unit": "threshold-006",
+     "rng": null,
+     "a": "Consider unbounded monitoring at fixed $K$ in exact arithmetic. On the coverage event the running region stays nonempty. Take aggregate limits by summing coordinate bounds, optionally tightening them using the simplex. If $U<\\beta$, the combined rule almost surely certifies on this event by either the support bound or $G_0$. Indeed, the coordinate intervals shrink to their true probabilities on that event almost surely. For an empirical proportion $y=s/n$, the Jeffreys density is at least $2/\\pi$ and the integral of the likelihood under a uniform prior is $1/[(n+1)\\binom ns]$. Since $\\binom ns y^s(1-y)^{n-s}\\le1$, the mixture ratio is at least $2\\exp\\{n\\,\\mathrm{KL}(\\mathrm{Bern}(y)\\Vert\\mathrm{Bern}(x))\\}/[\\pi(n+1)]$. Thus admitted probabilities approach $y$ by compactness and the strong law applies. If $1-b<\\beta$, the support check succeeds eventually. Otherwise $U<\\beta$ implies $q<\\beta$ and $S_p(\\beta-a)>\\rho$, including at $\\beta=1-b$. Condition~\\eqref{eq:rate} holds eventually and $G_0$ converges to that cost whenever the support check is still needed.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "f29f6676cde90afcdb75abf6ec2e954194df30670507c2e811d0eab0b1f574aa",
+     "words": 143,
+     "accepted": [
+      "Assume unbounded monitoring with a fixed $K$ and exact arithmetic. Then on the coverage event, the running region stays nonempty. One may form aggregate limits as the sum over coordinates, possibly making use of the simplex. If $U<\\beta$, the combined rule almost surely certifies on this event by either the support bound or $G_0$. All the coordinate intervals converge a.s. to their true probabilities. The value of the Jeffreys' density at an observed proportion $y=s/n$ is at least $2/\\pi$; the integral of the likelihood against a uniform prior is $1/[(n+1)\\binom ns]$. As $\\binom ns y^s(1-y)^{n-s}\\le1$, the ratio of mixtures is therefore no less than $2\\exp\\{n\\,\\mathrm{KL}(\\mathrm{Bern}(y)\\Vert\\mathrm{Bern}(x))\\}/[\\pi(n+1)]$, so admitted probabilities approach $y$ (by compactness) and the SLLN applies. Provided $1-b<\\beta$, the support check eventually succeeds. In the remaining case $U<\\beta$ gives $q<\\beta$ and $S_p(\\beta-a)>\\rho$, for example when $\\beta=1-b$. Hence~\\eqref{eq:rate} will hold eventually, and $G_0$ will tend to its corresponding value if the support bound has not already passed."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J005": {
+   "spans": [
+    {
+     "unit": "discussion-004",
+     "rng": null,
+     "a": "One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort. For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is\n\\[\n \\tau+h(rq+cv)-rh(q)-ch(v).\n\\]\nFor an interval of plausible rates the larger endpoint cost covers the entire interval by convexity. This translates a subject-matter judgment into nats. It can also admit rates on the opposite side of $q$, so an analyst with credible directional information may prefer to retain that restriction explicitly. Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-012",
+     "rng": null,
+     "a": "The study code, synthetic specifications and aggregate results are available in the \\href{https://github.com/naslouby-salahe/TrajCert/tree/873c0dec9001d7e56dd3d151ca776d7ca84739a1}{TrajCert repository at revision \\texttt{873c0de}} (\\url{https://github.com/naslouby-salahe/TrajCert}), which contains the implementation of revision \\texttt{eeb5afa} and the archived results of revision \\texttt{ce8d86d} unchanged. The \\href{https://github.com/naslouby-salahe/TrajCert/tree/30811a933c9a13a2db666637f20241ddd25fc868/paper/scripts}{companion calculations at revision \\texttt{30811a9}} reproduce the fixed-count comparisons. The \\href{https://github.com/naslouby-salahe/TrajCert/blob/050e531ef716cc739608e9238e8e87e6f1624295/paper/scripts/information_rates.py}{information-rate calculation at revision \\texttt{050e531}} reproduces the benchmarks of Section~\\ref{sec:experiments}. The external data are distributed separately through Zenodo~\\cite{Wakili2025}.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "ffdc450a1cf9777a422edb4269b6ee9682887227e8ef2d61375bab03cac948cb",
+     "words": 168,
+     "accepted": [
+      "One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort. For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is\n\\[\n \\tau+h(rq+cv)-rh(q)-ch(v).\n\\]\nFor an interval of plausible rates the larger endpoint cost covers the entire interval by convexity. This translates a subject-matter judgment into nats. It can also admit rates on the opposite side of $q$, so an analyst with credible directional information may prefer to retain that restriction explicitly. Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.",
+      "The study code, synthetic specifications and aggregate results are available in the \\href{https://github.com/naslouby-salahe/TrajCert/tree/873c0dec9001d7e56dd3d151ca776d7ca84739a1}{TrajCert repository at revision \\texttt{873c0de}} (\\url{https://github.com/naslouby-salahe/TrajCert}), which contains the implementation of revision \\texttt{eeb5afa} and the archived results of revision \\texttt{ce8d86d} unchanged. The \\href{https://github.com/naslouby-salahe/TrajCert/tree/30811a933c9a13a2db666637f20241ddd25fc868/paper/scripts}{companion calculations at revision \\texttt{30811a9}} reproduce the fixed-count comparisons. The \\href{https://github.com/naslouby-salahe/TrajCert/blob/050e531ef716cc739608e9238e8e87e6f1624295/paper/scripts/information_rates.py}{information-rate calculation at revision \\texttt{050e531}} reproduces the benchmarks of Section~\\ref{sec:experiments}. The external data are distributed separately through Zenodo~\\cite{Wakili2025}."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J006": {
+   "spans": [
+    {
+     "unit": "discussion-004",
+     "rng": [
+      1,
+      2
+     ],
+     "a": "One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort. For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is\n\\[\n \\tau+h(rq+cv)-rh(q)-ch(v).\n\\]\nFor an interval of plausible rates the larger endpoint cost covers the entire interval by convexity.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-004",
+     "rng": [
+      3,
+      4
+     ],
+     "a": "This translates a subject-matter judgment into nats. It can also admit rates on the opposite side of $q$, so an analyst with credible directional information may prefer to retain that restriction explicitly.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-004",
+     "rng": [
+      5,
+      6
+     ],
+     "a": "Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-012",
+     "rng": null,
+     "a": "The study code, synthetic specifications and aggregate results are available in the \\href{https://github.com/naslouby-salahe/TrajCert/tree/873c0dec9001d7e56dd3d151ca776d7ca84739a1}{TrajCert repository at revision \\texttt{873c0de}} (\\url{https://github.com/naslouby-salahe/TrajCert}), which contains the implementation of revision \\texttt{eeb5afa} and the archived results of revision \\texttt{ce8d86d} unchanged. The \\href{https://github.com/naslouby-salahe/TrajCert/tree/30811a933c9a13a2db666637f20241ddd25fc868/paper/scripts}{companion calculations at revision \\texttt{30811a9}} reproduce the fixed-count comparisons. The \\href{https://github.com/naslouby-salahe/TrajCert/blob/050e531ef716cc739608e9238e8e87e6f1624295/paper/scripts/information_rates.py}{information-rate calculation at revision \\texttt{050e531}} reproduces the benchmarks of Section~\\ref{sec:experiments}. The external data are distributed separately through Zenodo~\\cite{Wakili2025}.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "46cfa3999236d98eaf226edfc999aba218d8e055cd607294d8bdddde582f368c",
+     "words": 171,
+     "accepted": [
+      "One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort. For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is\n\\[\n \\tau+h(rq+cv)-rh(q)-ch(v).\n\\]\nFor an interval of plausible rates the larger endpoint cost covers the entire interval by convexity.",
+      "So this converts a subject-matter judgement into nats. It allows rates on the opposite side of $q$ as well, but someone confident about the direction of effect might want to impose this constraint.",
+      "Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.",
+      "All program code, synthetic specifications, and aggregate results can be found at \\href{https://github.com/naslouby-salahe/TrajCert/tree/873c0dec9001d7e56dd3d151ca776d7ca84739a1}{TrajCert, revision \\texttt{873c0de}} (\\url{https://github.com/naslouby-salahe/TrajCert}). This includes the code for revision \\texttt{eeb5afa} and, unaltered, output from revision \\texttt{ce8d86d}. The \\href{https://github.com/naslouby-salahe/TrajCert/tree/30811a933c9a13a2db666637f20241ddd25fc868/paper/scripts}{additional calculations, revision \\texttt{30811a9}} reproduce the fixed-count comparisons. Output corresponding to the benchmarks in Section~\\ref{sec:experiments} can be found at \\href{https://github.com/naslouby-salahe/TrajCert/blob/050e531ef716cc739608e9238e8e87e6f1624295/paper/scripts/information_rates.py}{revision \\texttt{050e531}}. The external data are distributed separately through Zenodo~\\cite{Wakili2025}."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J007": {
+   "spans": [
+    {
+     "unit": "discussion-004",
+     "rng": [
+      1,
+      1
+     ],
+     "a": "One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-004",
+     "rng": [
+      2,
+      2
+     ],
+     "a": "For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is\n\\[\n \\tau+h(rq+cv)-rh(q)-ch(v).\n\\]\nFor an interval of plausible rates the larger endpoint cost covers the entire interval by convexity.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-004",
+     "rng": [
+      5,
+      6
+     ],
+     "a": "Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-002",
+     "rng": [
+      1,
+      3
+     ],
+     "a": "A useful design starts with the decision that will be taken. Fix the population and deadline, the largest tolerable risk $\\beta$, and the tolerable probability of ever issuing a false certificate $\\delta$. Identify the finest recording scheme for which a dependence assumption can be defended.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-002",
+     "rng": [
+      4,
+      6
+     ],
+     "a": "A later deadline may reduce missingness while delaying action. More bands at the same deadline preserve the cohort and change the observable information. These are distinct interventions.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "6df2d2a208b1c443214c93115454ac5421df6da892a4bb42baf4ac3ceeb79f5c",
+     "words": 146,
+     "accepted": [
+      "One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort.",
+      "With a suggested hidden rate $v$ and a reference law $0<c<1$, the associated cost is \n\\[\n \\tau+h(rq+cv)-rh(q)-ch(v).\n\\]\n So over any range of plausible values of $v$, the upper limit gives an upper bound to cost over the whole range (by convexity).",
+      "Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.",
+      "It is sensible to start from what decision needs to be made. Specify the relevant population, deadline, maximum acceptable level of risk $\\beta$ of harm, and maximum acceptable level $\\delta$ of probability of ever issuing a false certificate. Then choose the most detailed form of recording justifiable on reasonable assumptions about dependence.",
+      "A longer period to complete the process may well reduce missingness but pushes back the decision; adding further bands within the given time leaves the same population but alters the data available. So these represent very different courses of action."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J008": {
+   "spans": [
+    {
+     "unit": "discussion-005",
+     "rng": [
+      1,
+      3
+     ],
+     "a": "Report the floor and safety frontier alongside the chosen range. If the range crosses the frontier, the conclusion depends on how much hidden selection is credible. If the range lies below the floor, reconsider the model.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-005",
+     "rng": [
+      4,
+      7
+     ],
+     "a": "A cap of $\\log 2$ nats always permits the unrestricted interval because a binary label carries at most this much entropy. The retrospective replay shows the opposite danger of setting the cap at the smallest compatible value. That choice silently equates the risks of unresolved and resolved cases. Observed frequencies alone cannot validate it.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-007",
+     "rng": [
+      1,
+      4
+     ],
+     "a": "Recording and analysis are separate design choices. Keeping the finest available time stamp preserves the option to merge bands later. By Theorem~\\ref{thm:cost}, optimal first-order sample cost cannot increase with refinement when recording is free. By contrast, a coordinatewise procedure must estimate additional cell probabilities.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-007",
+     "rng": [
+      5,
+      8
+     ],
+     "a": "In the matched control, a coarse analysis recovers the same population bound with substantially higher power. A practical comparison uses historical data to estimate the timing contrast, checks whether the budget range intersects the decision window, and reserves new observations for monitoring. At a fixed information cap, little is gained from splitting a band whose subgroups have similar resolved risks. With strong contrast, a few broad bands can capture enough information for a decision while leaving fewer probabilities to estimate.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "7733c8bd01c69ef889ff9b863a1241d2eb805d5deedf81663c2316c8d2c64fd4",
+     "words": 214,
+     "accepted": [
+      "Report both the floor and safety frontier, as well as the range of interest. If part of the range crosses the frontier, one needs an opinion as to the extent of any unobserved selection. If all of the range is below the floor, then one may want to question the model.",
+      "Since no outcome can exceed $\\log 2$ nats of entropy, imposing this as a maximum will always allow the unrestricted interval. On the other hand, setting the cap at the smallest compatible value (as in the retrospective replay) will, in effect, assume equal risk from unresolved and resolved events. There is nothing in the observed frequencies to justify such an assumption.",
+      "Recording and analysis are separate design choices. Keeping the finest available time stamp preserves the option to merge bands later. By Theorem~\\ref{thm:cost}, optimal first-order sample cost cannot increase with refinement when recording is free. By contrast, a coordinatewise procedure must estimate additional cell probabilities.",
+      "In the matched control, a coarser analysis yields an equivalent bound on the population, but with greater power. Typically one would look at past experience to obtain a rough idea of the contrast in timing, check whether the budget range intersects the decision window, and reserve new observations for monitoring. For a fixed information cap there would be little advantage to subdividing bands if the resolved risks were comparable. Where there is considerable contrast, wider bands may yield sufficient information to make a decision, requiring estimation of fewer cell probabilities."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J009": {
+   "spans": [
+    {
+     "unit": "discussion-007",
+     "rng": [
+      1,
+      2
+     ],
+     "a": "Recording and analysis are separate design choices. Keeping the finest available time stamp preserves the option to merge bands later.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-007",
+     "rng": [
+      3,
+      4
+     ],
+     "a": "By Theorem~\\ref{thm:cost}, optimal first-order sample cost cannot increase with refinement when recording is free. By contrast, a coordinatewise procedure must estimate additional cell probabilities.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-008",
+     "rng": [
+      1,
+      3
+     ],
+     "a": "Drift can break the guarantee in two ways. If observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Even with stable observed frequencies, a change in the hidden harm rate can move the true risk outside the assumed interval.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "discussion-008",
+     "rng": [
+      4,
+      5
+     ],
+     "a": "A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. Such follow-up would directly inform the sensitivity range that matters most for a decision.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-010",
+     "rng": [
+      1,
+      3
+     ],
+     "a": "The value of timing is measurable before choosing a sequential algorithm. Its observable information increment determines exactly when finer records move a population from a ceiling of $\\delta$ on certification probability to attainable power one. Two bands achieved that separation in the strong-contrast design.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-010",
+     "rng": [
+      4,
+      5
+     ],
+     "a": "When both records permit certification, the least favorable completion determines whether finer timing reduces the optimal sample cost. The practical gains depend on a stable observation process, a defensible cap and a procedure that uses the available detail efficiently.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "discussion-010",
+     "rng": [
+      6,
+      7
+     ],
+     "a": "Independent follow-up of cases still open at the deadline can anchor the information budget. Once that budget is set, the certification window tells a service when recording closure times can accomplish what collecting more endpoint records cannot.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "08dbc63a7e4f9bba3a5400a131c68896ac9dd7c86e623921a92ce39b2205de55",
+     "words": 254,
+     "accepted": [
+      "Recording and analysis can be made independently. Keeping the finest available time stamp preserves the option to merge bands later.",
+      "From Theorem~\\ref{thm:cost}, if recording costs nothing, the optimal first-order sample cost cannot increase as the bands get smaller. On the other hand, any method which proceeds coordinatewise has to obtain more estimates of cell probabilities.",
+      "Drift can break the guarantee in two ways. If observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Even with stable observed frequencies, a change in the hidden harm rate can move the true risk outside the assumed interval.",
+      "A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. These data would give direct guidance as to the relevant range of sensitivities.",
+      "The value of timing is measurable before choosing a sequential algorithm. Knowing how much extra information is revealed at each stage determines exactly the point at which records on the finer scale will take a population from a ceiling of $\\delta$ on certification probability to attainable power one. Two bands achieved that separation in the strong-contrast design.",
+      "It is the worst case over completions consistent with the records so far obtained which decides if more precise timing decreases the optimal sample cost, given that both records lead to certification. So the benefit in practice relies on fairly steady rates of observation, a defensible cap, and an efficient method of exploiting the detailed records.",
+      "Independent follow-up of cases still open at the deadline can anchor the information budget. Once that budget is set, the certification window tells a service when recording closure times can accomplish what collecting more endpoint records cannot."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J010": {
+   "spans": [
+    {
+     "unit": "main-006",
+     "rng": [
+      1,
+      2
+     ],
+     "a": "When harmful outcomes take longer to verify, can recording resolution times make a risk threshold certifiable? TrajCert assumes an upper bound on the mutual information between a binary outcome and its resolution category, including nonresolution.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "main-006",
+     "rng": [
+      3,
+      4
+     ],
+     "a": "Finer timing shifts the entire information profile by an observable constant. The sharp risk interval is derived, along with an exact characterization of when the shift changes what any sequential procedure can achieve.",
+     "a_base_unchanged": false,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "main-006",
+     "rng": [
+      5,
+      6
+     ],
+     "a": "If the sharp upper endpoint reaches the threshold, every uniformly valid rule has probability at most its error level of ever certifying. Below the threshold, eventual certification with probability one is attainable.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "e294af96e581b86240589a52e7a574f66c394be267e7d313f274880e7ce3f8ad",
+     "words": 100,
+     "accepted": [
+      "When harmful outcomes take longer to verify, can recording resolution times make a risk threshold certifiable? TrajCert assumes an upper bound on the mutual information between a binary outcome and its resolution category, including nonresolution.",
+      "Finer timing shifts the entire information profile by an observable constant. The sharp risk interval is derived, along with an exact characterization of when the shift changes what any sequential procedure can achieve.",
+      "If the sharp upper endpoint reaches the threshold, no uniformly valid procedure can ever certify with probability greater than the specified error rate. Below the threshold, eventual certification with probability one is possible."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J011": {
+   "spans": [
+    {
+     "unit": "identification-002",
+     "rng": [
+      1,
+      4
+     ],
+     "a": "Consider a single population under a fixed adjudication protocol. Each case has a binary outcome $Y$, with $Y=1$ indicating harm, whether or not adjudication finishes. Its risk is $\\theta=P(Y=1)$. A resolution time $T$, possibly infinite, is grouped using fixed cut points $0=t_0<t_1<\\cdots<t_K=H$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-002",
+     "rng": [
+      5,
+      8
+     ],
+     "a": "Write $Z=k$ for resolution in $(t_{k-1},t_k]$ (including time zero in the first band), and $Z=*$ for $T>H$. Once a case reaches age $H$, $Z$ is observed and, if $Z\\ne *$, so is an accurate label $Y$. Let $R=1\\{Z\\ne *\\}$. The endpoint record retains $R$ and the same observed labels.",
+     "a_base_unchanged": false,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-003",
+     "rng": [
+      1,
+      3
+     ],
+     "a": "The observable law $p$ has $2K+1$ masses\n\\[\n a_k=P(Y=1,Z=k),\\quad b_k=P(Y=0,Z=k),\\quad c=P(Z=*).\n\\]\nWrite $a=\\sum_k a_k$, $b=\\sum_k b_k$ and $r=a+b=1-c$. The sole free cell is $u=P(Y=1,Z=*)\\in[0,c]$, since the other missing cell has mass $c-u$. Thus $\\theta=a+u$.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "identification-003",
+     "rng": [
+      4,
+      7
+     ],
+     "a": "For example, suppose the early and late pairs are $(.01,.49)$ and $(.09,.21)$, with $c=.20$. Of every hundred cases in population proportions, ten are known errors and twenty remain open. Five hidden errors per hundred would give $u=.05$ and risk $.15$. Without a restriction the risk spans $[.10,.30]$.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "8a2a84c32b651410d012b8740abc1eaf76e60b606cf9b0b3f0efa8f0eae65d2d",
+     "words": 169,
+     "accepted": [
+      "Suppose there is one population and some standard procedure of adjudication. For each case we have a binary variable $Y$, equal to 1 if there has been harm, independently of whether the procedure comes to an end. Its risk is $\\theta=P(Y=1)$. A resolution time $T$ (which may be infinite) is banded at pre-specified times $0=t_0<t_1<\\cdots<t_K=H$.",
+      "Write $Z=k$ for resolution in $(t_{k-1},t_k]$ (including time zero in the first band), and $Z=*$ for $T>H$. If the case has aged $H$, then $Z$ is known, and, provided $Z\\ne *$, $Y$ is also correctly ascertained. We let $R=1\\{Z\\ne *\\}$. All the records in the endpoint data contain $R$ and the corresponding values of $Y$.",
+      "The observable law $p$ has $2K+1$ masses\n\\[\n a_k=P(Y=1,Z=k),\\quad b_k=P(Y=0,Z=k),\\quad c=P(Z=*).\n\\]\nWrite $a=\\sum_k a_k$, $b=\\sum_k b_k$ and $r=a+b=1-c$. The sole free cell is $u=P(Y=1,Z=*)\\in[0,c]$, since the other missing cell has mass $c-u$. Thus $\\theta=a+u$.",
+      "For example, suppose the early and late pairs are $(.01,.49)$ and $(.09,.21)$, with $c=.20$. Of every hundred cases in population proportions, ten are known errors and twenty remain open. Five hidden errors per hundred would give $u=.05$ and risk $.15$. Without a restriction the risk spans $[.10,.30]$."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J012": {
+   "spans": [
+    {
+     "unit": "identification-005",
+     "rng": [
+      1,
+      4
+     ],
+     "a": "For the completion indexed by $u$, impose $I(Y;Z)\\le\\rho$, where $0\\le\\rho<\\infty$ and logarithms are natural. The variable $Z$ excludes the label itself. Including it would charge the budget for the act of observing the outcome. For $h(x)=-x\\log x-(1-x)\\log(1-x)$ use $0\\log0=0$ and set\n\\[\n m(s,t)=(s+t)h\\{s/(s+t)\\},\\quad m(0,0)=0,\\qquad\n D=\\sum_{k=1}^K m(a_k,b_k).\n\\]\nSubtracting conditional entropy from marginal entropy gives the profile\n\\begin{equation}\\label{eq:profile}\n S_p(u)=h(a+u)-D-m(u,c-u).\n\\end{equation}\nEquivalently, put $\\tau=m(a,b)-D$ and, for $r>0$, $q=a/r$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-005",
+     "rng": [
+      5,
+      9
+     ],
+     "a": "Then\n\\begin{equation}\\label{eq:split}\n S_p(u)=\\tau+J(u),\\qquad\n J(u)=h(a+u)-r h(q)-c h(u/c),\n\\end{equation}\nwhere a term of zero weight vanishes. This is the chain rule for mutual information. The quantity $\\tau=rI(Y;Z\\mid R=1)$ measures observed heterogeneity, while $J=I(Y;R)$ compares resolved and unresolved risks. This is the weighted Jensen--Shannon divergence between Bernoulli laws with probabilities $q$ and $u/c$ when $0<c<1$. For the endpoint record $D=m(a,b)$, hence its entire profile is $J$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-006",
+     "rng": null,
+     "a": "Write $\\Theta(p,\\rho)$ for the set of risks attainable under the cap. For $0<c<1$, $S_p$ is strictly convex on $[0,c]$ with minimum $\\tau$ attained uniquely at $u_*=cq$. A budget below $\\tau$ is incompatible with $p$ and gives $\\Theta(p,\\rho)=\\varnothing$. Otherwise the sharp set is\n\\[\n \\Theta(p,\\rho)=[L,U]=a+\\{u\\in[0,c]:S_p(u)\\le\\rho\\}.\n\\]\nAt equality it is $\\{q\\}$. The upper endpoint is $a+c$ if $\\rho\\ge S_p(c)$, and otherwise $a$ plus the unique root of $S_p(u)=\\rho$ on $[u_*,c]$. The lower endpoint is $a$ if $\\rho\\ge S_p(0)$, and otherwise uses the root on $[0,u_*]$.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "a8756d52fd0cf245b8cfa01760081222a20566895f9e48fb58778a33d1f367d6",
+     "words": 199,
+     "accepted": [
+      "For each completion with index $u$, we require $I(Y;Z)\\le\\rho$, where $0\\le\\rho<\\infty$ (with natural logarithms). Note that $Z$ does not include the label. Including it would charge the budget for the act of observing the outcome. With $h(x)=-x\\log x-(1-x)\\log(1-x)$ and $0\\log0=0$, define \n\\[\n m(s,t)=(s+t)h\\{s/(s+t)\\},\\quad m(0,0)=0,\\qquad\n D=\\sum_{k=1}^K m(a_k,b_k).\n\\]\n Subtracting the conditional entropies from the marginals gives the profile \n\\begin{equation}\\label{eq:profile}\n S_p(u)=h(a+u)-D-m(u,c-u).\n\\end{equation}\n Equivalently, set $\\tau=m(a,b)-D$ and let $q=a/r$ for $r>0$.",
+      "Then \n\\begin{equation}\\label{eq:split}\n S_p(u)=\\tau+J(u),\\qquad\n J(u)=h(a+u)-r h(q)-c h(u/c),\n\\end{equation}\n where a term of zero weight vanishes. This is the chain rule for mutual information. We interpret $\\tau=rI(Y;Z\\mid R=1)$ as a measure of observed heterogeneity and $J=I(Y;R)$ as a comparison of risk given resolution versus non-resolution. This is the weighted Jensen--Shannon divergence between Bernoulli laws with probabilities $q$ and $u/c$ when $0<c<1$. For the endpoint record $D=m(a,b)$, hence $\\tau=0$ so the whole profile equals $J$.",
+      "Write $\\Theta(p,\\rho)$ for the set of risks attainable under the cap. For $0<c<1$, $S_p$ is strictly convex on $[0,c]$ with minimum $\\tau$ attained uniquely at $u_*=cq$. A budget below $\\tau$ is incompatible with $p$ and gives $\\Theta(p,\\rho)=\\varnothing$. Otherwise the sharp set is\n\\[\n \\Theta(p,\\rho)=[L,U]=a+\\{u\\in[0,c]:S_p(u)\\le\\rho\\}.\n\\]\nAt equality it is $\\{q\\}$. The upper endpoint is $a+c$ if $\\rho\\ge S_p(c)$, and otherwise $a$ plus the unique root of $S_p(u)=\\rho$ on $[u_*,c]$. The lower endpoint is $a$ if $\\rho\\ge S_p(0)$, and otherwise uses the root on $[0,u_*]$."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J013": {
+   "spans": [
+    {
+     "unit": "identification-007",
+     "rng": null,
+     "a": "Continuity holds on the closed domain. In its interior, putting $v=u/c$ and $x=a+u=rq+cv$ gives\n\\[\n S'_p(u)=\\log\\frac{v(1-x)}{x(1-v)},\\qquad\n S''_p(u)=\\frac{1}{cv(1-v)}-\\frac{1}{x(1-x)}.\n\\]\nThe variance identity $x(1-x)=cv(1-v)+rq(1-q)+rc(v-q)^2$ makes the second derivative positive even for $q=0,1$. The first derivative has the sign of $v-q$, including the one-sided monotone cases. Substitution gives $J(cq)=0$. The sublevel set is therefore a closed interval with the stated endpoints. Conversely each point of this interval supplies nonnegative cells $(a_k,b_k)$ and $(u,c-u)$ summing to one. This joint law gives exactly the observed probabilities and satisfies the cap by~\\eqref{eq:profile}. If actual times are needed, assign each cell a time in its band and the open cases time infinity. Every candidate risk is attained.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-012",
+     "rng": null,
+     "a": "For every $u$, $S_F(u)-S_C(u)=\\Delta=D_C-D_F=\\tau_F-\\tau_C\\ge0$. Equality holds precisely when the positive-mass fine bands within each coarse band have equal harm rates. For $\\rho\\ge\\tau_F$,\n\\[\n \\Theta(F,\\rho)=\\Theta(C,\\rho-\\Delta)\\subseteq\\Theta(C,\\rho).\n\\]\nIf $0<c<1$ and $\\rho\\ge\\tau_F$, then $U_F<U_C$ exactly when $\\Delta>0$ and $\\rho<S_F(c)$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-013",
+     "rng": null,
+     "a": "The two terms involving $u$ in~\\eqref{eq:profile} agree. Within each nonempty coarse band the coarse rate is a weighted average of its fine rates. Strict concavity of $h$ gives the sign and equality condition after multiplication by the band mass. Translation gives the set identity. If the fine upper endpoint saturates, both endpoints equal $a+c$. Otherwise $u_F=U_F-a<c$ and $S_F(u_F)=\\rho$. A positive shift gives $S_C(u_F)<\\rho$, so continuity admits a larger coarse hidden mass. A zero shift gives identical sets.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "4cf7a38b78b6a6c92e7c7877fb29346f3a57b19012a727551aed7c6d7e47a754",
+     "words": 218,
+     "accepted": [
+      "Continuity extends to the whole closed domain. Inside, with $v=u/c$ and $x=a+u=rq+cv$, we obtain \n\\[\n S'_p(u)=\\log\\frac{v(1-x)}{x(1-v)},\\qquad\n S''_p(u)=\\frac{1}{cv(1-v)}-\\frac{1}{x(1-x)}.\n\\]\n Since $x(1-x)=cv(1-v)+rq(1-q)+rc(v-q)^2$, the second derivative is positive even for $q=0,1$. The first derivative has the same sign as $v-q$, which covers all monotone one-sided cases. Substitution gives $J(cq)=0$. The sublevel set is therefore a closed interval with the stated endpoints. Conversely each point of this interval supplies nonnegative cells $(a_k,b_k)$ and $(u,c-u)$ summing to one. This joint law gives exactly the observed probabilities and satisfies the cap by~\\eqref{eq:profile}. Times may be allocated to the various cells (within their respective ranges), and infinity to the remaining open cases. Every candidate risk is attained.",
+      "For every $u$, $S_F(u)-S_C(u)=\\Delta=D_C-D_F=\\tau_F-\\tau_C\\ge0$, with equality if and only if all the fine bands with positive mass inside a given coarse band have the same rate of harm. For $\\rho\\ge\\tau_F$, \n\\[\n \\Theta(F,\\rho)=\\Theta(C,\\rho-\\Delta)\\subseteq\\Theta(C,\\rho).\n\\]\n If $0<c<1$ and $\\rho\\ge\\tau_F$, then $U_F<U_C$ iff $\\Delta>0$ and $\\rho<S_F(c)$.",
+      "Both terms containing $u$ in~\\eqref{eq:profile} are the same. As the coarse rate in any non-empty coarse band is a weighted average of the rates of the constituent fine bands, strict concavity of $h$ gives the sign and equality condition after multiplication by the band mass. Translating back, the set identity holds. If the fine upper endpoint saturates, both endpoints equal $a+c$. Otherwise $u_F=U_F-a<c$, $S_F(u_F)=\\rho$ and a positive translation gives $S_C(u_F)<\\rho$, so continuity admits a larger coarse hidden mass. A zero shift gives identical sets."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J014": {
+   "spans": [
+    {
+     "unit": "identification-014",
+     "rng": [
+      1,
+      4
+     ],
+     "a": "The nesting property depends on how selection is restricted. For comparison, bound the odds ratio for closure between harmful and harmless cases among those still open at each band by $[1/2,2]$. Take the closure probability for harmless cases to be $1/10$ in each of two bands and the harmful probabilities to be $2/11$ and $1/19$. At risk $1/2$ these probabilities give odds ratios $2$ and $1/2$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-014",
+     "rng": [
+      5,
+      8
+     ],
+     "a": "Holding the resolved cells fixed, increasing $u$ lowers both ratios and decreasing $u$ raises both. Hence only risk $1/2$ is possible. Applying the same odds restriction once at the endpoint gives $[.40710,.66962]$ after rounding. Indeed the endpoint ratio is $a(c-u)/(bu)$, so the hidden mass ranges from $ac/(a+2b)$ to $2ac/(2a+b)$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-014",
+     "rng": [
+      9,
+      11
+     ],
+     "a": "Here the intervals happen to nest. If instead the harmful closure probability is $2/11$ in \\emph{both} bands, each conditional odds ratio equals two but the endpoint odds ratio is\n\\[\n \\frac{1-(9/11)^2}{(9/11)^2}\\bigg/\\frac{1-(9/10)^2}{(9/10)^2}\n =\\frac{40}{19}>2.\n\\]\nThe fine law then violates the coarse restriction. An information cap avoids this dependence on which risk sets enter the odds comparison.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-015",
+     "rng": null,
+     "a": "A population certificate requires compatibility and $U\\le\\beta$, for $0\\le\\beta\\le1$. In particular, an empty set cannot establish safety. The next result gives a decision boundary in information units.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "0d90fd576a78421adfeff8363d23fddc93b2431b0a2257de70defc1ee397ade4",
+     "words": 194,
+     "accepted": [
+      "The nesting property depends on how selection is restricted. As an example, suppose we require the odds ratio of closure for harmful versus harmless cells, given that the cell remains open at each band, to lie in $[1/2,2]$. Assume the probability of closure of a harmless cell is $1/10$ in each band, and those of a harmful cell $2/11$ and $1/19$. Then, with risk $1/2$, the corresponding odds ratios are $2$ and $1/2$.",
+      "Varying $u$ with the already resolved cells held constant will decrease both of these if $u$ increases, and increase them if $u$ decreases. Thus again only risk $1/2$ can satisfy the condition. Imposing the analogous condition on the odds ratio at the final band yields $[.40710,.66962]$ after rounding. Since the odds ratio there is $a(c-u)/(bu)$, the range of possible amounts of hidden mass is $ac/(a+2b)$ to $2ac/(2a+b)$.",
+      "Here the intervals happen to nest. But if the probability of closure of a harmful cell were $2/11$ in \\emph{both} bands, both conditional odds ratios would be 2, while the final odds ratio would be \n\\[\n \\frac{1-(9/11)^2}{(9/11)^2}\\bigg/\\frac{1-(9/10)^2}{(9/10)^2}\n =\\frac{40}{19}>2.\n\\]\n So the fine law would exceed the limit set by the coarse one. An information cap avoids this dependence on which risk sets enter the odds comparison.",
+      "A population certificate requires compatibility and $U\\le\\beta$, for $0\\le\\beta\\le1$. In particular, an empty set cannot establish safety. A threshold in terms of information is provided by the following."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J015": {
+   "spans": [
+    {
+     "unit": "identification-016",
+     "rng": null,
+     "a": "Suppose $0<c<1$. For $\\beta<q$ no compatible budget certifies. For $\\beta\\ge a+c$ every compatible budget certifies. For $q\\le\\beta<a+c$ the certifying budgets are exactly\n\\begin{equation}\\label{eq:front}\n [\\tau,B(\\beta)],\\qquad B(\\beta)=\\tau+J(\\beta-a).\n\\end{equation}\nIn this last case a switch from a compatible coarse failure to a fine certificate occurs precisely for budgets in\n\\[\n [\\tau_F,B_F(\\beta)]\\ \\cap\\ (B_C(\\beta),\\infty).\n\\]\nIts length is $\\min\\{\\Delta,J(\\beta-a)\\}$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-017",
+     "rng": null,
+     "a": "Every nonempty interval contains $a+cq=q$. On the increasing branch, the largest allowed hidden mass is at most $\\beta-a<c$ exactly when $\\rho\\le S_p(\\beta-a)$. This includes equality at the minimum. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $B_F-B_C=\\Delta$ and $B_F-\\tau_F=J(\\beta-a)$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-008",
+     "rng": null,
+     "a": "There are no gaps in the interval because the observed table leaves one continuous degree of freedom and the information cap cuts out a convex subset of it. The same argument shows why the compatibility floor is observable. At the minimizing completion the missing group has exactly the resolved harm rate, so only differences among observed bands contribute information.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "identification-009",
+     "rng": [
+      1,
+      4
+     ],
+     "a": "If $c=0$, risk equals $a$ and compatibility requires $\\rho\\ge h(a)-D$. If $r=0$, $Z$ is constant, the floor is zero and all risks in $[0,1]$ are possible. No division by a vanishing cell is needed. The sharpness argument explains why a general optimization over joint laws gives the same answer under these constraints.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "a949e3714f0b325c0f609fd34d4c38bb6c7d5595bd89986b3b242a76f44f4bdd",
+     "words": 206,
+     "accepted": [
+      "Let $0<c<1$. There are no certifying budgets if $\\beta<q$. All compatible budgets certify if $\\beta\\ge a+c$. If $q\\le\\beta<a+c$, then the set of certifying budgets is given by \n\\begin{equation}\\label{eq:front}\n [\\tau,B(\\beta)],\\qquad B(\\beta)=\\tau+J(\\beta-a).\n\\end{equation}\n A change from a compatible coarse failure to a fine certification occurs precisely for budgets in \n\\[\n [\\tau_F,B_F(\\beta)]\\ \\cap\\ (B_C(\\beta),\\infty).\n\\]\n an interval of length $\\min\\{\\Delta,J(\\beta-a)\\}$.",
+      "Since $a+cq=q$ lies in any nonempty interval, the maximum permissible value of the hidden mass on the increasing part of the curve is at most $\\beta-a<c$ exactly when $\\rho\\le S_p(\\beta-a)$, with equality at the minimum. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $B_F-B_C=\\Delta$ and $B_F-\\tau_F=J(\\beta-a)$.",
+      "There are no gaps in the interval because the observed table leaves one continuous degree of freedom and the information cap cuts out a convex subset of it. The same argument shows why the compatibility floor is observable. At the minimizing completion the missing group has exactly the resolved harm rate, so only differences among observed bands contribute information.",
+      "When $c=0$ the risk is $a$, and we must have $\\rho\\ge h(a)-D$ for compatibility. If $r=0$ then $Z$ is degenerate, the floor is zero and any risk level in $[0,1]$ may occur. No division by a vanishing cell is needed. The sharpness argument explains why a general optimization over joint laws gives the same answer under these constraints."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J016": {
+   "spans": [
+    {
+     "unit": "identification-009",
+     "rng": [
+      5,
+      8
+     ],
+     "a": "Computing $a,b,D$ takes $O(K)$ arithmetic operations. Each subsequent evaluation has constant cost. Bisection to absolute endpoint error $\\epsilon>0$ needs at most $\\lceil\\log_2\\max(1,c/\\epsilon)\\rceil$ halvings per branch in exact arithmetic. This count excludes the bit cost of evaluating logarithms and the cost of sampling uncertainty.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "identification-018",
+     "rng": [
+      1,
+      5
+     ],
+     "a": "At $\\beta=q$ the fine certificate can occur at a single budget even though the window has zero length. For a threshold just above $q$, the width can be small even with a large timing contrast. The gain shifts the entire certifying interval, including its lower limit. If instead the analyst fixes the residual allowance $\\rho-\\tau$ for the unknown association with closure, all partitions give identical risk intervals. This distinction matters when eliciting the sensitivity assumption.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "identification-018",
+     "rng": [
+      6,
+      10
+     ],
+     "a": "For the early and late pairs in Section~\\ref{sec:model}, the harm rate among resolved cases is $.125$ and $\\tau_F=.06914$ nats. At $\\beta=.18$, the endpoint frontier is $.03538$ and the two-band frontier is $.10451$. A cap of $.08$ therefore certifies with two bands. A cap of $.05$ would instead contradict the observed timing contrast. Figure~\\ref{fig:sensitivity} illustrates the same calculation for a population with eight bands.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "01731c0db78bdd45cde3687642cee74592b49e38dd5259d44356547e0999866b",
+     "words": 181,
+     "accepted": [
+      "Calculation of $a,b,D$ requires $O(K)$ operations; all further calculations are $O(1)$. The number of bisections required to achieve an absolute endpoint error of less than $\\epsilon$ is no more than $\\lceil\\log_2\\max(1,c/\\epsilon)\\rceil$ on each branch in exact arithmetic. This does not include the cost of computing logs or the cost of sampling uncertainty.",
+      "At $\\beta=q$ the fine certificate can occur at a single budget even though the window has zero length. For a threshold just above $q$, the width can be small even with a large timing contrast. The gain shifts the entire certifying interval, including its lower limit. If instead the analyst fixes the residual allowance $\\rho-\\tau$ for the unknown association with closure, all partitions give identical risk intervals. This distinction matters when eliciting the sensitivity assumption.",
+      "For the early and late pairs in Section~\\ref{sec:model}, the harm rate among resolved cases is $.125$ and $\\tau_F=.06914$ nats. At $\\beta=.18$, the endpoint frontier is $.03538$ and the two-band frontier is $.10451$. A cap of $.08$ therefore certifies with two bands. A cap of $.05$ would instead contradict the observed timing contrast. Figure~\\ref{fig:sensitivity} illustrates the same calculation for a population with eight bands."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J017": {
+   "spans": [
+    {
+     "unit": "limits-002",
+     "rng": [
+      1,
+      3
+     ],
+     "a": "Suppose a service has collected many cases and still cannot certify. Would a more powerful statistical method suffice, or must the service change what it records? To separate these possibilities, consider independent cases from any common joint law satisfying the cap.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-002",
+     "rng": [
+      4,
+      7
+     ],
+     "a": "A rule sees just the successive mature categories. Let $T_{\\rm cert}$ be its first certificate time, a stopping time for the mature prefixes and any law-independent auxiliary randomization, with value $\\infty$ if it never certifies. For fixed $0<\\beta<1$ and $0<\\delta<1$, call a rule \\emph{valid} if\n\\[\n \\sup_{\\theta>\\beta,\\ I(Y;Z)\\le\\rho}\n P(T_{\\rm cert}<\\infty)\\le\\delta ,\n\\]\nwhere the supremum ranges over full laws. The question is when a valid rule can have power one, meaning eventual certification with probability one.",
+     "a_base_unchanged": false,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-004",
+     "rng": null,
+     "a": "Let $\\mathcal N$ be the set of observable distributions admitting at least one completion with $\\theta\\ge\\beta$ and $I(Y;Z)\\le\\rho$. This set includes equality even though the false-certificate criterion uses strict inequality. It is compact as the continuous image of a closed subset of the finite joint probability simplex. For a compatible $p$, membership in $\\mathcal N$ is equivalent to $U(p,\\rho)\\ge\\beta$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "ecfc6b9f0befeb17a50d98616f59ccd212204ccf68b6a32585b621f8514d9b08",
+     "words": 170
+    },
+    "2": {
+     "note": "next draft (Draft 2/5) of same request",
+     "words": 170,
+     "accepted": [
+      "Suppose a large number of cases have been observed and the service still cannot certify. Can some stronger method achieve certification, or does the nature of data recorded require change? To distinguish between these alternatives, consider independent cases from any common joint law satisfying the cap.",
+      "The rule observes only the sequence of successively matured categories. Let $T_{\\rm cert}$, the time of first certificate, be a stopping time relative to these sequences, augmented by an arbitrary (distribution-free) randomization. We take $T_{\\rm cert}=\\infty$ if no certificate ever occurs. A rule is valid for given $0<\\beta<1$ and $0<\\delta<1$ if\n\n\\[\n \\sup_{\\theta>\\beta,\\ I(Y;Z)\\le\\rho}\n P(T_{\\rm cert}<\\infty)\\le\\delta ,\n\\]\n \nthe supremum being over all possible laws. The question is when a valid rule can have power one, meaning eventual certification with probability one.",
+      "Denote by $\\mathcal N$ all distributions on the observable variables which can be completed to satisfy $\\theta\\ge\\beta$ and $I(Y;Z)\\le\\rho$. Equality is allowed here, even though the false-certificate criterion uses strict inequality. It is compact as the continuous image of a closed subset of the finite joint probability simplex. For a compatible $p$, $p\\in\\mathcal N$ iff $U(p,\\rho)\\ge\\beta$."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "2"
+  },
+  "J018": {
+   "spans": [
+    {
+     "unit": "limits-005",
+     "rng": null,
+     "a": "At any compatible $p$ with $U(p,\\rho)\\ge\\beta$, every valid rule certifies with probability at most $\\delta$, over its entire lifetime. A single valid rule has power one at every compatible $p$ with $U(p,\\rho)<\\beta$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-006",
+     "rng": null,
+     "a": "For a completion with risk above $\\beta$, validity gives the assertion because every completion induces the same observation sequence in distribution. At equality, independently change each zero label to one with probability $\\epsilon$, leaving $Z$ fixed. This is a stochastic transformation of $Y$, so data processing preserves the information cap. The new risk is $\\beta+\\epsilon(1-\\beta)$. Coupling the two sequences gives probability at most $n\\epsilon$ of any change through time $n$. Thus $P_p(T_{\\rm cert}\\le n)\\le\\delta+n\\epsilon$. Send $\\epsilon$ to zero and then $n$ to infinity.\n\nFor the converse, put $d=2K+1$, write $\\widehat p_n$ for the empirical category frequencies and define\n\\[\n \\mathcal I(p)=\\min_{w\\in\\mathcal N}\\mathrm{KL}(p\\Vert w),\\qquad\n \\mathrm{KL}(p\\Vert w)=\\sum_{i:p_i>0}p_i\\log(p_i/w_i),\n\\]\nusing infinity at a positive mass divided by zero. A full-support independent law with harm probability $\\beta$ gives a finite objective. Compactness and lower semicontinuity give a minimum and make $\\mathcal I$ lower semicontinuous. It vanishes precisely on $\\mathcal N$. Stop at the first $n\\ge1$ satisfying\n\\begin{equation}\\label{eq:benchmark}\n n\\mathcal I(\\widehat p_n)\\ge\n \\log\\{(n+1)^d n(n+1)/\\delta\\}.\n\\end{equation}\nUnder $w\\in\\mathcal N$, each empirical vector $v$ has probability at most $\\exp\\{-n\\mathrm{KL}(v\\Vert w)\\}$, by comparing its likelihood with that under $v$. There are at most $(n+1)^d$ such vectors. Summing over them and then over $n$ gives the error bound $\\sum_{n\\ge1}\\delta/[n(n+1)]=\\delta$. Off $\\mathcal N$, the strong law and lower semicontinuity give $\\liminf_n\\mathcal I(\\widehat p_n)\\ge\\mathcal I(p)>0$ almost surely. The threshold grows logarithmically.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-007",
+     "rng": null,
+     "a": "The distinction at equality matters. A known population with upper endpoint $\\beta$ meets the safety requirement. A sample from this population can be arbitrarily hard to distinguish from a population that violates it.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "limits-008",
+     "rng": null,
+     "a": "For nested records and a cap valid at the finer resolution, timing moves the problem from power at most $\\delta$ to attainable power one exactly when\n\\[\n U_F<\\beta\\le U_C .\n\\]\nFor $0<c<1$ and $q<\\beta\\le a+c$, this is equivalent to\n\\begin{equation}\\label{eq:window}\n \\rho\\in[\\max\\{\\tau_F,B_C(\\beta)\\},B_F(\\beta)),\n \\qquad B_j(a+c)=S_j(c),\\quad j=C,F.\n\\end{equation}\nOutside this threshold range there is no switch.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-009",
+     "rng": null,
+     "a": "The equal-proportion lift in Section~\\ref{sec:value} makes every adverse coarse completion possible under the fine cap when timing is hidden. Apply Theorem~\\ref{thm:limit} at each resolution. On the strictly increasing branch, $U_j<\\beta$ holds exactly below $S_j(\\beta-a)$ for a compatible budget, including at the support limit $\\beta=a+c$. Both intervals contain $q$ and end at or below $a+c$.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "limits-010",
+     "rng": null,
+     "a": "The open and closed ends in~\\eqref{eq:window} reverse the frontier conventions in Theorem~\\ref{thm:frontier}. Inside the window no increase in endpoint sample size can match the power attainable with timing.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-013",
+     "rng": null,
+     "a": "Suppose $p\\notin\\mathcal N$. Any valid rule of power one at $p$ satisfies\n\\[\n E_p T_{\\rm cert}\\ \\ge\\ \\frac{\\log(1/\\delta)}{\\mathcal I(p)}.\n\\]\nFor~\\eqref{eq:benchmark}, the ratio of the two sides tends to one as $\\delta\\downarrow0$ at fixed $p$ and partition. For nested partitions, $\\mathcal I_F(p_F)\\ge\\mathcal I_C(p_C)$. If $p_F$ has full support, equality holds exactly when some minimizing coarse law lifts to $\\mathcal N_F$ by preserving the conditional fine-band proportions of $p_F$ within each observed coarse category, separately for each label.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "limits-014",
+     "rng": null,
+     "a": "Fix $w\\in\\mathcal N$ with finite divergence. The expected log likelihood ratio through $T_{\\rm cert}\\wedge n$ equals $E_p(T_{\\rm cert}\\wedge n)\\mathrm{KL}(p\\Vert w)$ by conditioning each increment on the past. Mapping the stopped record, including any auxiliary randomness, to the event of a certificate by $n$ can only decrease divergence. The event probabilities tend to one under $p$ and to at most $\\delta$ under $w$, by the first part of Theorem~\\ref{thm:limit}. Taking limits and minimizing the divergence gives the bound.\n\nFor $0<\\eta<\\mathcal I(p)$, some neighborhood of $p$ has $\\mathcal I>\\mathcal I(p)-\\eta$. Outside it the empirical frequency probability is bounded by $(n+1)^d e^{-n b}$ for some $b>0$, by the same likelihood argument and the positive minimum of $\\mathrm{KL}(\\cdot\\Vert p)$ on the closed complement (take any finite positive lower bound if the minimum is infinite). Fix $\\gamma>0$. For all sufficiently small $\\delta$ and every\n\\[\n n\\ge n_0=\\left\\lceil\\frac{(1+\\gamma)\\log(1/\\delta)}{\\mathcal I(p)-\\eta}\\right\\rceil,\n\\]\nthe threshold in~\\eqref{eq:benchmark} divided by $n$ is below $\\mathcal I(p)-\\eta$, since $\\log(n+1)/n$ decreases. Failure to stop by $n$ therefore requires leaving that neighborhood at $n$. Summing the tail gives $E_p T_{\\rm cert}\\le n_0+o(1)$. Let $\\gamma,\\eta$ decrease to zero.\n\nEach fine null law maps to a coarse null law. By the chain rule, its divergence from the data law, in the order $\\mathrm{KL}(p_F\\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The minimum is attained. With full support, equality requires a coarse minimizer and zero divergence in every conditional distribution. Conversely the specified lift has exactly the coarse divergence.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "limits-015",
+     "rng": null,
+     "a": "In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\\beta$, this added cost rules out the lift and the rate increases strictly. These statements concern optimal first-order performance. The computable rule below uses coordinate intervals, whose sampling cost can increase with the number of bands.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "538990d88c1427b7500ae537a86619f6de93d63484a478a66902750a95aace80",
+     "words": 795,
+     "accepted": [
+      "For all compatible $p$ with $U(p,\\rho)\\ge\\beta$, any valid rule has total power at most $\\delta$ over all time. A single valid rule has power one at every compatible $p$ with $U(p,\\rho)<\\beta$.",
+      "For a completion with risk above $\\beta$, validity gives the assertion because every completion induces the same observation sequence in distribution. At equality, independently change each zero label to one with probability $\\epsilon$. Since $Z$ is unchanged, this defines a stochastic mapping from $Y$; hence, by data processing, the information cap is preserved. Risk becomes $\\beta+\\epsilon(1-\\beta)$. Coupling the two sequences gives probability at most $n\\epsilon$ of any change through time $n$. Thus $P_p(T_{\\rm cert}\\le n)\\le\\delta+n\\epsilon$. Send $\\epsilon$ to zero and then $n$ to infinity. For the converse, put $d=2K+1$, write $\\widehat p_n$ for the empirical category frequencies and define\n\\[\n \\mathcal I(p)=\\min_{w\\in\\mathcal N}\\mathrm{KL}(p\\Vert w),\\qquad\n \\mathrm{KL}(p\\Vert w)=\\sum_{i:p_i>0}p_i\\log(p_i/w_i),\n\\]\nusing infinity at a positive mass divided by zero. A full-support independent law with harm probability $\\beta$ gives a finite objective. Compactness and lower semicontinuity give a minimum and make $\\mathcal I$ lower semicontinuous. It vanishes precisely on $\\mathcal N$. Stop at the first $n\\ge1$ satisfying\n\\begin{equation}\\label{eq:benchmark}\n n\\mathcal I(\\widehat p_n)\\ge\n \\log\\{(n+1)^d n(n+1)/\\delta\\}.\n\\end{equation}\nUnder $w\\in\\mathcal N$, each empirical vector $v$ has probability at most $\\exp\\{-n\\mathrm{KL}(v\\Vert w)\\}$, by comparing its likelihood with that under $v$. There are at most $(n+1)^d$ such vectors. Summing over them and then over $n$ gives the error bound $\\sum_{n\\ge1}\\delta/[n(n+1)]=\\delta$. Off $\\mathcal N$, the strong law and lower semicontinuity give $\\liminf_n\\mathcal I(\\widehat p_n)\\ge\\mathcal I(p)>0$ almost surely. The threshold grows logarithmically.",
+      "The distinction at equality matters. A known population with upper endpoint $\\beta$ meets the safety requirement. A sample from this population can be arbitrarily hard to distinguish from a population that violates it.",
+      "For nested records and a cap valid at the finer resolution, timing moves the problem from power at most $\\delta$ to attainable power one exactly when\n\\[\n U_F<\\beta\\le U_C .\n\\] For $0<c<1$ and $q<\\beta\\le a+c$, this is equivalent to\n\\begin{equation}\\label{eq:window}\n \\rho\\in[\\max\\{\\tau_F,B_C(\\beta)\\},B_F(\\beta)),\n \\qquad B_j(a+c)=S_j(c),\\quad j=C,F.\n\\end{equation}\nOutside this threshold range there is no switch.",
+      "The equal-proportion lift in Section~\\ref{sec:value} makes every adverse coarse completion possible under the fine cap when timing is hidden. Apply Theorem~\\ref{thm:limit} at each resolution. On the strictly increasing branch, $U_j<\\beta$ holds exactly below $S_j(\\beta-a)$ for a compatible budget, including at the support limit $\\beta=a+c$. Both intervals contain $q$ and end at or below $a+c$.",
+      "The open and closed ends in~\\eqref{eq:window} correspond to the opposite endpoint types in Theorem~\\ref{thm:frontier}. Inside the window no increase in endpoint sample size can match the power attainable with timing.",
+      "Suppose $p\\notin\\mathcal N$. Any valid rule of power one at $p$ satisfies\n\\[\n E_p T_{\\rm cert}\\ \\ge\\ \\frac{\\log(1/\\delta)}{\\mathcal I(p)}.\n\\]\nFor~\\eqref{eq:benchmark}, the ratio of the two sides tends to one as $\\delta\\downarrow0$ at fixed $p$ and partition. For nested partitions, $\\mathcal I_F(p_F)\\ge\\mathcal I_C(p_C)$. If $p_F$ has full support, equality holds exactly when some minimizing coarse law lifts to $\\mathcal N_F$ by preserving the conditional fine-band proportions of $p_F$ within each observed coarse category, separately for each label.",
+      "Fix $w\\in\\mathcal N$ with finite divergence. The expected log likelihood ratio through $T_{\\rm cert}\\wedge n$ equals $E_p(T_{\\rm cert}\\wedge n)\\mathrm{KL}(p\\Vert w)$ by conditioning each increment on the past. Mapping the stopped record, including any auxiliary randomness, to the event of a certificate by $n$ can only decrease divergence. The event probabilities tend to one under $p$ and to at most $\\delta$ under $w$, by the first part of Theorem~\\ref{thm:limit}. Taking limits and minimizing the divergence gives the bound.\n\nFor $0<\\eta<\\mathcal I(p)$, some neighborhood of $p$ has $\\mathcal I>\\mathcal I(p)-\\eta$. Outside it the empirical frequency probability is bounded by $(n+1)^d e^{-n b}$ for some $b>0$, by the same likelihood argument and the positive minimum of $\\mathrm{KL}(\\cdot\\Vert p)$ on the closed complement (take any finite positive lower bound if the minimum is infinite). Fix $\\gamma>0$. For all sufficiently small $\\delta$ and every\n\\[\n n\\ge n_0=\\left\\lceil\\frac{(1+\\gamma)\\log(1/\\delta)}{\\mathcal I(p)-\\eta}\\right\\rceil,\n\\]\nthe threshold in~\\eqref{eq:benchmark} divided by $n$ is below $\\mathcal I(p)-\\eta$, since $\\log(n+1)/n$ decreases. Failure to stop by $n$ therefore requires leaving that neighborhood at $n$. Summing the tail gives $E_p T_{\\rm cert}\\le n_0+o(1)$. Let $\\gamma,\\eta$ decrease to zero.\n\nEach fine null law maps to a coarse null law. By the chain rule, its divergence from the data law, in the order $\\mathrm{KL}(p_F\\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The minimum is attained. With full support, equality requires a coarse minimizer and zero divergence in every conditional distribution. Conversely the specified lift has exactly the coarse divergence.",
+      "In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\\beta$, this added cost rules out the lift and the rate increases strictly. These statements concern optimal first-order performance. The computable rule below uses coordinate intervals, whose sampling cost can increase with the number of bands."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J019": {
+   "spans": [
+    {
+     "unit": "limits-014",
+     "rng": [
+      1,
+      6
+     ],
+     "a": "Fix $w\\in\\mathcal N$ with finite divergence. The expected log likelihood ratio through $T_{\\rm cert}\\wedge n$ equals $E_p(T_{\\rm cert}\\wedge n)\\mathrm{KL}(p\\Vert w)$ by conditioning each increment on the past. Mapping the stopped record, including any auxiliary randomness, to the event of a certificate by $n$ can only decrease divergence. The event probabilities tend to one under $p$ and to at most $\\delta$ under $w$, by the first part of Theorem~\\ref{thm:limit}. Taking limits and minimizing the divergence gives the bound.\n\nFor $0<\\eta<\\mathcal I(p)$, some neighborhood of $p$ has $\\mathcal I>\\mathcal I(p)-\\eta$.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-014",
+     "rng": [
+      7,
+      12
+     ],
+     "a": "Outside it the empirical frequency probability is bounded by $(n+1)^d e^{-n b}$ for some $b>0$, by the same likelihood argument and the positive minimum of $\\mathrm{KL}(\\cdot\\Vert p)$ on the closed complement (take any finite positive lower bound if the minimum is infinite). Fix $\\gamma>0$. For all sufficiently small $\\delta$ and every\n\\[\n n\\ge n_0=\\left\\lceil\\frac{(1+\\gamma)\\log(1/\\delta)}{\\mathcal I(p)-\\eta}\\right\\rceil,\n\\]\nthe threshold in~\\eqref{eq:benchmark} divided by $n$ is below $\\mathcal I(p)-\\eta$, since $\\log(n+1)/n$ decreases. Failure to stop by $n$ therefore requires leaving that neighborhood at $n$. Summing the tail gives $E_p T_{\\rm cert}\\le n_0+o(1)$. Let $\\gamma,\\eta$ decrease to zero.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "limits-014",
+     "rng": [
+      13,
+      17
+     ],
+     "a": "Each fine null law maps to a coarse null law. By the chain rule, its divergence from the data law, in the order $\\mathrm{KL}(p_F\\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The minimum is attained. With full support, equality requires a coarse minimizer and zero divergence in every conditional distribution. Conversely the specified lift has exactly the coarse divergence.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "inference-002",
+     "rng": null,
+     "a": "The benchmark in~\\eqref{eq:benchmark} requires a divergence minimization over the composite null at each look. For monitoring across several thresholds and information budgets, TrajCert constructs a single confidence region for the observable law. This section shows how to reuse that region and how to decide a fixed threshold in linear time when a direct bound suffices.",
+     "a_base_unchanged": false,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "inference-004",
+     "rng": null,
+     "a": "Fix the source population, horizon, partition and label protocol before monitoring. Index cases in enrollment order, adding each once at maturity, including unresolved cases. Require the conditional distribution of each new category given the past categories to be the same vector $p$. Independent sampling under a fixed full law is sufficient. Assume a common target risk and a valid cap for that law. Sorting by completion time can change the sampling law. A change in referral policy, dependence within a cluster or a drifting error rate can also violate the condition. New monitoring epochs require their own justification and error allocation.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-005",
+     "rng": null,
+     "a": "Let $d=2K+1$. For $n\\ge 1$, denote the count of one category among $n$ cases by $s$ and write $\\mathrm B$ for the beta function. For a candidate probability $x$ use the Jeffreys mixture likelihood ratio~\\cite{howard2021}\n\\begin{equation}\\label{eq:mix}\n M_n(x)=\n \\frac{\\mathrm B(s+1/2,n-s+1/2)}\n {\\mathrm B(1/2,1/2)x^s(1-x)^{n-s}} .\n\\end{equation}\nUse $0^0=1$ and assign infinity at zero likelihood. For each coordinate intersect the intervals $M_n(x)\\le d/\\delta$ over monitored prefixes up to $n$, then intersect their product with the probability simplex to form $\\mathcal C_n$. Here $0<\\delta<1$. Convexity of the negative log likelihood for a binomial count in $x$ gives intervals. Define\n\\[\n \\mathcal T_n(\\rho)=\\bigcup_{p'\\in\\mathcal C_n}\\Theta(p',\\rho),\\qquad\n V_n(\\rho)=\\sup\\mathcal T_n(\\rho).\n\\]\nAn empty running confidence region stops monitoring for that stream. A nonempty region with no compatible completion is a model diagnostic. The exact procedure withholds certification in that case. For the purpose of bounding risk set $V_n=1$ on emptiness.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-006",
+     "rng": null,
+     "a": "With probability at least $1-\\delta$, simultaneously at all monitored times and for every budget compatible with $p$, $\\Theta(p,\\rho)\\subseteq\\mathcal T_n(\\rho)$. If a reported upper enclosure $\\overline V_n$ dominates $V_n$ whenever the union is nonempty, a rule issuing certificates only when $\\overline V_n\\le\\beta$ satisfies\n\\[\n P\\{\\exists n:\\text{certificate at }n\\text{ and }\\theta>\\beta\\}\\le\\delta\n\\]\nunder the true information cap.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "inference-007",
+     "rng": null,
+     "a": "For the true coordinate $x$ in $(0,1)$, the likelihood ratio against each fixed Bernoulli alternative is a nonnegative martingale. Conditional expectation of its next factor is the sum of the two alternative probabilities. At $x=0,1$ the single possible observation gives expectation at most one. Mixing with the beta$(1/2,1/2)$ density gives~\\eqref{eq:mix}, a nonnegative supermartingale starting at one. Ville's inequality bounds the probability of crossing the threshold by $\\delta/d$. A union bound over coordinates gives $p\\in\\mathcal C_n$ for every $n$, with no independence requirement across coordinates. On this event the union contains the entire risk set at $p$ for each compatible budget. The actual completion belongs to that set whenever its information is at most $\\rho$. Hence every issued certificate covers the actual risk on this event.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "65488627fc5a1a38814b0871a000ec05f9bd94d4d80f49050999dcf4bfb1c6b8",
+     "words": 698,
+     "accepted": [
+      "Fix $w\\in\\mathcal N$ with finite divergence. The expected log likelihood ratio through $T_{\\rm cert}\\wedge n$ equals $E_p(T_{\\rm cert}\\wedge n)\\mathrm{KL}(p\\Vert w)$ by conditioning each increment on the past. Any mapping of the stopped process, together with whatever extra randomization is needed, to the event of a certificate by $n$ can only decrease divergence. The probabilities of these events tend to one under $p$ and to at most $\\delta$ under $w$, by the first part of Theorem~\\ref{thm:limit}. Taking limits and minimizing the divergence gives the bound. For $0<\\eta<\\mathcal I(p)$, some neighborhood of $p$ has $\\mathcal I>\\mathcal I(p)-\\eta$.",
+      "Outside that neighborhood the probability of the empirical frequencies is at most $(n+1)^d e^{-n b}$ for some $b>0$. This follows from the same likelihood argument and the positive minimum of $\\mathrm{KL}(\\cdot\\Vert p)$ on the closed complement (take any finite positive lower bound if the minimum is infinite). Fix $\\gamma>0$. For all sufficiently small $\\delta$ the threshold in~\\eqref{eq:benchmark}, divided by $n$, is below $\\mathcal I(p)-\\eta$ for all\n\\[\n n\\ge n_0=\\left\\lceil\\frac{(1+\\gamma)\\log(1/\\delta)}{\\mathcal I(p)-\\eta}\\right\\rceil,\n\\]\nsince $\\log(n+1)/n$ decreases. Failure to stop by $n$ therefore requires leaving that neighborhood at $n$. Summing the tail gives $E_p T_{\\rm cert}\\le n_0+o(1)$. Let $\\gamma,\\eta$ decrease to zero.",
+      "Each fine null law maps to a coarse null law. By the chain rule, its divergence from the data law, in the order $\\mathrm{KL}(p_F\\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The minimum is attained. With full support, equality requires a coarse minimizer and zero divergence in every conditional distribution. Conversely the specified lift has exactly the coarse divergence.",
+      "The benchmark in~\\eqref{eq:benchmark} requires a divergence minimization over the composite null at each look. For monitoring across several thresholds and information budgets, TrajCert constructs a single confidence region for the observable law. This section shows how to reuse that region and how to decide a fixed threshold in linear time when a direct bound suffices.",
+      "Fix the source population, horizon, partition and label protocol before monitoring. Order the cases according to their date of entry into the system, and add each case to the sequence when it reaches maturity, whether or not its final category is known. Postulate that the distribution of the category of the next case, conditional on previous categories, does not depend on those, but is always $p$. Independent sampling under a fixed full law is sufficient. Assume a common target risk and a valid cap for that law. Sorting by completion time can change the sampling law. A change in referral policy, dependence within a cluster or a drifting error rate can also violate the condition. Each further epoch at which one might stop and issue a certificate would need separate consideration as to whether the postulate held, and what fraction of the total allowable error to allocate to it.",
+      "Let $d=2K+1$. Given $n\\ge 1$ let $s$ be the number of cases in one category, and let $\\mathrm B$ be the beta function. For a candidate probability $x$ use the Jeffreys mixture likelihood ratio~\\cite{howard2021}\n\\begin{equation}\\label{eq:mix}\n M_n(x)=\n \\frac{\\mathrm B(s+1/2,n-s+1/2)}\n {\\mathrm B(1/2,1/2)x^s(1-x)^{n-s}} .\n\\end{equation}\nUse $0^0=1$ and assign infinity at zero likelihood. For each coordinate intersect the intervals $M_n(x)\\le d/\\delta$ over monitored prefixes up to $n$, then intersect their product with the probability simplex to form $\\mathcal C_n$. Here $0<\\delta<1$. Convexity of the negative log likelihood for a binomial count in $x$ gives intervals. Set\n\\[\n \\mathcal T_n(\\rho)=\\bigcup_{p'\\in\\mathcal C_n}\\Theta(p',\\rho),\\qquad\n V_n(\\rho)=\\sup\\mathcal T_n(\\rho).\n\\]\nMonitoring stops immediately if $\\mathcal C_n$ is ever empty. A nonempty region with no compatible completion is a model diagnostic. The exact procedure withholds certification in that case. For the purpose of bounding risk set $V_n=1$ on emptiness.",
+      "With probability at least $1-\\delta$, simultaneously at all monitored times and for every budget compatible with $p$, $\\Theta(p,\\rho)\\subseteq\\mathcal T_n(\\rho)$. If a reported upper enclosure $\\overline V_n$ dominates $V_n$ whenever the union is nonempty, a rule issuing certificates only when $\\overline V_n\\le\\beta$ satisfies\n\\[\n P\\{\\exists n:\\text{certificate at }n\\text{ and }\\theta>\\beta\\}\\le\\delta\n\\]\nunder the true information cap.",
+      "For the true coordinate $x$ in $(0,1)$, the likelihood ratio against each fixed Bernoulli alternative is a nonnegative martingale. Conditional expectation of its next factor is the sum of the two alternative probabilities. At $x=0,1$ the single possible observation gives expectation at most one. Mixing with the beta$(1/2,1/2)$ density gives~\\eqref{eq:mix}, a nonnegative supermartingale starting at one. Ville's inequality bounds the probability of crossing the threshold by $\\delta/d$. A union bound over coordinates gives $p\\in\\mathcal C_n$ for every $n$, with no independence requirement across coordinates. On this event the union contains the entire risk set at $p$ for each compatible budget. The actual completion belongs to that set whenever its information is at most $\\rho$. Hence every issued certificate covers the actual risk on this event."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J020": {
+   "spans": [
+    {
+     "unit": "inference-008",
+     "rng": null,
+     "a": "One confidence sequence thus supports a sensitivity curve. Selecting a budget at which the curve first looks favorable supplies no evidence for the assumption. Likewise, monitoring several partitions and choosing the first to certify requires simultaneous coverage, for example by splitting $\\delta$ or coarsening a common confidence region. A larger alphabet can widen the projected bound because the coordinate intervals have to cover more probabilities. Theorem~\\ref{thm:cost} shows why this is a cost of the procedure, even when timing is recorded at no additional expense.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-011",
+     "rng": null,
+     "a": "It suffices to search over triples $(a,b,u)$ while bounding $D$ from above. To see this, let $A,B,W$ be intervals for these three coordinates in a search box. Intersect $1-A-B$ with the confidence interval for $c$ to obtain $C$, using interval operations. Impose $0\\le u\\le c$, and let $X$ enclose the resulting $a+u$ in $[0,1]$. Empty ranges rule out the box. If $D^+$ bounds $D$ over the category intervals, a lower bound on required information is\n\\begin{equation}\\label{eq:box}\n \\max\\{0,\\min_{x\\in X}h(x)-D^+-m(\\sup W,\\max(0,\\sup C-\\inf W))\\}.\n\\end{equation}\nHere and below the intervals may be tightened by necessary constraints. The entropy minimum is attained at an endpoint. Each partial derivative of $m$ in the positive quadrant is nonnegative, for instance $\\partial_s m=\\log(1+t/s)$. Continuity extends monotonicity to the axes. Summing $m$ at category upper limits therefore suffices for $D^+$, and the last term bounds the unresolved entropy even if its two arguments cannot occur together.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-012",
+     "rng": null,
+     "a": "Start with a box covering all feasible triples. Discard boxes proven impossible by mass constraints or with lower bound~\\eqref{eq:box} greater than $\\rho$. Replace any split box by children covering it. If the feasible set is nonempty, at any interruption the maximum of the upper risk limits $\\sup X$ of all surviving boxes, including the active box, bounds every feasible risk. Boxes dominated by a verified feasible risk may be removed if that risk remains in the maximum.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-013",
+     "rng": null,
+     "a": "Every feasible triple starts covered. Each exclusion preserves coverage of all triples above the retained feasible value, by~\\eqref{eq:box} and the mass constraints. A split preserves the same property. Induction gives the claim since the objective is $a+u$.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "inference-014",
+     "rng": null,
+     "a": "The search processes a box with greatest upper limit first. An enclosure below or at $\\beta$ settles the upper comparison. A verified feasible value above $\\beta$ rules out a certificate at that look. A small gap between a box and the feasible value permits stopping with the \\emph{upper limit} retained. Discarding that limit could understate risk by the gap. Box width, node limits and lack of progress can all terminate the search without bounding its optimization error by a requested tolerance. A fixed $D^+$ can remain loose even as boxes shrink. The experiments use a conservative variant of~\\eqref{eq:box}. For the terminal entropy they use the smaller of an interval evaluation and the upper total mass times $\\log 2$, using the latter alone when either interval touches zero. This can retain an impossible completion even as the box shrinks.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-015",
+     "rng": null,
+     "a": "For example, let $a=b=.4$, $c=.2$, $K=1$ and $\\rho=0$. The sharp risk is $.5$. At $u=c$ the limiting lower bound from that variant is $\\max\\{0,h(.6)-\\log 2\\}=0$, so boxes containing this point survive the information check. At $\\beta=.55$, the direct check instead converges to $h(.55)-.8\\log 2-.2h(.75)>0$. The distinction is consequential for power. Both calculations preserve the upper-bound guarantee.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-016",
+     "rng": null,
+     "a": "The implemented comparison uses binary representations of the input budgets. Ordinary floating-point calculations propose roots to accelerate inversion. Accepted exclusions require verified signs, with Arb midpoint-radius arithmetic~\\cite{johansson2017} for special functions and outward brackets for confidence limits. The enclosure argument assumes valid ball evaluations at the working precision, outward conversion of endpoints, faithfully rounded sums with correct residual signs for directed adjustment, and preservation of all live upper limits across stopping paths. An ambiguous root test can leave a wider bracket. A failed projection yields no certificate. These conditions specify the numerical guarantee. Independent optimization checks in Appendix~\\ref{sec:diagnostics} test its realization on particular inputs.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-018",
+     "rng": null,
+     "a": "Figure~\\ref{fig:states} gives the order of the scientific checks after a successful calculation. Let $\\underline\\tau$ bound the floor from below over $\\mathcal C_n$, and let $\\underline q$ bound the harm rate among resolved cases from below over laws in $\\mathcal C_n$ compatible at $\\rho$. Zero is always a valid fallback. For example, $m(\\inf A,\\inf B)-D^+$ bounds the floor below, and $(\\inf A)/(\\inf A+\\sup B)$ bounds the rate below when the denominator is positive. Use zero for an undefined ratio. The positive comparison guard $g=10^{-12}$ makes the two rejection checks stricter.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "inference-020",
+     "rng": null,
+     "a": "Intrinsic impossibility concerns the best upper endpoint achievable by changing the budget. It does not assert that the true risk exceeds the threshold. An uncertified result may reflect sampling uncertainty, a loose enclosure or a genuinely large sharp endpoint. Passing the compatibility check means that incompatibility was not established. The implemented gate does not demand a separate existence witness. Under the assumptions of Theorem~\\ref{thm:seq}, the true completion supplies one on the simultaneous coverage event.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "2d821ae637b456a8ff47f2ba61b237cced9446882b476fdbd99dd09657b96236",
+     "words": 800,
+     "accepted": [
+      "One confidence sequence supports a sensitivity curve. Picking the smallest budget for which the curve is favorable provides no evidence for the assumption. Observing a number of partitions until one is certified requires coverage over all of them; this might be achieved, for instance, by dividing $\\delta$ or by coarsening a common confidence region. A larger alphabet can widen the projected bound because the coordinate intervals have to cover more probabilities. Theorem~\\ref{thm:cost} shows why this is a cost of the procedure, even when timing is recorded at no additional expense.",
+      "It suffices to search over triples $(a,b,u)$ while bounding $D$ from above. To see this, let $A,B,W$ be intervals for these three coordinates in a search box. Intersect $1-A-B$ with the confidence interval for $c$ to obtain $C$, using interval operations. Impose $0\\le u\\le c$, and let $X$ enclose the resulting $a+u$ in $[0,1]$. Empty ranges rule out the box. Given an upper bound $D^+$ to $D$ over the relevant categories, a lower bound to the information required is\n\\begin{equation}\\label{eq:box}\n \\max\\{0,\\min_{x\\in X}h(x)-D^+-m(\\sup W,\\max(0,\\sup C-\\inf W))\\}.\n\\end{equation}\nHere and below the intervals may be tightened by necessary constraints. The minimum entropy is achieved at some end-point. Each partial derivative of $m$ in the positive quadrant is nonnegative, for instance $\\partial_s m=\\log(1+t/s)$. Continuity extends monotonicity to the axes. So we need only sum over the top ends of the categories to get $D^+$. The last term bounds the unresolved entropy even if its two arguments cannot occur together.",
+      "Start with a box covering all feasible triples. Reject any for violating the masses, and any for which~\\eqref{eq:box} is greater than $\\rho$. Replace any split box by children covering it. If the feasible set is nonempty, at any interruption the maximum of the upper risk limits $\\sup X$ of all surviving boxes, including the active box, bounds every feasible risk. Boxes dominated by a verified feasible risk may be removed if that risk remains in the maximum.",
+      "Every feasible triple starts covered. Each exclusion preserves coverage of all triples above the retained feasible value, by~\\eqref{eq:box} and the mass constraints. A split preserves the same property. Induction gives the claim since the objective is $a+u$.",
+      "At each stage the box with highest upper limit is selected. If this lies at or below $\\beta$, the upper comparison is settled. If a verified feasible value exceeds $\\beta$, no certificate can be issued at that look. If the gap between the box and the highest feasible value is small, the search may stop with the \\emph{upper limit} retained. Discarding that limit could understate risk by the gap. The search may also end due to the width of boxes, node limits or insufficient reduction. In none of these cases is the maximization error necessarily controlled. A fixed $D^+$ can remain loose even as boxes shrink. The experiments use a conservative variant of~\\eqref{eq:box}. For the terminal entropy they use the smaller of an interval evaluation and the upper total mass times $\\log 2$, using the latter alone when either interval touches zero. So it may happen that an infeasible final state persists, though the box is very small.",
+      "For example, take $a=b=.4$, $c=.2$, $K=1$ and $\\rho=0$, the sharp risk is $.5$. With $u=c$ the lower bound supplied by the more conservative form of~\\eqref{eq:box} is $\\max\\{0,h(.6)-\\log 2\\}=0$, so such boxes will not be excluded. However, evaluating directly at $\\beta=.55$ tends towards $h(.55)-.8\\log 2-.2h(.75)>0$. So the choice can affect the power. Both calculations preserve the upper-bound guarantee.",
+      "The implemented comparison uses binary representations of the input budgets. Ordinary floating-point calculations propose roots to accelerate inversion. Only those exclusions are accepted for which a definite sign can be established, with Arb midpoint-radius arithmetic~\\cite{johansson2017} for special functions and outward brackets for confidence limits. The enclosure argument assumes valid ball evaluations at the current precision, outwards rounding of end-points, correctly signed remainders when adding in the direction of interest, and retention of all current upper limits no matter how the search terminates. The test for roots may fail to detect a zero, returning a larger interval. Projection failure gives no certificate. These are the properties relied upon. Independent optimization checks in Appendix~\\ref{sec:diagnostics} test its realization on particular inputs.",
+      "Figure~\\ref{fig:states} gives the order of the scientific checks after a successful calculation. $\\underline\\tau$ and $\\underline q$ are lower bounds, respectively, to the floor over $\\mathcal C_n$ and to the harm rate among resolved cases over those laws in $\\mathcal C_n$ which are compatible at $\\rho$. Zero is always a valid fallback. For instance $m(\\inf A,\\inf B)-D^+$ and, if the denominator is positive, $(\\inf A)/(\\inf A+\\sup B)$ are valid lower bounds. Use zero for an undefined ratio. The factor $g=10^{-12}$ ensures these checks reject slightly more often.",
+      "Intrinsic impossibility concerns the best upper endpoint achievable by changing the budget. It does not assert that the true risk exceeds the threshold. Failure to certify may arise from random fluctuation, an inadequate bound or from the sharp endpoint itself being high. Passing the compatibility check means that incompatibility was not established. The implemented gate does not demand a separate existence witness. Under the assumptions of Theorem~\\ref{thm:seq}, the true completion supplies one on the simultaneous coverage event."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J021": {
+   "spans": [
+    {
+     "unit": "inference-019.cap1",
+     "rng": null,
+     "a": "Decision at a monitored prefix. Count gates apply to mature and resolved cases. Technical failure suspends the calculation before entry. New observations trigger a fresh assessment.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-002",
+     "rng": null,
+     "a": "The stream experiments evaluate the interval search of Section~\\ref{sec:seq} with running intersections. A separate fixed-count comparison isolates the direct checks. The experiments separate two effects of recording more bands. The population calculation measures the reduction in the largest compatible risk. In a sample, estimating more category probabilities can absorb that gain. The primary comparisons therefore hold the terminal observation mechanism fixed while varying either the recording resolution or the association between outcome and timing.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-004",
+     "rng": null,
+     "a": "Draw $Y$ with $P(Y=1)=\\theta$. For outcome $\\ell\\in\\{0,1\\}$ let $q_\\ell$ be the probability of remaining unresolved. For the eight-band designs the resolved probabilities are\n\\[\n P(Z=j\\mid Y=\\ell)=(1-q_\\ell)\n \\frac{\\exp(\\lambda_\\ell j)}{\\sum_{i=1}^8\\exp(\\lambda_\\ell i)},\\qquad j=1,\\ldots,8.\n\\] Thus $q_1-q_0$ controls terminal selection and $\\lambda_1-\\lambda_0$ controls the trend in the log odds of harm across resolved bands. Coarser observations merge consecutive blocks of equal size. All partitions retain the same unresolved cases.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-006.cap1",
+     "rng": null,
+     "a": "Sensitivity to the information budget in the population with late resolution of harm. (a) Squares mark the compatibility floors. The right intersections with $\\rho=.05$ give the sharp upper risks (filled circles). (b) Each curve starts at its compatibility floor (square). Open circles mark the largest budgets permitting certification at $\\beta=.06$. The curves show the region near the decision change.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-007",
+     "rng": null,
+     "a": "In panel (a), eight bands raise the profile by $.02511$ nats. In panel (b), this shifts the largest certifiable budget from $.03549$ to $.06060$. At $\\rho=.05$ the endpoint upper risk is $.06584$. Splitting the follow-up period in half already lowers it to $.05835$, crossing the $.06$ threshold. Four and eight bands give $.05590$ and $.05524$. The dependence in the generating law at eight bands is $.03977$ nats. Thus some budgets that would reverse the decision are too small for the actual law, even though they exceed its observable floor.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-008",
+     "rng": null,
+     "a": "A broader grid crossed six laws, 15 budgets and six risk thresholds with three refinements of the endpoint (Appendix~\\ref{sec:diagnostics}). Of 1,620 comparisons, 34 changed a noncertifying endpoint decision to certification. The generating law satisfied the budget at the tested resolution in 1,218 comparisons, leaving 26 changes. Requiring the cap to hold at all eight bands left 23 changes in 1,206 comparisons. For the high-unresolvedness law at $\\rho=.005$, two bands certified $\\beta=.03$ despite a true risk of $.05$. The assumed cap failed at two bands. No decision changes occurred under either independence or terminal selection alone. These counts describe the chosen grid. They give no estimate of how often a change would arise in practice.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "results-010",
+     "rng": null,
+     "a": "A population search for a large contrast between coarse and fine bounds yielded the example with $\\theta=.02$, $(q_1,q_0)=(.30,.20)$ and $(\\lambda_1,\\lambda_0)=(1.5,-.6)$. A matched control sets both slopes to zero. The two laws agree on every endpoint probability. At $\\rho=.08$, both have endpoint upper risk $.07962$. For the strong contrast the upper risks at $K=2,4,8$ are $.05913$, $.04976$ and $.04720$. For the control they remain at $.07962$. The thresholds $.09$ and $.07$ distinguish faster certification of an already attainable target from attainment of a target that endpoint data cannot certify.",
+     "a_base_unchanged": true,
+     "integrated": "kept_original"
+    },
+    {
+     "unit": "results-012.cap1",
+     "rng": null,
+     "a": "Fraction of 100 streams certified by selected looks at $\\rho=.08$. Whiskers are pointwise 95\\% exact binomial intervals. Panels (a) and (b) share an endpoint law and differ in timing. In (c) the threshold falls below the endpoint upper risk and the first look occurs at 10,000 observations. Horizontal offsets separate partitions at the same look.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-014",
+     "rng": null,
+     "a": "Panel (c) places the threshold inside the window in Corollary~\\ref{cor:switch}. The generating law meets the cap. Consequently, even with an unlimited horizon, any uniformly valid endpoint rule at $\\delta=.05$ has at most a 5\\% chance of certifying this population. With two bands the threshold exceeds the sharp upper risk by 1.09 percentage points. In the simulations, two bands certified 100 streams by 50,000 and the endpoint certified none. The respective 95\\% intervals for certification probability were $[.964,1]$ and $[0,.036]$. Four bands performed best at 20,000, certifying 99 streams compared with eight streams for two bands. The choice of resolution therefore depends on the intended threshold and monitoring horizon.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    },
+    {
+     "unit": "results-015",
+     "rng": null,
+     "a": "The smaller gain in Figure~\\ref{fig:sensitivity} illustrates another limit. At eight bands the population margin below $.06$ was just $.00476$. Neither one nor eight bands certified any of the 100 streams by 20,000. Conversely, with the same selection probabilities and slopes but $\\theta=.01$, $\\rho=.02$ and $\\beta=.05$, the endpoint certified 15 of 100 streams by 500 observations. The same projection with categorywise Wilson intervals at each look certified~71~streams. The fixed-time construction allocates error across categories but makes no adjustment for repeated looks. In a separate 24-look comparison both procedures abstained throughout. The comparison measures the cost of simultaneous coverage for these designs.",
+     "a_base_unchanged": true,
+     "integrated": "yes"
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "3ee4fb421004c80a81916cff79528e401a69124e6ea90ef14b24bdce7c102ba6",
+     "words": 771,
+     "accepted": [
+      "Decisions are made at some monitored prefix. Only matured and resolved outcomes contribute to the count. A technical failure suspends the calculation before entry. New observations trigger a fresh assessment.",
+      "The stream experiments evaluate the interval search of Section~\\ref{sec:seq} with running intersections. A separate fixed-count comparison isolates the direct checks. The experiments separate two effects of recording more bands. One is the reduction in the largest compatible risk for the whole population. This may be offset by the increased number of probabilities to be estimated from one sample. So the main experiments vary the number of bands observed, and the dependence of outcome on time of occurrence, holding the terminal observation mechanism fixed.",
+      "Draw $Y$ with $P(Y=1)=\\theta$. Given outcome $\\ell\\in\\{0,1\\}$, suppose the probability of not resolving is $q_\\ell$. For the eight-band designs the resolved probabilities are\n\\[\n P(Z=j\\mid Y=\\ell)=(1-q_\\ell)\n \\frac{\\exp(\\lambda_\\ell j)}{\\sum_{i=1}^8\\exp(\\lambda_\\ell i)},\\qquad j=1,\\ldots,8.\n\\]\nThus $q_1-q_0$ controls terminal selection and $\\lambda_1-\\lambda_0$ controls the trend in the log odds of harm across resolved bands. Wider observations group together adjacent bands, all of equal width; all partitions retain the same unresolved cases.",
+      "Sensitivity to the information budget in the population with late resolution of harm. (a) Squares indicate the lowest possible values consistent with the data. The right intersections with $\\rho=.05$ give the sharp upper risks (filled circles). (b) Each curve starts at its compatibility floor (square). Open circles indicate maximum information allowed if $\\beta=.06$ is to be certified. These plots highlight areas where decisions may be sensitive.",
+      "In panel (a), eight bands raise the profile by $.02511$ nats. In panel (b), this shifts the largest certifiable budget from $.03549$ to $.06060$. The upper risk at the end of observation with $\\rho=.05$ is $.06584$. Splitting the follow-up period in half already lowers it to $.05835$, crossing the $.06$ threshold. Four and eight bands give $.05590$ and $.05524$. At eight bands, the dependence in the generating law is $.03977$ nats. Thus some budgets that would reverse the decision are too small for the actual law, even though they exceed its observable floor.",
+      "A broader grid crossed six laws, 15 budgets and six risk thresholds with three refinements of the endpoint (Appendix~\\ref{sec:diagnostics}). Of 1,620 comparisons, 34 changed a noncertifying endpoint decision to certification. The generating law satisfied the budget at the tested resolution in 1,218 comparisons, leaving 26 changes. Requiring the cap to hold at all eight bands left 23 changes in 1,206 comparisons. For the high-unresolvedness law at $\\rho=.005$, two bands certified $\\beta=.03$ despite a true risk of $.05$. The assumed cap failed at two bands. No decision changes occurred under either independence or terminal selection alone. These counts describe the chosen grid. They give no estimate of how often a change would arise in practice.",
+      "A population search for a large contrast between coarse and fine bounds yielded the example with $\\theta=.02$, $(q_1,q_0)=(.30,.20)$ and $(\\lambda_1,\\lambda_0)=(1.5,-.6)$. A matched control sets both slopes to zero. The two laws agree on every endpoint probability. At $\\rho=.08$, both have endpoint upper risk $.07962$. For the strong contrast the upper risks at $K=2,4,8$ are $.05913$, $.04976$ and $.04720$. For the control they remain at $.07962$. The thresholds $.09$ and $.07$ distinguish faster certification of an already attainable target from attainment of a target that endpoint data cannot certify.",
+      "Percentage of 100 simulated sequences certified by selected looks at $\\rho=.08$. Whiskers are pointwise exact binomial 95\\% intervals. (a) and (b) have the same endpoint distribution, differing only in the timing of observations. In (c) the threshold falls below the endpoint upper risk and the first look occurs at 10,000 observations. Slight horizontal displacement distinguishes the partitions for each look.",
+      "Panel (c) places the threshold inside the window in Corollary~\\ref{cor:switch}. Since the generating process satisfies the imposed maximum, no valid procedure based on the final observation only, with $\\delta=.05$, can certify this process with probability greater than 5\\%, no matter how long observations continue. With two bands the threshold exceeds the sharp upper risk by 1.09 percentage points. In the simulations, two bands certified 100 streams by 50,000 and the endpoint procedure certified none. The 95\\% confidence limits for the proportion certified were $[.964,1]$ and $[0,.036]$ respectively. With four bands 99 sequences were certified at 20,000 observations, against eight with two bands. The choice of resolution therefore depends on the intended threshold and monitoring horizon.",
+      "The smaller gain in Figure~\\ref{fig:sensitivity} illustrates another limit. At eight bands the population margin below $.06$ was just $.00476$. Neither one nor eight bands certified any of the 100 streams by 20,000. On the other hand, taking the same probabilities of selection into each band and the same slopes, but with $\\theta=.01$, $\\rho=.02$ and $\\beta=.05$, 15 out of 100 sequences were certified by the endpoint procedure within 500 observations. Using category-wise Wilson confidence limits at each look, 71 were certified. The fixed-time construction allocates error across categories but makes no adjustment for repeated looks. In a separate 24-look comparison both procedures abstained throughout. The comparison measures the cost of simultaneous coverage for these designs."
+     ]
+    }
+   },
+   "status": "COMPLETED",
+   "final_attempt": "1"
+  },
+  "J022": {
+   "spans": [
+    {
+     "unit": "results-016",
+     "rng": null,
+     "a": "Theorem~\\ref{thm:cost} gives a benchmark that does not depend on the implemented procedure. For the strong contrast at $\\rho=.08$, $\\beta=.09$ and $\\delta=.05$, the information rates $\\mathcal I$ are $.00083$, $.01035$, $.01434$ and $.01536$ nats per case at $K=1,2,4,8$. Every valid rule with power one therefore needs at least $\\log(1/\\delta)/\\mathcal I$ expected cases, about 3{,}600, 290, 210 and 195. At $\\beta=.07$ the endpoint rate is zero, and the bounds for $K=2,4,8$ are about 1{,}140, 530 and 460. The rates are numerical estimates. For a fixed risk level the divergence minimization is a convex program, because the information cap bounds the conditional entropy of the outcome given the record from below. The minimization ran over risk levels from $\\beta$ to $.60$ on a grid with local refinement, and the minimum fell at $\\beta$ in every case with a positive rate, but global optimality over risk levels was not proved. The bounds apply to the expected sample size of valid power-one rules and are not compared with the censored finite-horizon certification times of the implemented procedure. The bounds decrease with refinement, whereas the coordinatewise procedure at eight bands was slower than at two or four.",
+     "a_base_unchanged": false
+    },
+    {
+     "unit": "results-018",
+     "rng": null,
+     "a": "The direct checks and the box search can be compared on identical confidence regions. The strong contrast and its matched control were used at $\\rho=.08$, $\\beta=.09$ and $\\delta=.05$. For totals of 5,000, 20,000 and 50,000, counts were allocated to the 17 finest categories by flooring expected counts and assigning remaining cases in order of decreasing fractional remainder, breaking ties by category order (harm first within each band, unresolved last). Merging the counts gave four partitions per total and law. These 24 deterministic settings isolate computation from sampling variation.",
+     "a_base_unchanged": false
+    },
+    {
+     "unit": "results-019",
+     "rng": null,
+     "a": "At each setting, \\eqref{eq:mix} was inverted at the given count vector without intersecting earlier regions. $G_1$ alone was compared with a decision search capped at 20,000 nodes. For band counts $(s_k,t_k)$ of harmful and harmless resolutions, the weights were $w_k=(s_k+1/2)/(s_k+t_k+1)$ and $z=(n\\beta-\\sum_k s_k)/s_*$, with $s_*$ the unresolved count. All splits were interior and~\\eqref{eq:rate} held. The calculation rounded the margin $G_1-\\rho$ downwards using 128-bit ball arithmetic.",
+     "a_base_unchanged": false
+    },
+    {
+     "unit": "results-020",
+     "rng": null,
+     "a": "Seven settings were certified by both methods. The direct check alone certified four more, all endpoint cases at 20,000 or 50,000 where the search reached its node limit. The search alone certified the four-band strong contrast at 5,000. Neither method certified the other twelve settings. Thus applying the direct check first and searching when needed certified 12 settings compared with eight by search alone, using the same statistical region. These are decisions on fixed inputs. Figure~\\ref{fig:power} measures the distinct question of power on random streams.",
+     "a_base_unchanged": true
+    },
+    {
+     "unit": "results-021",
+     "rng": null,
+     "a": "In the symmetric example of Section~\\ref{sec:seq}, counts $(40{,}000,40{,}000,20{,}000)$ gave a positive margin of $.01352$ nats at $\\beta=.55$ and $\\rho=0$. The search stopped at its node limit with upper risk $.60703$. A direct calculation at the threshold can therefore settle a decision even when the search leaves a wide interval.",
+     "a_base_unchanged": true
+    },
+    {
+     "unit": "results-023",
+     "rng": null,
+     "a": "The HITL-IoT dataset~\\cite{Wakili2025} records both review times and reference labels. Outcomes can be hidden according to recorded decision times and then restored to measure exactly how much dependence the incomplete observations fail to reveal. Of 127,845 records, 10,227 were marked as reviewed. The binary outcome was disagreement of the classifier with the supplied reference label, observed in 279 reviewed records. Among records labelled as attacks, error rates were $279/1{,}645$ in the reviewed group and $1{,}073/17{,}532$ elsewhere. These denominators use the 19,177 attack records in the deposited data, compared with 19,215 listed in the accompanying description. The analysis targets the reviewed cohort.",
+     "a_base_unchanged": true
+    },
+    {
+     "unit": "results-025.cap1",
+     "rng": null,
+     "a": "Reviewed cohort with eight equal time bands. The floor forces a single risk. The last column gives the sharp interval at the empirical information of the labelled cohort. Both information columns are in nats.",
+     "a_base_unchanged": true
+    },
+    {
+     "unit": "results-027",
+     "rng": null,
+     "a": "Across the three pooled horizons and the 12 device and three expertise groups at 30 seconds, each with four resolutions, the floor interval contained the empirical risk in 8~of~72 overlapping comparisons. At $I_{H,K}$ all 72 intervals contained it, as feasibility requires. The largest difference between the two budgets was $.00464$ nats. The exercise shows why small departures from the floor matter. It measures empirical sensitivity in a selected cohort and provides no prospective coverage estimate.",
+     "a_base_unchanged": true
+    }
+   ],
+   "attempts": {
+    "1": {
+     "request_sha": "a734adf29d0eabff6b49bcb384b43da09c365241bd37d1e38f76cf08a3963891",
+     "words": 688
+    }
+   }
+  }
+ },
+ "retained": {},
+ "exceptions": {}
+}

@@ -1,0 +1,12 @@
+{
+ "a": [
+  "A service deciding whether to act at $\\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\\pm,b_k^\\pm$ for individual cell limits. If $1-b^-\\le\\beta$, the support bound suffices.",
+  "Otherwise consider the common case\n\\begin{equation}\\label{eq:rate}\n (1-\\beta)a^+<\\beta b^- .\n\\end{equation}\nThis condition puts every plausible resolved harm rate below $\\beta$. For a law that can exceed the threshold, $a<\\beta<a+c$ and the information cost of reaching it is\n\\[\n S_p(\\beta-a)=h(\\beta)-D-m(\\beta-a,1-\\beta-b).\n\\]\nThus the problem of finding the smallest cost at the threshold amounts to maximizing a concave sum of mass entropies over the rectangle and simplex with $a\\le\\beta$ and $b\\le1-\\beta$.",
+  "Concavity follows by writing $m$ as the perspective of $h$. Even an upper bound on this maximum can settle the decision."
+ ],
+ "b": [
+  "A service may be able to decide without searching over any risks. Let the limits of its rectangle be $a^-,a^+,b^-,b^+$. Denote by $a_k^\\pm,b_k^\\pm$ the corresponding limits for each cell. If $1-b^-\\le\\beta$ then we have enough with the support bound.",
+  "In the usual situation \n\\begin{equation}\\label{eq:rate}\n (1-\\beta)a^+<\\beta b^- .\n\\end{equation}\n all the masses consistent with the available information give a rate less than $\\beta$. A service may of course wish to go above $\\beta$. If $a<\\beta<a+c$ it will cost \n\\[\n S_p(\\beta-a)=h(\\beta)-D-m(\\beta-a,1-\\beta-b).\n\\]\n to get as far as $\\beta$. So we want to maximize (the sum of) concave functions of the masses subject to $a\\le\\beta$ and $b\\le1-\\beta$.",
+  "This is concave since $m$ is the perspective function of $h$. An upper bound on the value of this maximization would be sufficient."
+ ]
+}

@@ -1,0 +1,5 @@
+A service may be able to decide without searching over any risks. Let the limits of its rectangle be $a^-,a^+,b^-,b^+$. Denote by $a_k^\pm,b_k^\pm$ the corresponding limits for each cell. If $1-b^-\le\beta$ then we have enough with the support bound.
+
+In the usual situation [EQ1] all the masses consistent with the available information give a rate less than $\beta$. A service may of course wish to go above $\beta$. If $a<\beta<a+c$ it will cost [EQ2] to get as far as $\beta$. So we want to maximize (the sum of) concave functions of the masses subject to $a\le\beta$ and $b\le 1-\beta$.
+
+This is concave since $m$ is the perspective function of $h$. An upper bound on the value of this maximization would be sufficient.

@@ -1,0 +1,7 @@
+One way to elicit a budget is to ask how frequent harm could be among unresolved cases in a comparable, fully audited cohort. For a proposed hidden rate $v$ and reference law with $0<c<1$, the implied cost is [EQ1] For an interval of plausible rates the larger endpoint cost covers the entire interval by convexity.
+
+This translates a subject-matter judgment into nats. It can also admit rates on the opposite side of $q$, so an analyst with credible directional information may prefer to retain that restriction explicitly.
+
+Transporting a cap requires comparable selection and adjudication. An audit used for calibration has sampling error of its own.
+
+The study code, synthetic specifications and aggregate results are available in the [link2: TrajCert repository at revision 873c0de] ([url1]), which contains the implementation of revision eeb5afa and the archived results of revision ce8d86d unchanged. The [link3: companion calculations at revision 30811a9] reproduce the fixed-count comparisons. The [link4: information-rate calculation at revision 050e531] reproduces the benchmarks of Section~[ref:sec:experiments]. The external data are distributed separately through Zenodo~[cite:Wakili2025].

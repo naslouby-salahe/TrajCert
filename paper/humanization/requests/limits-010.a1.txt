@@ -1,0 +1,1 @@
+The open and closed ends in~[eqref:eq:window] reverse the frontier conventions in Theorem~[ref:thm:frontier]. Inside the window no increase in endpoint sample size can match the power attainable with timing.

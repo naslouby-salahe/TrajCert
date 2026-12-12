@@ -1,0 +1,30 @@
+{
+ "phase": "PAUSED_BY_USER",
+ "created": "2026-12-12",
+ "branch": "paper",
+ "baseline_commit": "6a47fb83031d057e4c1b5f20b79cb5132457adab",
+ "baseline_dir": "baseline/ (read-only copy of main.tex, sections/, references.bib, template/, figures/, latexmkrc, main.pdf; hashes in baseline.sha256)",
+ "completed": [
+  "baseline snapshot + sha256"
+ ],
+ "pending": [
+  "manifest.json (paragraph inventory)",
+  "all Phrasly requests",
+  "audits",
+  "pronoun pass",
+  "template check",
+  "compile + visual audit"
+ ],
+ "blocker": "User stopped humanizing; J022 request prepared but not processed.",
+ "resume": "Reconnect Claude in Chrome (sign in with same account/org as Claude Desktop), then re-run the same prompt. Build manifest from baseline, open https://phrasly.ai/dashboard/humanizer, verify Ultra/Gentle/Academic, start paragraph 1.",
+ "last_check": "2026-12-12 resume attempt: tabs_context_mcp still not connected; list_connected_browsers returned []",
+ "website_settings": "Ultra | Gentle | Academic(aria-pressed=true) | English; Text settings dialog (left at account defaults, untouched): Sentence length=Shorter, one toggle on, Proofread on",
+ "pending_request": {
+  "job": "J022",
+  "attempt": 1
+ },
+ "chrome_tab": 221188844,
+ "workflow": "tools/hz.py prep ID [attempt] -> paste to Phrasly -> save raw response to responses/ID.aN.txt -> audit -> accepted/ID.tex -> integrate",
+ "also_pending": null,
+ "status_counts": "see manifest.json (python3 tools/hz.py status)"
+}

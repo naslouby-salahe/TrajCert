@@ -1,0 +1,7 @@
+Let $0<c<1$. There are no certifying budgets if $\beta<q$. All compatible budgets certify if $\beta\ge a+c$. If $q\le\beta<a+c$, then the set of certifying budgets is given by [EQ1]. A change from a compatible coarse failure to a fine certification thus takes place over budgets in [EQ2], an interval of length $\min\{\Delta,J(\beta-a)\}$.
+
+Since $a+cq=q$ lies in any nonempty interval, the maximum permissible value of the hidden mass on the increasing part of the curve is $\le\beta-a<c$ iff $\rho\le S_p(\beta-a)$, with equality at the lower bound. Intersecting this with the interval of fine certificates gives the desired range; its length can be computed as $(B_F-B_C)=\Delta$ and $(B_F-\tau_F)=J(\beta-a)$.
+
+The entire interval is therefore observable, since there is only 1 degree of freedom once we condition on the observed table, and we restrict to a convex set via the upper bound on information. A similar reasoning applies to observability of the lower bound. At the optimal completion, all unobserved groups have the common rate equal to the rate in the "resolved" group, so variation can only come from differences between observed groups.
+
+When $c=0$ the risk is $a$, and we must have $\rho\ge h(a)-D$ for compatibility. If $r=0$ then $Z$ is degenerate, the lower bound is 0, and any risk level in $[0,1]$ may occur. There is no problem dividing through by cells tending to 0. The result is therefore natural given the form of the optimization over all joint distributions.

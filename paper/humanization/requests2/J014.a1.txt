@@ -1,0 +1,7 @@
+The nesting property depends on how selection is restricted. For comparison, bound the odds ratio for closure between harmful and harmless cases among those still open at each band by $[1/2,2]$. Take the closure probability for harmless cases to be $1/10$ in each of two bands and the harmful probabilities to be $2/11$ and $1/19$. At risk $1/2$ these probabilities give odds ratios $2$ and $1/2$.
+
+Holding the resolved cells fixed, increasing $u$ lowers both ratios and decreasing $u$ raises both. Hence only risk $1/2$ is possible. Applying the same odds restriction once at the endpoint gives $[.40710,.66962]$ after rounding. Indeed the endpoint ratio is $a(c-u)/(bu)$, so the hidden mass ranges from $ac/(a+2b)$ to $2ac/(2a+b)$.
+
+Here the intervals happen to nest. If instead the harmful closure probability is $2/11$ in *both* bands, each conditional odds ratio equals two but the endpoint odds ratio is [EQ1] The fine law then violates the coarse restriction. An information cap avoids this dependence on which risk sets enter the odds comparison.
+
+A population certificate requires compatibility and $U\le\beta$, for $0\le\beta\le1$. In particular, an empty set cannot establish safety. The next result gives a decision boundary in information units.

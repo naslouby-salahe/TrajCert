@@ -1,0 +1,1 @@
+In the symmetric example of Section~[ref:sec:seq], counts $(40{,}000,40{,}000,20{,}000)$ gave a positive margin of $.01352$ nats at $\beta=.55$ and $\rho=0$. The search stopped at its node limit with upper risk $.60703$. A direct calculation at the threshold can therefore settle a decision even when the search leaves a wide interval.

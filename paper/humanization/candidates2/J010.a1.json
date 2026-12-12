@@ -1,0 +1,12 @@
+{
+ "a": [
+  "When harmful outcomes take longer to verify, can recording resolution times make a risk threshold certifiable? TrajCert assumes an upper bound on the mutual information between a binary outcome and its resolution category, including nonresolution.",
+  "Finer timing shifts the entire information profile by an observable constant. The sharp risk interval is derived, along with an exact characterization of when the shift changes what any sequential procedure can achieve.",
+  "If the sharp upper endpoint reaches the threshold, every uniformly valid rule has probability at most its error level of ever certifying. Below the threshold, eventual certification with probability one is attainable."
+ ],
+ "b": [
+  "For events taking some time to resolve, is there value in also recording time to resolution towards achieving a certifiable risk level? TrajCert posits a maximum possible amount of mutual information between the outcome and the category in which it resolves (or does not resolve).",
+  "Changing the time scale simply adds an obvious constant to all the quantities involved. A 'sharp' upper end point for risk is obtained, and conditions are given under which changing this time scale affects the performance of any sequence.",
+  "At or above the sharp end point, no uniformly valid procedure can certify with probability greater than the specified error rate. At values lower than this, certainty of eventual certification is possible."
+ ]
+}

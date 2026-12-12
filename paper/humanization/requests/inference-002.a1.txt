@@ -1,0 +1,1 @@
+The benchmark in~[eqref:eq:benchmark] requires a divergence minimization over the composite null at each look. For monitoring across several thresholds and information budgets, TrajCert constructs a single confidence region for the observable law. We show how to reuse that region and how to decide a fixed threshold in linear time when a direct bound suffices.

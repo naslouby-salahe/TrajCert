@@ -1,0 +1,1 @@
+For the symmetric example of Section~[ref: sec:seq], counts $(40{,}000,40{,}000,20{,}000)$ yielded a margin of $.01352$ nats, for $\beta=.55$ and $\rho=0$. The search terminated at the maximum number of nodes, giving an upper bound to the risk of $.60703$. So a simple computation would suffice to make a decision if the range remaining was this large.

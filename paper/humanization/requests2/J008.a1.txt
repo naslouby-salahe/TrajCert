@@ -1,0 +1,7 @@
+Report the floor and safety frontier alongside the chosen range. If the range crosses the frontier, the conclusion depends on how much hidden selection is credible. If the range lies below the floor, reconsider the model.
+
+A cap of $\log 2$ nats always permits the unrestricted interval because a binary label carries at most this much entropy. The retrospective replay shows the opposite danger of setting the cap at the smallest compatible value. That choice silently equates the risks of unresolved and resolved cases. Observed frequencies alone cannot validate it.
+
+Recording and analysis are separate design choices. Keeping the finest available time stamp preserves the option to merge bands later. By Theorem~[ref:thm:cost], optimal first-order sample cost cannot increase with refinement when recording is free. By contrast, a coordinatewise procedure must estimate additional cell probabilities.
+
+In the matched control, a coarse analysis recovers the same population bound with substantially higher power. A practical comparison uses historical data to estimate the timing contrast, checks whether the budget range intersects the decision window, and reserves new observations for monitoring. At a fixed information cap, little is gained from splitting a band whose subgroups have similar resolved risks. With strong contrast, a few broad bands can capture enough information for a decision while leaving fewer probabilities to estimate.

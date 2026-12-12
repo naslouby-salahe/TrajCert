@@ -1,0 +1,1 @@
+[{"eq": ["\\[\n P(Z=j\\mid Y=\\ell)=(1-q_\\ell)\n \\frac{\\exp(\\lambda_\\ell j)}{\\sum_{i=1}^8\\exp(\\lambda_\\ell i)},\\qquad j=1,\\ldots,8.\n\\]"], "cite": [], "ref": [], "emph": [], "tt": []}]

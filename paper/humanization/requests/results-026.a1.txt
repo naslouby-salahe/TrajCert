@@ -1,0 +1,1 @@
+At 15 seconds the floor understates the cohort risk by about $.39$ percentage points. Increasing the budget by about $.00031$ nats brings that risk into the interval. At 60 seconds every label is available. Changing the horizon also changes band widths, so these rows do not represent nested refinement.

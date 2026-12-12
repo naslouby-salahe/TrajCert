@@ -1,0 +1,1 @@
+The benchmark~[eqref:eq:benchmark] also separates the information available in a record from the performance of a particular algorithm. The underlying change-of-measure argument is standard in the theory of power-one tests~[cite:agrawal2025,ramdas2026]. The structure of the resolution problem determines when refinement changes its information rate.
