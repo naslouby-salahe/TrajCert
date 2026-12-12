@@ -1,0 +1,37 @@
+\subsection{A direct certificate at a chosen threshold}\label{sec:direct}
+A service deciding whether to act at $\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\pm,b_k^\pm$ for individual cell limits. If $1-b^-\le\beta$, the support bound suffices. Otherwise consider the common case
+\begin{equation}\label{eq:rate}
+ (1-\beta)a^+<\beta b^- .
+\end{equation}
+This condition puts every plausible resolved harm rate below $\beta$. For a law that can exceed the threshold, $a<\beta<a+c$ and the information cost of reaching it is
+\[
+ S_p(\beta-a)=h(\beta)-D-m(\beta-a,1-\beta-b).
+\]
+Thus the problem of finding the smallest cost at the threshold amounts to maximizing a concave sum of mass entropies over the rectangle and simplex with $a\le\beta$ and $b\le1-\beta$. Concavity follows by writing $m$ as the perspective of $h$. Even an upper bound on this maximum can settle the decision.
+
+\begin{proposition}[Two linear-time checks]\label{prop:direct}
+Assume~\eqref{eq:rate} and $1-b^->\beta$. Define
+\[
+ G_0=h(\beta)-\sum_k m(a_k^+,b_k^+)-m(\beta-a^-,1-\beta-b^-).
+\]
+Choose any $z,w_1,\ldots,w_K\in(0,1)$. Let $\ell_{[s,t]}(v)=\min\{sv,tv\}$ and set
+\begin{align*}
+ G_1={}&\beta\log\frac z\beta+(1-\beta)\log\frac{1-z}{1-\beta}\\
+ &+\sum_k\left[
+ \ell_{[a_k^-,a_k^+]}\left(\log\frac{w_k}{z}\right)
+ +\ell_{[b_k^-,b_k^+]}\left(\log\frac{1-w_k}{1-z}\right)
+ \right].
+\end{align*}
+If $\max(G_0,G_1)\ge\rho$, every compatible completion in the region has risk at most $\beta$. Either check alone takes $O(K)$ operations for fixed weights.
+\end{proposition}
+\begin{proof}
+A risk above $\beta$ requires $S_p(\beta-a)<\rho$ by strict increase beyond the minimum. Monotonicity of $m$ in both arguments gives $G_0\le S_p(\beta-a)$. For any $0<w<1$,
+\[
+ m(s,t)\le -s\log w-t\log(1-w)
+\]
+by nonnegativity of Bernoulli relative entropy. Apply this inequality with $w_k$ to the resolved pairs and $z$ to the terminal pair at risk $\beta$. Collecting coefficients and minimizing each linear term over its own interval gives $G_1\le S_p(\beta-a)$. Either lower bound at least $\rho$ excludes the proposed excess.
+\end{proof}
+
+The weights can be chosen after seeing the counts. The inequality holds for every choice on the same coverage event. A natural choice predicts the resolved rates in each band and the unresolved rate needed to reach $\beta$. Taking the best of these checks and the search on the same region costs no extra error probability. If~\eqref{eq:rate} fails, the full projection still applies.
+
+Consider unbounded monitoring at fixed $K$ in exact arithmetic. On the coverage event the running region stays nonempty. Take aggregate limits by summing coordinate bounds, optionally tightening them using the simplex. If $U<\beta$, the combined rule almost surely certifies on this event by either the support bound or $G_0$. Indeed, the coordinate intervals shrink to their true probabilities on that event almost surely. For an empirical proportion $y=s/n$, the Jeffreys density is at least $2/\pi$ and the integral of the likelihood under a uniform prior is $1/[(n+1)\binom ns]$. Since $\binom ns y^s(1-y)^{n-s}\le1$, the mixture ratio is at least $2\exp\{n\,\mathrm{KL}(\mathrm{Bern}(y)\Vert\mathrm{Bern}(x))\}/[\pi(n+1)]$. Thus admitted probabilities approach $y$ by compactness and the strong law applies. If $1-b<\beta$, the support check succeeds eventually. Otherwise $U<\beta$ implies $q<\beta$ and $S_p(\beta-a)>\rho$, including at $\beta=1-b$. Condition~\eqref{eq:rate} holds eventually and $G_0$ converges to that cost whenever the support check is still needed.

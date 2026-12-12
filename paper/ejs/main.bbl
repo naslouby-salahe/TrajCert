@@ -1,7 +1,20 @@
-\begin{thebibliography}{20}
+\begin{thebibliography}{21}
 % BibTex style file: imsart-number.bst, 2017-11-03
 % Default style options (sort=1,type=number).
 % Used options (sort=1,type=number).
+
+\bibitem{agrawal2025}
+\begin{bmisc}[author]
+\bauthor{\bsnm{Agrawal},~\bfnm{Shubhada}\binits{S.}},
+  \bauthor{\bsnm{Ram},~\bfnm{Ashwin}\binits{A.}} \AND
+  \bauthor{\bsnm{Ramdas},~\bfnm{Aaditya}\binits{A.}}
+(\byear{2025}).
+\btitle{{On Stopping Times of Power-one Sequential Tests: Tight Lower and Upper
+  Bounds}}.
+\bhowpublished{arXiv:2504.19952, version 3 (2026)}.
+\bdoi{10.48550/arXiv.2504.19952}
+\end{bmisc}
+\endbibitem
 
 \bibitem{clopper1934}
 \begin{barticle}[author]

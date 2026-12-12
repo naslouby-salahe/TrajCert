@@ -10,6 +10,7 @@
 \theoremstyle{plain}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
 \clubpenalty=10000
 \widowpenalty=10000
 \definecolor{ink}{RGB}{22,58,89}
@@ -18,8 +19,8 @@
 \endlocaldefs
 \begin{document}
 \begin{frontmatter}
-\title{TrajCert: When does resolution timing sharpen risk bounds under informative missingness?}
-\runtitle{Risk bounds from resolution timing}
+\title{TrajCert: When does resolution timing enable risk certification under informative missingness?}
+\runtitle{Risk certification from resolution timing}
 \begin{aug}
 \author[A]{\fnms{Salaheddine}~\snm{Naslouby}\ead[label=e1]{naslouby.salahe@gmail.com}\orcid{0009-0002-7295-7816}},
 \author[B]{\fnms{Mohamed}~\snm{Lachgar}\ead[label=e2]{m.lachgar@uca.ac.ma}\orcid{0000-0002-6155-3309}}
@@ -30,7 +31,7 @@
 \runauthor{S. Naslouby, M. Lachgar and H. Hrimech}
 \end{aug}
 \begin{abstract}
-When adverse outcomes take longer to verify, even a large cohort can leave uncertainty about whether risk meets a safety threshold. We study binary outcomes observed upon resolution by a fixed horizon, under a bound on mutual information between outcome and resolution category. TrajCert gives a sharp risk interval by varying a single unobserved mass. Recording finer resolution times shifts the entire information profile by a nonnegative observable constant. This identity yields the exact range of dependence budgets for which timing changes a safety decision. Projecting a confidence sequence for observable probabilities gives an anytime-valid upper risk bound under a stable sampling law and conservative numerical enclosure. In a designed strong-contrast population, two timing bands reduced the sharp upper bound from 7.96\% to 5.91\%. At a 7\% threshold, all 100 simulated streams certified by 50,000 observations with two bands and none certified with endpoint data. Without timing contrast, extra categories reduced power. The distinction between population information and sampling cost guides the choice of timing resolution.
+When harmful outcomes take longer to verify, can recording resolution times make a risk threshold certifiable? TrajCert bounds mutual information between a binary outcome and its resolution category, including nonresolution. Finer timing shifts the entire information profile by an observable constant. We derive the sharp risk interval and identify exactly when the shift changes what any sequential procedure can achieve. If the sharp upper endpoint reaches the threshold, every uniformly valid rule has probability at most its error level of ever certifying. Below the threshold, eventual certification with probability one is attainable. We characterize the optimal first-order sample cost, give an equality criterion for refinement and derive linear-time checks for a fixed threshold. In a designed population, two bands reduced the upper risk from 7.96\% to 5.91\%. At a 7\% threshold, all 100 simulated streams certified by 50,000 observations with two bands and none did with endpoint data. A matched control shows why additional bands can slow a particular procedure even when finer observations cannot worsen optimal performance.
 \end{abstract}
 \begin{keyword}[class=MSC]
 \kwdgroup[type=primary]{\kwd{62D10}\kwd{62L12}}
@@ -54,6 +55,7 @@ Which risks are attainable under the information cap? Exactly when can timing mo
 \input{intro}
 \input{related}
 \input{identification}
+\input{limits}
 \input{inference}
 \input{results}
 \input{discussion}
