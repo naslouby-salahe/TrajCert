@@ -1,82 +1,67 @@
-\documentclass[11pt]{article}
-\usepackage[numbers,sort&compress]{natbib}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
-\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,array,longtable,enumitem}
-\usepackage[margin=25mm]{geometry}
-\usepackage{microtype}
-\usepackage{placeins}
-\usepackage{needspace}
-\usepackage{xurl}
-\usepackage{hyperref}
-\usepackage{orcidlink}
-\clubpenalty=10000
-\widowpenalty=10000
-\displaywidowpenalty=10000
-\setlength{\belowcaptionskip}{6pt}
-\setlength{\emergencystretch}{2em}
-\newtheorem{theorem}{Theorem}
+\documentclass[ejsv2,noshowframe]{imsart}
+\RequirePackage[numbers,sort&compress]{natbib}
+\RequirePackage{graphicx,booktabs,amsmath,tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\RequirePackage[colorlinks,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
+\startlocaldefs
+% Select upright before small caps to avoid a transient italic small-cap request.
+\setpkgattr{tablename}{size}{\upshape\scshape}
+\setpkgattr{figurename}{size}{\upshape\scshape}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
-\theoremstyle{definition}
-\newtheorem{definition}[theorem]{Definition}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
-\newcommand{\Pbb}{\mathbb P}
-\newcommand{\Ebb}{\mathbb E}
-\newcommand{\ind}{\mathbf 1}
-\newcommand{\Sprof}{\mathcal S}
-\newcommand{\Cset}{\mathcal C}
-\newcommand{\Eset}{\mathcal E}
-\newcommand{\Thset}{\Theta}
-\newcommand{\ud}{u^\dagger}
-\newcommand{\td}{\theta^\dagger}
-\newcommand{\TU}{\theta_U}
-\newcommand{\KL}{D_{\mathrm{KL}}}
-\newcommand{\draftadmin}[1]{\textbf{[#1]}}
-\hypersetup{hidelinks,pdfauthor={Salaheddine Naslouby, Mohamed Lachgar, Hamid Hrimech},pdftitle={TrajCert: Sharp risk identification and anytime-valid certification with informative outcome-resolution paths},pdfsubject={Partial identification and anytime-valid risk certification},pdfkeywords={partial identification, informative verification, mutual information, confidence sequences}}
-\title{TrajCert: Sharp risk identification and anytime-valid certification with informative outcome-resolution paths}
-\author{Salaheddine Naslouby\,\orcidlink{0009-0002-7295-7816}$^{1,*}$ \and Mohamed Lachgar\,\orcidlink{0000-0002-6155-3309}$^2$ \and Hamid Hrimech\,\orcidlink{0000-0002-3980-1214}$^1$}
-\date{}
+\clubpenalty=10000
+\widowpenalty=10000
+\definecolor{ink}{RGB}{22,58,89}
+\definecolor{sea}{RGB}{0,103,99}
+\tikzset{stage/.style={draw=ink,fill=ink!4,rounded corners=2pt,align=center,font=\small,inner sep=4pt},terminal/.style={stage,draw=sea,fill=sea!6},flow/.style={-Stealth,thick,ink}}
+\endlocaldefs
 \begin{document}
-\maketitle
-\begin{center}\small
-$^1$Hassan First University, National School of Applied Sciences (ENSA),\\
-LAMSAD Laboratory, Berrechid, Morocco\\[3pt]
-$^2$Cadi Ayyad University, Higher Normal School (ENS),\\
-L2IS Laboratory, Marrakech, Morocco\\[5pt]
-$^*$Corresponding author: \href{mailto:naslouby.salahe@gmail.com}{naslouby.salahe@gmail.com}\\
-\href{mailto:m.lachgar@uca.ac.ma}{m.lachgar@uca.ac.ma};
-\href{mailto:hamid.hrimech@uhp.ac.ma}{hamid.hrimech@uhp.ac.ma}
-\end{center}
+\begin{frontmatter}
+\title{TrajCert: When does resolution timing enable risk certification under informative missingness?}
+\runtitle{Risk certification from resolution timing}
+\begin{aug}
+\author[A]{\fnms{Salaheddine}~\snm{Naslouby}\ead[label=e1]{naslouby.salahe@gmail.com}\orcid{0009-0002-7295-7816}},
+\author[B]{\fnms{Mohamed}~\snm{Lachgar}\ead[label=e2]{m.lachgar@uca.ac.ma}\orcid{0000-0002-6155-3309}}
+\and
+\author[A]{\fnms{Hamid}~\snm{Hrimech}\ead[label=e3]{hamid.hrimech@uhp.ac.ma}\orcid{0000-0002-3980-1214}}
+\address[A]{LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\printead[presep={,\ }]{e1,e3}}
+\address[B]{L2IS Laboratory, Higher Normal School, Cadi Ayyad University, Marrakech, Morocco\printead[presep={,\ }]{e2}}
+\runauthor{S. Naslouby, M. Lachgar and H. Hrimech}
+\end{aug}
 \begin{abstract}
-The occurrence or non-occurrence of harm at resolution / the (unobserved) risk at a terminal end point could both drive outcome verification. Reducing this to whether verification occurs or not will lose information pertinent to the goal of establishing a safe level of risk. This work therefore considers the class of risks compatible with observing only a binary indication of harm within an information limit to a categorical resolution event (or its absence). This is shown to define a contiguous range of binary risks, which admits an information-based lower bound, given by the minimum of the corresponding one-dimensional convex function over the hidden terminal mass. With deterministic enrichment, this function is translated by an additional observable quantity measuring the reduction in uncertainty afforded by observing timing relative to resolution. This allows one to assess if enrichment is sufficient to alter risk certification decisions. Moreover, tracking a vector of categorised observations via a confidence sequence establishes a time-uniform upper bound to binary risk over a known distribution and stable observation of resolved outcomes (subject to the confidence region covering its target and the resulting projection enclosing the compatible risk interval above). This is illustrated via a fully specified simulation where 100 independent data streams are monitored per combination of scenario parameters. With high levels of informativeness about the risk from timing, the refined approach certifies all 100 streams within $\sim$5e3 observations of the endpoint outcome; in contrast, observing just the endpoint certifies only 96 streams after $\sim$5e4 observations. Tightening the information constraint, the population upper bound on binary risk disallows certification, but enriched approaches allow 99--100 streams to be certified after $\sim$5e4 observations. A non-enriched comparator highlights the impact of losing information about the risk at resolution in finite samples. Overall, the simulations show how allowing verification through (some) resolutions leads to favourable inferences about a population-level risk and more rapid stream certification, subject to constraints on information available.
+When harmful outcomes take longer to verify, can recording resolution times make a risk threshold certifiable? TrajCert bounds mutual information between a binary outcome and its resolution category, including nonresolution. Finer timing shifts the entire information profile by an observable constant. We derive the sharp risk interval and identify exactly when the shift changes what any sequential procedure can achieve. If the sharp upper endpoint reaches the threshold, every uniformly valid rule has probability at most its error level of ever certifying. Below the threshold, eventual certification with probability one is attainable. We characterize the optimal first-order sample cost, give an equality criterion for refinement and derive linear-time checks for a fixed threshold. In a designed population, two bands reduced the upper risk from 7.96\% to 5.91\%. At a 7\% threshold, all 100 simulated streams certified by 50,000 observations with two bands and none did with endpoint data. A matched control shows why additional bands can slow a particular procedure even when finer observations cannot worsen optimal performance.
 \end{abstract}
-\noindent\textbf{Keywords:} partial identification; informative verification; sensitivity analysis; mutual information; confidence sequences; risk certification.
+\begin{keyword}[class=MSC]
+\kwdgroup[type=primary]{\kwd{62D10}\kwd{62L12}}
+\kwdgroup[type=secondary]{\kwd{62B10}\kwd{62F25}}
+\end{keyword}
+\begin{keyword}
+\kwd{partial identification}\kwd{informative verification}\kwd{mutual information}\kwd{sensitivity analysis}\kwd{confidence sequences}
+\end{keyword}
+\end{frontmatter}
+\section{Introduction}
+Consider a monitoring service that sends suspected errors for adjudication. Routine decisions close within a day. Cases involving harm often require several reviews, and some files remain open at the reporting deadline. Suppose two services report the same fraction of open cases and the same error rate among closed cases. At one service, errors concentrate in the last days of review. At the other, they occur at a steady rate among closures. Should the two services receive the same upper bound on their overall error risk?
+
+The answer depends on what restricts the missing outcomes. With unrestricted missingness, every open case could be an error at either service. With a positive probability of verification independent of outcome, the closed cases identify overall risk. Between these extremes, the probability of remaining unresolved may depend on the unobserved outcome itself, a missing not at random (MNAR) mechanism~\cite{eggen2026,miao2025}. Even the complete distribution of observed closing times cannot determine how many open cases involve harm.
+
+TrajCert places an upper bound $\rho$ on the information that the resolution record can carry about the binary outcome. The record specifies a time band or an unresolved state. The intuition is that differences in error rates across observed bands already account for some of this dependence. At fixed $\rho$, less can then be attributed to the difference between closed and open cases. This argument requires a bound on the \emph{whole record}. A bound elicited solely for the indicator of closure would leave timing unrestricted.
+
+Models for informative assessment address when a label is observed~\cite{smith2024}, and procedures for delayed outcomes address when to stop~\cite{lindon2026}. Neither calculation tells a service how much a timing contrast changes the worst risk compatible with its incomplete records.
+
+Which risks are attainable under the information cap? Exactly when can timing move the largest attainable risk at or below a threshold $\beta$? Can a monitoring service act at a data-dependent time while limiting the probability of ever issuing a false certificate to $\delta$? These quantities have separate roles. Subject matter knowledge informs $\rho$, the decision maker sets $\beta$, and the sampling guarantee uses $\delta$.
+
 \input{sections/introduction}
-\input{sections/model}
+\input{sections/related_work}
 \input{sections/identification}
-\input{sections/sequential}
-\FloatBarrier
-\input{sections/experiments}
+\input{sections/limits}
+\input{sections/inference}
 \input{sections/results}
 \input{sections/discussion}
-\ifdefined\withsupplement
-\clearpage
-\appendix
-\renewcommand{\theHtable}{\Alph{section}.\arabic{table}}
-\renewcommand{\thetable}{\Alph{section}.\arabic{table}}
-\renewcommand{\theHequation}{\Alph{section}.\arabic{equation}}
-\renewcommand{\theequation}{\Alph{section}.\arabic{equation}}
-\counterwithin*{table}{section}
-\counterwithin*{equation}{section}
-\input{sections/supplement}
-\fi
-\input{sections/declarations}
-\setlength{\bibsep}{0pt}
-\interlinepenalty=10000
-\small
-\bibliographystyle{unsrtnat}
+\begin{appendix}
+\input{sections/appendix}
+\end{appendix}
+\bibliographystyle{imsart-number}
 \bibliography{references}
 \end{document}

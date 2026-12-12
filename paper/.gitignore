@@ -1,0 +1,10 @@
+# LaTeX build artifacts (main.bbl is kept for the submission package)
+*.aux
+*.log
+*.out
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Third-party full texts are kept locally and not redistributed
+references_pdf/
