@@ -2581,7 +2581,7 @@
  "resume": "Use the revision fingerprints. Original source anchors and review dispositions refer to the archived candidate.",
  "report": {
   "path": "MANUSCRIPT_CAMPAIGN_REPORT.md",
-  "sha256": "b1f7078dc4956f2acf7f3f16ef3a95914f52be145dcf47eda2153f34aa72213c"
+  "sha256": "95da4cb746cf13d7287e5ca5f54da6e8c3686e6c05daedd2e77a6ae8775e570a"
  },
  "final_campaign": {
   "date": "2026-12-12",
@@ -2700,15 +2700,87 @@
    "template": "imsart ejsv2 unchanged; bbl kept in paper/"
   },
   "freeze": {
-   "pdf_sha256": "a7cbcc3b90772345f3767d081d14524db99e2b8157adae465396f89d435d4c6d",
+   "pdf_sha256": "ea4fc939737d5f29e92fd014533ca6a044ce1470d2e4fc027b71826eecef871f",
    "pages": 25,
    "abstract_words": 168,
    "bbl_sha256": "4c5de80c255ceccf2898902f6cffa3c3741122118dcc2f01bebc3d187f23dfa8",
    "bib_sha256": "6436fcf6185fe3d7d8d69270984855f4b6969c0f13a6f17fbe7d13e6126e8333",
-   "tex_sha256": "1765b345cb1f4eef115d5f27c5743149fef5d456eab64d942d8ef901b16e0210",
+   "tex_sha256": "f457e008fb733bb1583d8e3f2c418f034adb70e92149782ab5ef25aaafa5a5f4",
    "build": "cd paper; SOURCE_DATE_EPOCH=1797103417 FORCE_SOURCE_DATE=1 latexmk -pdf main.tex",
    "git_head_at_freeze": "8c25990972f00d0aea466de8caaa5253b0e9e41d plus uncommitted working tree",
-   "status": "FROZEN pending author humanization and journal declaration"
+   "status": "FROZEN pending author humanization and journal declaration",
+   "sections_sha256": {
+    "appendix.tex": "0e2b374a2565144723114e24ec2c8c33a7700e5fc42d01f5ba3a562e64ebf91a",
+    "discussion.tex": "9cfae7523606063794d9e4cc2ce0d189bafe003be57f39637f4ee6b494d804d7",
+    "identification.tex": "01a234c9b20ea6205c2312c0a2ee755d010e6f226af083f17dadb4b4021d2450",
+    "inference.tex": "4588868fc031145cd8a69dde84e2fbd44d84b2c31e110a0df503eccbfe185110",
+    "introduction.tex": "0e840c18b66fc1492822edbc219cb89bc7577cbe98782bde45a9010fe05ca345",
+    "limits.tex": "7a77ea7913346d5299037176b6e62549084d5c960f237904cc1c3688f23a6b39",
+    "related_work.tex": "0a6460e228c6c4073a3393e5fb919eca7defa66b787273e978aa003fdb37222a",
+    "results.tex": "17ee78cc4646873413365e3e0cde5d62129b25de01dc998000d15d2ecb2d5d4a",
+    "threshold.tex": "db79b9168fda9add39aa47d06607fe95a4f7a7e02032c143ef8371aef4fc23cd"
+   },
+   "scripts_sha256": {
+    "figures.py": "18d3d8e01db6cced8fab120519003f59276efd8610cff04ef40285962320d3b5",
+    "fixed_count_checks.py": "366eaa2dfa90123b4da5ba9f94ac5cf2800808fc1056531d060a585ae9dd503d",
+    "information_rates.py": "af8f969cae07185ac28c32544127416d7622521d93974d9eb25ca59d0ca950ae"
+   },
+   "previous_freeze": {
+    "pdf_sha256": "a7cbcc3b90772345f3767d081d14524db99e2b8157adae465396f89d435d4c6d",
+    "pages": 25,
+    "abstract_words": 168,
+    "bbl_sha256": "4c5de80c255ceccf2898902f6cffa3c3741122118dcc2f01bebc3d187f23dfa8",
+    "bib_sha256": "6436fcf6185fe3d7d8d69270984855f4b6969c0f13a6f17fbe7d13e6126e8333",
+    "tex_sha256": "1765b345cb1f4eef115d5f27c5743149fef5d456eab64d942d8ef901b16e0210",
+    "build": "cd paper; SOURCE_DATE_EPOCH=1797103417 FORCE_SOURCE_DATE=1 latexmk -pdf main.tex",
+    "git_head_at_freeze": "8c25990972f00d0aea466de8caaa5253b0e9e41d plus uncommitted working tree",
+    "status": "FROZEN pending author humanization and journal declaration"
+   },
+   "source_commit_script": "050e531ef716cc739608e9238e8e87e6f1624295"
+  },
+  "surgical_pass_2": {
+   "date": "2026-12-12",
+   "abstract": "now \"TrajCert assumes an upper bound on the mutual information ...\"",
+   "contribution_4": "now \"two linear-time checks can establish certification at a fixed threshold without a search\"",
+   "information_rates": {
+    "method": "fixed risk level R gives a convex program (H(Y|Z) >= h(R)-rho is a superlevel set of a concave function, risk constraint linear); outer 1-D grid R in [beta,0.6], 241 points + bounded refinement",
+    "global_optimality": "not proved over R; values described as numerical estimates; inner problem globally optimal per R by convexity",
+    "cross_check": "new structured solver agrees with the earlier multistart SLSQP to 3e-14 in all 8 cases; minimiser at R=beta in all positive-rate cases; beta=.07 K=1 rate 0 because p already has U=.0788>=beta",
+    "values": {
+     "beta.09": [
+      0.00082897,
+      0.01035113,
+      0.01433861,
+      0.01536341
+     ],
+     "beta.07": [
+      0.0,
+      0.00262566,
+      0.00570198,
+      0.00653824
+     ]
+    },
+    "simulation_sentence": "removed; text states bounds are not compared with censored finite-horizon times"
+   },
+   "jiang_title": "correct (Identification) in references.bib, main.bbl and main.pdf at every revision since a1d18e3; no revision ever contained Identifiability; old paper/main.pdf did not cite Jiang; clean rebuild from deleted aux/bbl/blg confirms; no stale artifact found",
+   "code_availability": "visible repository URL added; information-rate script cited at 050e531",
+   "references": {
+    "entries": 24,
+    "cited": 24,
+    "unused": [],
+    "missing": [],
+    "local_pdfs": 22,
+    "local_xml": 1,
+    "arxiv_metadata_rechecked": [
+     "2609.05752",
+     "2611.07567",
+     "2610.24345",
+     "2504.19952"
+    ],
+    "rename": "Agrawal file renamed to 2025_ to match cited year"
+   },
+   "pagination": "accepted: 25 pages, last page holds references [19]-[22]; no class, margin, font or spacing change",
+   "policy": "imstat.org still behind Anubis challenge; unchanged blocker"
   }
  }
 }
