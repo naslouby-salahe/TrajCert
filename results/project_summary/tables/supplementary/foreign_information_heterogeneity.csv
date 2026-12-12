@@ -1,0 +1,11 @@
+heterogeneity,condition,cell_count,no_change_cells,benign_tightening_cells,conservative_widening_cells,erroneous_bound_cells,model_incompatible_cells,containment_failures,underestimating_cells,false_certification_cells
+0.0,foreign_path,280,280,0,0,0,0,88,80,12
+0.0,naive_pooled,280,280,0,0,0,0,88,80,12
+0.25,foreign_path,280,103,57,87,0,33,59,57,10
+0.25,naive_pooled,280,31,75,109,27,38,73,55,12
+0.5,foreign_path,280,103,41,87,4,45,50,48,3
+0.5,naive_pooled,280,31,65,98,41,45,84,52,10
+0.75,foreign_path,280,103,29,87,3,58,45,43,3
+0.75,naive_pooled,280,31,51,94,53,51,86,40,5
+1.0,foreign_path,280,115,27,73,3,62,51,48,3
+1.0,naive_pooled,280,30,49,98,60,43,96,48,3

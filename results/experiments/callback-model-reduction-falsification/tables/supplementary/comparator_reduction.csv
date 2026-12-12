@@ -1,0 +1,169 @@
+experiment_name,law_name,partition_name,comparator_name,evaluated_points,applicable_points,incompatible_points,not_applicable_points,numerically_unstable_points,search_unresolved_points,callback_search_evidence,callback_interval_interpretation,callback_outer_risk_lower,callback_outer_risk_upper,exact_equality_points,reference_risk,minimum_recorded_reference_error,maximum_recorded_reference_error
+Callback-Model Reduction Falsification,High error prevalence,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.2,,
+Callback-Model Reduction Falsification,High error prevalence,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.2,,
+Callback-Model Reduction Falsification,High error prevalence,8-band partition,Generic information oracle,15,7,8,0,0,0,,,,,0,0.2,,
+Callback-Model Reduction Falsification,High error prevalence,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.2,,
+Callback-Model Reduction Falsification,High error prevalence,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.2,0.004192839650123931,0.025615853153421075
+Callback-Model Reduction Falsification,High error prevalence,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.2,,
+Callback-Model Reduction Falsification,High terminal unresolvedness,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,High terminal unresolvedness,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,High terminal unresolvedness,8-band partition,Generic information oracle,15,12,3,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,High terminal unresolvedness,8-band partition,Legacy bandwise odds ratio,6,1,5,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,High terminal unresolvedness,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.0014960993036956666,0.07750877984345426
+Callback-Model Reduction Falsification,High terminal unresolvedness,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Intrinsic safety impossibility,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.14999633789062497,0.15000244140625002,0,0.15,2.7755575615628914e-17,2.7755575615628914e-17
+Callback-Model Reduction Falsification,Intrinsic safety impossibility,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.15,,
+Callback-Model Reduction Falsification,Intrinsic safety impossibility,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.15,,
+Callback-Model Reduction Falsification,Intrinsic safety impossibility,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.15,,
+Callback-Model Reduction Falsification,Intrinsic safety impossibility,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.15,2.7755575615628914e-17,2.7755575615628914e-17
+Callback-Model Reduction Falsification,Intrinsic safety impossibility,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.13499999999999998,0.23500000000000001,0,0.15,2.7755575615628914e-17,2.7755575615628914e-17
+Callback-Model Reduction Falsification,Low error prevalence,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Callback-Model Reduction Falsification,Low error prevalence,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.01,,
+Callback-Model Reduction Falsification,Low error prevalence,8-band partition,Generic information oracle,15,12,3,0,0,0,,,,,0,0.01,,
+Callback-Model Reduction Falsification,Low error prevalence,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.01,,
+Callback-Model Reduction Falsification,Low error prevalence,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.01,0.0005459312111645697,0.007177974101976918
+Callback-Model Reduction Falsification,Low error prevalence,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Callback-Model Reduction Falsification,Matched marginals without timing contrast,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.017538452148437494,0.01755078125,0,0.02,0.0024561403508771944,0.0024561403508771944
+Callback-Model Reduction Falsification,Matched marginals without timing contrast,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.02,,
+Callback-Model Reduction Falsification,Matched marginals without timing contrast,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.02,,
+Callback-Model Reduction Falsification,Matched marginals without timing contrast,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.02,,
+Callback-Model Reduction Falsification,Matched marginals without timing contrast,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.02,0.0024561403508771944,0.0024561403508771944
+Callback-Model Reduction Falsification,Matched marginals without timing contrast,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.013999999999999997,0.21600000000000003,0,0.02,0.0024561403508771944,0.0024561403508771944
+Callback-Model Reduction Falsification,Near numerical degeneracy,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Callback-Model Reduction Falsification,Near numerical degeneracy,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.01,,
+Callback-Model Reduction Falsification,Near numerical degeneracy,8-band partition,Generic information oracle,15,13,2,0,0,0,,,,,0,0.01,,
+Callback-Model Reduction Falsification,Near numerical degeneracy,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.01,,
+Callback-Model Reduction Falsification,Near numerical degeneracy,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.01,0.0019139494227232885,0.009352599285874149
+Callback-Model Reduction Falsification,Near numerical degeneracy,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Callback-Model Reduction Falsification,No outcome-path dependence,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.049998779296875004,0.05000488281250001,0,0.05,0.0,0.0
+Callback-Model Reduction Falsification,No outcome-path dependence,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,No outcome-path dependence,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,No outcome-path dependence,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,No outcome-path dependence,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.0,0.0
+Callback-Model Reduction Falsification,No outcome-path dependence,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.045,0.14500000000000005,0,0.05,0.0,0.0
+Callback-Model Reduction Falsification,Same endpoint with timing information,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint with timing information,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint with timing information,8-band partition,Generic information oracle,15,9,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint with timing information,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint with timing information,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.018913257798646985,0.07476430181088567
+Callback-Model Reduction Falsification,Same endpoint with timing information,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint without timing information,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.044691162109375,0.04469757080078127,0,0.05,0.005307262569832397,0.005307262569832397
+Callback-Model Reduction Falsification,Same endpoint without timing information,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint without timing information,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint without timing information,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Same endpoint without timing information,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.005307262569832397,0.005307262569832397
+Callback-Model Reduction Falsification,Same endpoint without timing information,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.04,0.14500000000000005,0,0.05,0.005307262569832397,0.005307262569832397
+Callback-Model Reduction Falsification,Strong timing contrast: harmful outcomes resolve late,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.02,,
+Callback-Model Reduction Falsification,Strong timing contrast: harmful outcomes resolve late,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.02,,
+Callback-Model Reduction Falsification,Strong timing contrast: harmful outcomes resolve late,8-band partition,Generic information oracle,15,8,7,0,0,0,,,,,0,0.02,,
+Callback-Model Reduction Falsification,Strong timing contrast: harmful outcomes resolve late,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.02,,
+Callback-Model Reduction Falsification,Strong timing contrast: harmful outcomes resolve late,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.02,0.12941115022179875,0.19581775684518152
+Callback-Model Reduction Falsification,Strong timing contrast: harmful outcomes resolve late,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.02,,
+Callback-Model Reduction Falsification,Terminal only: harmful outcomes remain unresolved,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.037330780029296864,0.0373345947265625,0,0.05,0.012666666666666673,0.012666666666666673
+Callback-Model Reduction Falsification,Terminal only: harmful outcomes remain unresolved,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Terminal only: harmful outcomes remain unresolved,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Terminal only: harmful outcomes remain unresolved,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Terminal only: harmful outcomes remain unresolved,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.012666666666666673,0.012666666666666673
+Callback-Model Reduction Falsification,Terminal only: harmful outcomes remain unresolved,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.03499999999999999,0.0975,0,0.05,0.012666666666666673,0.012666666666666673
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve early,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve early,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve early,8-band partition,Generic information oracle,15,9,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve early,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve early,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.0008646108439471639,0.0022283823395086236
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve early,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve late,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve late,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve late,8-band partition,Generic information oracle,15,10,5,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve late,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve late,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.002125263075309025,0.0197601146545716
+Callback-Model Reduction Falsification,Timing and terminal: harmful outcomes resolve late,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing only: harmful outcomes resolve late,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing only: harmful outcomes resolve late,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing only: harmful outcomes resolve late,8-band partition,Generic information oracle,15,9,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing only: harmful outcomes resolve late,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Callback-Model Reduction Falsification,Timing only: harmful outcomes resolve late,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.016942520064006983,0.0579711846466605
+Callback-Model Reduction Falsification,Timing only: harmful outcomes resolve late,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,High error prevalence,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.2,,
+Generic Information-Optimization Reduction,High error prevalence,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.2,,
+Generic Information-Optimization Reduction,High error prevalence,8-band partition,Generic information oracle,15,7,8,0,0,0,,,,,0,0.2,,
+Generic Information-Optimization Reduction,High error prevalence,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.2,,
+Generic Information-Optimization Reduction,High error prevalence,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.2,0.004192839650123931,0.025615853153421075
+Generic Information-Optimization Reduction,High error prevalence,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.2,,
+Generic Information-Optimization Reduction,High terminal unresolvedness,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,High terminal unresolvedness,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,High terminal unresolvedness,8-band partition,Generic information oracle,15,12,3,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,High terminal unresolvedness,8-band partition,Legacy bandwise odds ratio,6,1,5,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,High terminal unresolvedness,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.0014960993036956666,0.07750877984345426
+Generic Information-Optimization Reduction,High terminal unresolvedness,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Intrinsic safety impossibility,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.14999633789062497,0.15000244140625002,0,0.15,2.7755575615628914e-17,2.7755575615628914e-17
+Generic Information-Optimization Reduction,Intrinsic safety impossibility,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.15,,
+Generic Information-Optimization Reduction,Intrinsic safety impossibility,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.15,,
+Generic Information-Optimization Reduction,Intrinsic safety impossibility,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.15,,
+Generic Information-Optimization Reduction,Intrinsic safety impossibility,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.15,2.7755575615628914e-17,2.7755575615628914e-17
+Generic Information-Optimization Reduction,Intrinsic safety impossibility,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.13499999999999998,0.23500000000000001,0,0.15,2.7755575615628914e-17,2.7755575615628914e-17
+Generic Information-Optimization Reduction,Low error prevalence,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Generic Information-Optimization Reduction,Low error prevalence,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.01,,
+Generic Information-Optimization Reduction,Low error prevalence,8-band partition,Generic information oracle,15,12,3,0,0,0,,,,,0,0.01,,
+Generic Information-Optimization Reduction,Low error prevalence,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.01,,
+Generic Information-Optimization Reduction,Low error prevalence,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.01,0.0005459312111645697,0.007177974101976918
+Generic Information-Optimization Reduction,Low error prevalence,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Generic Information-Optimization Reduction,Matched marginals without timing contrast,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.017538452148437494,0.01755078125,0,0.02,0.0024561403508771944,0.0024561403508771944
+Generic Information-Optimization Reduction,Matched marginals without timing contrast,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.02,,
+Generic Information-Optimization Reduction,Matched marginals without timing contrast,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.02,,
+Generic Information-Optimization Reduction,Matched marginals without timing contrast,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.02,,
+Generic Information-Optimization Reduction,Matched marginals without timing contrast,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.02,0.0024561403508771944,0.0024561403508771944
+Generic Information-Optimization Reduction,Matched marginals without timing contrast,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.013999999999999997,0.21600000000000003,0,0.02,0.0024561403508771944,0.0024561403508771944
+Generic Information-Optimization Reduction,Near numerical degeneracy,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Generic Information-Optimization Reduction,Near numerical degeneracy,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.01,,
+Generic Information-Optimization Reduction,Near numerical degeneracy,8-band partition,Generic information oracle,15,13,2,0,0,0,,,,,0,0.01,,
+Generic Information-Optimization Reduction,Near numerical degeneracy,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.01,,
+Generic Information-Optimization Reduction,Near numerical degeneracy,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.01,0.0019139494227232885,0.009352599285874149
+Generic Information-Optimization Reduction,Near numerical degeneracy,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.01,,
+Generic Information-Optimization Reduction,No outcome-path dependence,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.049998779296875004,0.05000488281250001,0,0.05,0.0,0.0
+Generic Information-Optimization Reduction,No outcome-path dependence,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,No outcome-path dependence,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,No outcome-path dependence,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,No outcome-path dependence,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.0,0.0
+Generic Information-Optimization Reduction,No outcome-path dependence,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.045,0.14500000000000005,0,0.05,0.0,0.0
+Generic Information-Optimization Reduction,Same endpoint with timing information,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint with timing information,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint with timing information,8-band partition,Generic information oracle,15,9,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint with timing information,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint with timing information,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.018913257798646985,0.07476430181088567
+Generic Information-Optimization Reduction,Same endpoint with timing information,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint without timing information,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.044691162109375,0.04469757080078127,0,0.05,0.005307262569832397,0.005307262569832397
+Generic Information-Optimization Reduction,Same endpoint without timing information,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint without timing information,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint without timing information,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Same endpoint without timing information,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.005307262569832397,0.005307262569832397
+Generic Information-Optimization Reduction,Same endpoint without timing information,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.04,0.14500000000000005,0,0.05,0.005307262569832397,0.005307262569832397
+Generic Information-Optimization Reduction,Strong timing contrast: harmful outcomes resolve late,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.02,,
+Generic Information-Optimization Reduction,Strong timing contrast: harmful outcomes resolve late,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.02,,
+Generic Information-Optimization Reduction,Strong timing contrast: harmful outcomes resolve late,8-band partition,Generic information oracle,15,8,7,0,0,0,,,,,0,0.02,,
+Generic Information-Optimization Reduction,Strong timing contrast: harmful outcomes resolve late,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.02,,
+Generic Information-Optimization Reduction,Strong timing contrast: harmful outcomes resolve late,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.02,0.12941115022179875,0.19581775684518152
+Generic Information-Optimization Reduction,Strong timing contrast: harmful outcomes resolve late,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.02,,
+Generic Information-Optimization Reduction,Terminal only: harmful outcomes remain unresolved,8-band partition,Alho common slope,1,1,0,0,0,0,GRID_LOCAL_MINIMA_UNVERIFIED,CONVEX_HULL_OF_ACCEPTED_ROOTS,0.037330780029296864,0.0373345947265625,0,0.05,0.012666666666666673,0.012666666666666673
+Generic Information-Optimization Reduction,Terminal only: harmful outcomes remain unresolved,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Terminal only: harmful outcomes remain unresolved,8-band partition,Generic information oracle,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Terminal only: harmful outcomes remain unresolved,8-band partition,Legacy bandwise odds ratio,6,6,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Terminal only: harmful outcomes remain unresolved,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.012666666666666673,0.012666666666666673
+Generic Information-Optimization Reduction,Terminal only: harmful outcomes remain unresolved,8-band partition,Stable resistance,1,1,0,0,0,0,EXACT_PAIR_ISOLATION,UNIQUE_EXACT_ROOT_ENCLOSURE,0.03499999999999999,0.0975,0,0.05,0.012666666666666673,0.012666666666666673
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve early,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve early,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve early,8-band partition,Generic information oracle,15,9,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve early,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve early,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.0008646108439471639,0.0022283823395086236
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve early,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve late,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve late,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve late,8-band partition,Generic information oracle,15,10,5,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve late,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve late,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.002125263075309025,0.0197601146545716
+Generic Information-Optimization Reduction,Timing and terminal: harmful outcomes resolve late,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing only: harmful outcomes resolve late,8-band partition,Alho common slope,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing only: harmful outcomes resolve late,8-band partition,Endpoint-only bound,15,15,0,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing only: harmful outcomes resolve late,8-band partition,Generic information oracle,15,9,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing only: harmful outcomes resolve late,8-band partition,Legacy bandwise odds ratio,6,0,6,0,0,0,,,,,0,0.05,,
+Generic Information-Optimization Reduction,Timing only: harmful outcomes resolve late,8-band partition,Pattern mixture,1,1,0,0,0,0,,,,,0,0.05,0.016942520064006983,0.0579711846466605
+Generic Information-Optimization Reduction,Timing only: harmful outcomes resolve late,8-band partition,Stable resistance,1,0,1,0,0,0,EXACT_PAIR_EXCLUSION,,,,0,0.05,,
