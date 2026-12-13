@@ -514,8 +514,8 @@ N0512,Numerical diagnostics,grid,21 x 21,tests/unit/inference/test_projection.py
 N0513,Numerical diagnostics,refinements,8,tests/unit/inference/test_projection.py,L450–461 and test_proven_upper_dominates_independent_feasible_oracle / refinements,8,8,Exact match,retain
 N0514,Numerical diagnostics,target,0.005,tests/unit/inference/test_projection.py,L450–461 and test_proven_upper_dominates_independent_feasible_oracle / target,0.005,0.005,Exact match,retain
 N0515,Numerical diagnostics,nodes,400,tests/unit/inference/test_projection.py,L450–461 and test_proven_upper_dominates_independent_feasible_oracle / nodes,400,400,Exact match,retain
-N0516,Numerical diagnostics,min gap,0.00387,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L57 no per-projection records,no deposited values,unavailable,Unverifiable,author to recover original output before reliance
-N0517,Numerical diagnostics,max gap,0.11063,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L57 no per-projection records,no deposited values,unavailable,Unverifiable,author to recover original output before reliance
+N0516,Numerical diagnostics,min gap,0.00387,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L57 no per-projection records,no deposited values,removed,Removed precision,"A.3 range removed, protocol retained — finalization/seven_gaps.md"
+N0517,Numerical diagnostics,max gap,0.11063,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L57 no per-projection records,no deposited values,removed,Removed precision,"A.3 range removed, limitation retained — finalization/seven_gaps.md"
 N0518,Fixed counts,settings,24,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L17 aggregate only,24,24,Exact match,retain
 N0519,Fixed counts,search,8,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L17 aggregate only,8,8,Exact match,retain
 N0520,Fixed counts,direct,11,8c25990:MANUSCRIPT_CAMPAIGN_REPORT.md,L17 aggregate only,11,11,Exact match,retain
@@ -534,11 +534,11 @@ N0532,Fixed counts,node_limit,20000,paper/scripts/fixed_count_checks.py,"compare
 N0533,Fixed counts,symmetric_counts,40000 40000 20000,paper/scripts/fixed_count_checks.py,"compare, main and threshold_margin / symmetric_counts",40000 40000 20000,40000 40000 20000,Exact match,retain
 N0534,Fixed counts,symmetric_beta,0.55,paper/scripts/fixed_count_checks.py,"compare, main and threshold_margin / symmetric_beta",0.55,0.55,Exact match,retain
 N0535,Fixed counts,symmetric_rho,0,paper/scripts/fixed_count_checks.py,"compare, main and threshold_margin / symmetric_rho",0,0,Exact match,retain
-N0536,Fixed counts,symmetric margin,0.01352,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,unavailable,Unverifiable,author to recover original output before reliance
-N0537,Fixed counts,symmetric upper,0.60703,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,unavailable,Unverifiable,author to recover original output before reliance
-N0538,Fixed counts,direct only cells,"endpoint 20000 and 50000, node limit",paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,unavailable,Unverifiable,author to recover original output before reliance
-N0539,Fixed counts,search only cell,K4 strong 5000,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,unavailable,Unverifiable,author to recover original output before reliance
-N0540,Fixed counts,all empirical splits interior and rate guard passed,24,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,unavailable,Unverifiable,author to recover original output before reliance
+N0536,Fixed counts,symmetric margin,0.01352,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",Analytic bound in seven_gaps.md,0.01352,Independent mathematical verification,"7.3 retained, bracket 0.01351762 to 0.01351873 — finalization/seven_gaps.md"
+N0537,Fixed counts,symmetric upper,0.60703,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,removed,Removed output,7.3 upper and termination removed — finalization/seven_gaps.md
+N0538,Fixed counts,direct only cells,"endpoint 20000 and 50000, node limit",paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,removed,Removed attribution,"7.3 aggregate only, N0523 from historical counts — finalization/seven_gaps.md"
+N0539,Fixed counts,search only cell,K4 strong 5000,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",no deposited values,removed,Removed attribution,"7.3 aggregate only, N0524 from historical counts — finalization/seven_gaps.md"
+N0540,Fixed counts,all empirical splits interior and rate guard passed,24,paper/scripts/fixed_count_checks.py,"inputs and assertions only, stdout absent",Analytic bound in seven_gaps.md,24,Independent mathematical verification,"7.3 retained, uniform split and equation (7) proof — finalization/seven_gaps.md"
 N0541,Information rates,rate,0.00083,6a47fb8:MANUSCRIPT_CAMPAIGN_REPORT.md,L38 β=0.09 K=1 summary only,0.00083,0.00083,Exact match,retain
 N0542,Information rates,approx. cost,3600,6a47fb8:MANUSCRIPT_CAMPAIGN_REPORT.md,L38 β=0.09 K=1 summary only,3614,3600,Valid rounding match,approximation within 5 or 1%
 N0543,Information rates,rate,0.01035,6a47fb8:MANUSCRIPT_CAMPAIGN_REPORT.md,L38 β=0.09 K=2 summary only,0.01035,0.01035,Exact match,retain

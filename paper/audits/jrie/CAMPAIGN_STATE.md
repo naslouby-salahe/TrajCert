@@ -1,3 +1,5 @@
+Current checkpoint in [finalization/STATE.md](finalization/STATE.md). The following migration snapshot is historical.
+
 # TrajCert-JRIE-20261213
 
 MANUSCRIPT_REVISION_COMPLETE. SUBMISSION_READY = NO.

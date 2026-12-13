@@ -1,0 +1,14 @@
+Counter({'device': 48, 'expertise': 12, 'pooled': 12})
+15 seconds 0.027280727486066296 0.02342007434944238 pp 0.38606531366239155 relative % 14.15157692768917 share % 77.05372421701554 gap 0.0003112677744091187
+30 seconds 0.027280727486066296 0.02634816485544392 pp 0.09325626306223751 relative % 3.4183935567652437 share % 87.67018956774936 gap 0.00028291913803939845
+60 seconds 0.027280727486066296 0.027280727486066296 pp 0.0 relative % 0.0 share % 99.99999999999635 gap 4.141652298894627e-17
+No outcome-path dependence [250, 500, 750, 1000, 1250, 1500, 1750, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 7000, 7500, 8000, 8500, 9000, 9500, 10000]
+{'scenario_name': 'Unsafe compatible law', 'law_name': 'Timing and terminal: harmful outcomes resolve late', 'K': '1', 'rho': '0.05', 'beta': '0.04', 'true_theta': '0.05', 'feasibility_class': 'COMPATIBLE_NOT_CERTIFIABLE', 'population_upper': '0.06583513012927988', 'population_margin': '-0.025835130129279883', 'true_law_safe': 'false', 'sensitivity_assumption_holds': 'true', 'independent_streams': '100', 'horizon': '20000', 'certified_streams': '0', 'power_at_horizon': '0.0', 'power_cp_lower': '0.0', 'power_cp_upper': '0.03621669264517641', 'median_first_certified_n': '', 'censored_fraction': '1.0', 'target_power': '0.8', 'target_met': '', 'coverage_exclusions': '5', 'coverage_exclusion_cp_upper': '0.1022533776432745', 'false_certifications': '0', 'false_certification_cp_upper': '0.029513049607039925', 'premature_certifications': '0', 'static_certified_streams': '0', 'static_false_certifications': '0', 'ignorable_certified_streams': '7', 'ignorable_false_certifications': '7', 'comparator_assumption_valid': 'false'}
+N0516 min gap 0.00387
+N0517 max gap 0.11063
+N0536 symmetric margin 0.01352
+N0537 symmetric upper 0.60703
+N0538 direct only cells endpoint 20000 and 50000, node limit
+N0539 search only cell K4 strong 5000
+N0540 all empirical splits interior and rate guard passed 24
+Ledger SHA-256 cccd3632b14f392aaf04baf5006a9ab6b038049ab72aca4db570e8c17e4e34ae

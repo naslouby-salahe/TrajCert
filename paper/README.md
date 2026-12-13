@@ -10,8 +10,8 @@ For installations that ignore rc files, set TEXINPUTS=./template//: and BSTINPUT
 
 ## Submission materials
 
-Read audits/jrie/final_report.md first. Supply the PDF and editable main.tex, sections/, figures/, references.bib, main.bbl, latexmkrc and both files in template/. If the submission service ignores latexmkrc, place the class and style beside main.tex in the submission copy. Figures 1 and 2 use embedded TikZ. The two vector PDFs are Figures 3 and 4. Check the service preview. Exclude audits, scripts, reading copies and transient build files. No submission is authorized.
+Read audits/jrie/finalization/final_report.md first. Supply the PDF and editable main.tex, sections/, figures/, references.bib, main.bbl, latexmkrc and both files in template/. If the submission service ignores latexmkrc, place the class and style beside main.tex in the submission copy. Figures 1 and 2 use embedded TikZ. The two vector PDFs are Figures 3 and 4. Check the service preview. Exclude audits, scripts, reading copies and transient build files. No submission is authorized.
 
 ## Recovery
 
-Read audits/jrie/CAMPAIGN_STATE.md and progress.json. Check the hashes and the Git worktree before making changes. The parent audit files record an earlier journal campaign. The current checks and recovery instructions are in audits/jrie/. Never overwrite the historical baselines.
+Read audits/jrie/finalization/STATE.md and the adjacent progress.json. Compare the listed hashes and Git worktree first. Resume only invalidated or unfinished checks. Preserve both the scientific and manuscript baselines. Use library.json for the active reading copies and removed.json for past exclusions. The parent JRIE records describe the earlier migration.

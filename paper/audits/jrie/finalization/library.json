@@ -1,0 +1,207 @@
+{
+  "references_pdf/1934_Clopper_ConfidenceLimitsBinomial.pdf": {
+    "key": "clopper1934",
+    "sha256": "e49da40d3fc184d591ec87681f30eae8077a2fb57b27850856207f54a7116e39",
+    "usage": "numbered"
+  },
+  "references_pdf/2009_Shardell_InformativelyCoarsenedPatternMixture_PMC3727411.xml": {
+    "key": "shardell",
+    "sha256": "817f6d1f814cea1bc9df2b062691a2f171cbae3ca5d6d85aa62d3673a9544a2d",
+    "usage": "numbered"
+  },
+  "references_pdf/2017_Johansson_ArbIntervalArithmetic_arXiv1611.02831v1.pdf": {
+    "key": "johansson2017",
+    "sha256": "44802d5cce02bf91a3d155870b8f315f2955866e283bfb48f6776a07f35f6ebf",
+    "usage": "numbered"
+  },
+  "references_pdf/2018_Jiang_MissingTypesPartialIdentification_arXiv.pdf": {
+    "key": "jiang2018",
+    "sha256": "67e5a45c170d30b1317f14ac709f5e619d336a0c5675d2d4e3e45af43fc19637",
+    "usage": "numbered"
+  },
+  "references_pdf/2021_Howard_TimeUniformConfidenceSequences_arXiv1810.08240v9.pdf": {
+    "key": "howard2021",
+    "sha256": "eb3efd547349adfbff25514ae0854c142cd29b96b398be38c9000d69a2f64ca8",
+    "usage": "numbered"
+  },
+  "references_pdf/2022_Lindon_AnytimeValidMultinomialCounts_arXiv2011.03567v2.pdf": {
+    "key": "lindon2022",
+    "sha256": "9f4b03576f54c80f3d4244244c8592c9c7f3e6265841c4679fcc0dc3648a9aab",
+    "usage": "numbered"
+  },
+  "references_pdf/2022_Zhao_VersatileNonignorableMissingness_arXiv1907.03682v1.pdf": {
+    "key": "zhao2022",
+    "sha256": "526b541c24cf28b004fe3b5a510d73561cdefd613ab07981b601c57c9a6db15d",
+    "usage": "numbered"
+  },
+  "references_pdf/2023_Jiang_ApproximateCausalEffectIdentification.pdf": {
+    "key": "jiang2023",
+    "sha256": "8b57aec8d917b0107d640dcb3fb80b2a3301bef88f9b753ed714bd2a07a49a02",
+    "usage": "numbered"
+  },
+  "references_pdf/2023_Ramdas_GameTheoreticStatisticsSafeInference_arXiv2210.01948v2.pdf": {
+    "key": "ramdas2023",
+    "sha256": "19dfc4e968574a3c487db3bb262373d2c7ffad331171de2f69dba06583fb4a35",
+    "usage": "numbered"
+  },
+  "references_pdf/2024_Grunwald_SafeTesting_arXiv1906.07801v5.pdf": {
+    "key": "safe2024",
+    "sha256": "4f0de769eeda72d4dd920c8d7bc23773224a7bd326ce6cf80b34f61e7c941919",
+    "usage": "numbered"
+  },
+  "references_pdf/2024_Smith_SensitivityIrregularAssessmentTimes_arXiv2204.11979v4.pdf": {
+    "key": "smith2024",
+    "sha256": "48ab3b4d4b92f46c76e581a1dbf0e12bc303e2b5e6237cbd96995c24bd6de405",
+    "usage": "numbered"
+  },
+  "references_pdf/2024_WaudbySmith_BettingBoundedMeans_arXiv.pdf": {
+    "key": "waudby2024",
+    "sha256": "dcb935ff1821bb9457f4fedbc8822a0b0fb7398370613907fd84243425e8dca8",
+    "usage": "numbered"
+  },
+  "references_pdf/2025_Agrawal_StoppingTimesPowerOneTests_arXiv2504.19952v3.pdf": {
+    "key": "agrawal2025",
+    "sha256": "51cf807597a2bc236785a1b2fd06725f348be53edf69c186e1ebf56965c13080",
+    "usage": "text only"
+  },
+  "references_pdf/2025_Miao_StablenessOfResistanceCallback_arXiv2112.02822v5.pdf": {
+    "key": "miao2025",
+    "sha256": "0cf71705e0498d8111b43cb9b83fccfd2a6055bef568cc51740affeac2492ac4",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Cortinovis_ConfidenceSequencesInformativePriors_arXiv2506.22925v3.pdf": {
+    "key": "cortinovis2026",
+    "sha256": "9a759439a0c7251ad06ca75ef83bed025ea33a7fb94878cf5193966ff0bcdc31",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_DalyGrafstein_PartialIdentificationNonignorableOutcomes_arXiv2308.07319v2.pdf": {
+    "key": "dalygrafstein2026",
+    "sha256": "87467fcea25c4233b8f0cec78fdd5f3014ad7b9cf00a77563c54b453d322a823",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Eggen_BayesianSensitivityMissingData.pdf": {
+    "key": "eggen2026",
+    "sha256": "d69cafcc4dd83c26df7f8049a87eb5181b9d0888a08c65af1a2a95a740db988d",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Jin_fSensitivityDistributionalRobustness_arXiv2203.04373.pdf": {
+    "key": "jin2026",
+    "sha256": "baba8c02890f36a4cbccf4cee9a7d4e4fd55610417f21490d8729f0dfb368410",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Jung_InformationTheoreticCausalBounds.pdf": {
+    "key": "jung2026",
+    "sha256": "446b4074f2302346e42b2e1a63d7e03d58ea41565140bd3834b6bdbb57618e21",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Lindon_DesignBasedAnytimeValidDelayedOutcomes.pdf": {
+    "key": "lindon2026",
+    "sha256": "b52c7bb539068afb25412b1dcc693509abebe9bec9331c135fd692ff95d58f3d",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Ramdas_SequentialTestabilityCharacterization_arXiv2609.05752v2.pdf": {
+    "key": "ramdas2026",
+    "sha256": "d9a26834f8ca44b101917ad9bc57574546b54518f16195ec48b6886759e6d026",
+    "usage": "text only"
+  },
+  "references_pdf/2026_Skiredj_SequentialCertificationProductTargets_arXiv2611.07567v1.pdf": {
+    "key": "skiredj2026",
+    "sha256": "afd369eda21c7b44147efbe0985d38187bea08d940fd187734c5ef4ae8c2662c",
+    "usage": "text only"
+  },
+  "references_pdf/2026_Wang_CertificationExponent_arXiv2610.24345v1.pdf": {
+    "key": "wang2026",
+    "sha256": "daaa5ca9dbf46e31d843d2c45148a52d9cf33ed8cb458e6a7428ec8d2986ebf8",
+    "usage": "text only"
+  },
+  "references_pdf/2024_Yang_NetworkAlertsSOC.pdf": {
+    "key": "yang2024",
+    "sha256": "5370116654815a819ab35bff01573234087733b07b0c2d7b75c2ee35dfab797d",
+    "usage": "numbered"
+  },
+  "references_pdf/2025_Botacin_MalwareLabelDelays.pdf": {
+    "key": "botacin2025",
+    "sha256": "09b2c9d5949ec7067c7a2a1d5e4f1b7b816ab7f11ad4d44187ef4e3b87129106",
+    "usage": "numbered"
+  },
+  "references_pdf/2025_Holubenko_AutonomousIoTDetection.pdf": {
+    "key": "holubenko2025",
+    "sha256": "dcdfecd898bc9500cf55287c9d4e97165de26843de835c04cb22094071a7762b",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Zhang_PredictionPoweredRiskMonitoring.pdf": {
+    "key": "zhang2026",
+    "sha256": "6db8b9e17b46d89557bca1c0b8427766968ddc7fe8b9edbf426de48fcf730afa",
+    "usage": "numbered"
+  },
+  "references_pdf/2022_Li_TrustCollaborativeDetection.pdf": {
+    "key": "li2022",
+    "sha256": "12f036268bde66720ab0bec8efb1643403b5ea32e4a0a521f9fae547ffd8e2cc",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Ahmed_LabelFreeMonitoring.pdf": {
+    "key": "ahmed2026",
+    "sha256": "96aba117c6c4fdae8e4b47d1e0c6839b24b80499a9cf21d31e645b0abaffbd47",
+    "usage": "numbered"
+  },
+  "references_pdf/2025_Alotaibi_ImperfectMalwareLabels.pdf": {
+    "key": "alotaibi2025",
+    "sha256": "4ec93753cc0b0073b9d5f26d21be017742f847a40d48f6e868b310869ee07f7b",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Oladele_PersonalizedFederatedIoT.pdf": {
+    "key": "oladele2026",
+    "sha256": "87cf1707444aa8346e18f0221aa1f4246a49ff449b6a1cf3df44d76be15fece4",
+    "usage": "numbered"
+  },
+  "references_pdf/2026_Bai_SelectiveObservation.pdf": {
+    "key": "bai2026",
+    "sha256": "a626eb359ce700b797f17e2b6f3b58e5863e1a91fc0b5c520da3849a424be984",
+    "usage": "numbered"
+  },
+  "references_pdf/2025_Chen_SelectiveLabels.pdf": {
+    "key": "chen2025",
+    "sha256": "3b351df51c23f40f0bfc8695b013637bbc0128242d67b9c34fd4dfc0e3b99e1b",
+    "usage": "numbered"
+  },
+  "references_pdf/1999_Scharfstein_NonignorableDropout.pdf": {
+    "key": "scharfstein1999",
+    "sha256": "5961944854a7899591c6a401a273867a1adaea73c36db579a1152e7bc0765baa",
+    "usage": "numbered"
+  },
+  "references_pdf/2006_Tsiatis_MissingData_Preface.pdf": {
+    "key": "tsiatis2006",
+    "sha256": "56455a54718af0f06dd0f9541e38cdcaf1da1bb8ac49feee77607831380aeb28",
+    "usage": "numbered"
+  },
+  "references_pdf/2001_Rotnitzky_CompetingCensoring.pdf": {
+    "key": "rotnitzky2001",
+    "sha256": "5049ec9c5bce153eb8f471a17fe6028de84a5c282cb287748f41625eef252924",
+    "usage": "numbered"
+  },
+  "references_pdf/JRIE-025-00253-3.pdf": {
+    "key": "islam",
+    "sha256": "45b4baa1130786189d99ece72db47ed5b3953128efc99a3bcc0501c8ac375d75",
+    "usage": "numbered"
+  },
+  "references_pdf/JRIE-024-00238-8.pdf": {
+    "key": "talpini",
+    "sha256": "e0c56cbcdd44935de65d924d60a824ea0b302ed8f9f2edc429c9cd0b682a9d4f",
+    "usage": "numbered"
+  },
+  "references_pdf/JRIE-025-00249-z.pdf": {
+    "key": "yamashita",
+    "sha256": "4a5d81d4bb459ae804e9a37bc467e405e2c514735cda5dad06983956a1c8054f",
+    "usage": "numbered"
+  },
+  "references_pdf/JRIE-026-00278-2.pdf": {
+    "key": "acid",
+    "sha256": "330ea4453016ff28854166be0d33c79970026e3ee8a45ba16b6a9f1c87237ab0",
+    "usage": "numbered"
+  },
+  "references_pdf/2006_Tsiatis_Chapter6_Preview.pdf": {
+    "key": "tsiatis2006",
+    "sha256": "f48773875c1de46df2a22eb11c741995d48b0f1e196b00b7f449681e6dadd66e",
+    "usage": "chapter preview"
+  }
+}

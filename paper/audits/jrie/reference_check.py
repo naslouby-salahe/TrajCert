@@ -59,6 +59,11 @@ def check(pair):
   else:v['query_error']=r
  print(k,v.get('registry_error',''),str(v.get('doi_resolution',''))[:7],flush=True)
 prior=d/'reference_manifest.json'
+if prior.exists():
+ for k,v in read(prior).items():
+  if k in ('scharfstein1999','tsiatis2006','rotnitzky2001'):
+   docs[k]=v
+   if '--refresh' in __import__('sys').argv:v.pop('registry',None)
 if prior.exists() and '--refresh' not in __import__('sys').argv:
  for k,v in read(prior).items():
   if v.get('registry'): docs[k]=v
@@ -68,6 +73,8 @@ for k,v in docs.items():
  if isinstance(v.get('registry'),list): v['registry']=[m for m in v['registry'] if not any(x in m for x in ['author_email','author_institution','citation_abstract"'])]
  if 'arxiv' in v:v['arxiv']=[m for m in v['arxiv'] if 'citation_abstract"' not in m]
  v['usage']='numbered' if '{'+k+',' in bib else 'text only' if 'arxiv' in v else 'inactive'
+ if v['usage']=='inactive' and v.get('local') in read(d/'finalization/removed.json'):
+  v['removed_local']=v.pop('local')
  if v.get('local'):
   assert hashlib.sha256(Path(v['local']).read_bytes()).hexdigest()==v['sha256']
  if v['usage']=='numbered':v['current_entry']=next('@'+a.strip() for a in bib.split('@') if '{'+k+',' in a)

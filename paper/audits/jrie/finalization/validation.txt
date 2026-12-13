@@ -1,0 +1,48 @@
+576cd1aa03c1a2e6e3e66c0222fe2bf16f826f71 figure assets and scripts agree
+theorem|proposition|corollary 9 10 recheck []
+proof 9 10 recheck ['\\begin{proof}Continuityextendstothewholecloseddomain.Inside,with$v=u', '\\begin{proof}Since$a+cq=q$liesinanynonemptyinterval,themaximumpermis', '\\begin{proof}Foracompletionwithriskabove$\\beta$,validitygivestheasse', '\\begin{proof}Fix$w\\in\\mathcalN$withfinitedivergence.Theexpectedlogli', '\\begin{proof}Ariskabove$\\beta$requires$a+c>\\beta$,andfrom~\\eqref{eq:']
+DISPLAY 28 32 recheck ['\\[\\tau+h(rq+cv)-rh(q)-ch(v).\\]']
+tikzpicture 2 2 recheck []
+tabular 3 4 recheck []
+83a03148bb8d0bef10a2357c95bd906ecaa08200 figure assets and scripts agree
+theorem|proposition|corollary 9 10 recheck []
+proof 9 10 recheck ['\\begin{proof}Continuityextendstothewholecloseddomain.Inside,with$v=u', '\\begin{proof}Since$a+cq=q$liesinanynonemptyinterval,themaximumpermis', '\\begin{proof}Foracompletionwithriskabove$\\beta$,validitygivestheasse', '\\begin{proof}Fix$w\\in\\mathcalN$withfinitedivergence.Theexpectedlogli', '\\begin{proof}Ariskabove$\\beta$requires$a+c>\\beta$,andfrom~\\eqref{eq:']
+DISPLAY 28 32 recheck ['\\[\\tau+h(rq+cv)-rh(q)-ch(v).\\]']
+tikzpicture 2 2 recheck []
+tabular 3 4 recheck []
+5535e1a724359abd79383063b24fb928a98d3a82 figure assets and scripts agree
+theorem|proposition|corollary 9 10 recheck []
+proof 9 10 recheck []
+DISPLAY 32 32 recheck []
+tikzpicture 2 2 recheck []
+tabular 4 4 recheck []
+Official template byte match. Git scope and historical protected files pass.
+Abstract 230 keywords 6
+PDF 24 pages, 29 DOIs, 6 proceedings URLs, 3 ORCIDs, GitHub and 4 preprint anchors
+checking main.pdf
+PDF Version: 1.5
+File is not encrypted
+File is not linearized
+No syntax or stream encoding errors found; the file may still contain
+errors that qpdf cannot detect
+
+Underfull boxes 71
+All fonts embedded. Source, PDF and asset digests
+13827be9ba6a432f01a6efb99bfde09c66d4aedd5034cdb9216d483d2560130e sections/appendix.tex
+ba4660997d675130f5e0d2a34f56f976a88cec30d2eb5a7e18db7176046c65b1 sections/discussion.tex
+c0496fcafdfd6eb314fb1f3bc1ddef3661f7f658598caab67650a2f194c32d20 sections/identification.tex
+72ead1a0a88526ec02cf7b9deb5f7481a9d8b19d72349ef8a3fcf4366830ca79 sections/inference.tex
+c97f62036d1030fb8e527439ac44fc1a319dd44367dc1803a9cc463ecd0750fa sections/introduction.tex
+45a42fa56f605db338387232ef4bf1120812589fd622e7b6bad1e6529a3ad5c6 sections/limits.tex
+6a144117c0eca5f2e76158ff210f93a1bea18c1fda7a5fce165cfd737fb848f0 sections/related_work.tex
+56674e71a2035e5f7c68045cbcc9f1d0f449f6b7b4ecdfbf92f7ba23e686759f sections/results.tex
+cfa7fb7d8f385ba179eb3d97d07d67b7d151bcc89f853fb967bdfa2a27c0098a sections/threshold.tex
+0381f41ad0ae7e97079b1941f1895b864ead7f35b4d137139cc5b045ec11b7b7 main.tex
+b1fdbb96b1740645a00053e54a338a2b1fa9cd94a239003ec0636aadceea4657 main.pdf
+d1669aa5c08bd8640bde5d7a539677361e824dceb3bbf7700f613a22baf68ddc references.bib
+a5b454eed51df05d3d60a70eee900cca08c8f56a21da6826295369277af73db8 main.bbl
+3f56357cadb8b131f24fda87a0b51b3773503601a15f9c26fd03314d97f63e16 figures/certification_power.pdf
+64b7758a48e4ff8a8037827e1c8496f4f08d0ad00b8fc295c5bba0c541f1a473 figures/information_profile.pdf
+4b368414cc5593169907933b417aacfdb0ce905866a39bdf55d21aad65e9d46c template/sn-basic.bst
+36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc template/sn-jnl.cls
+All original formal results, displays, diagrams and proof bodies retained from 23-page baseline. New proposition numbered 6.3.

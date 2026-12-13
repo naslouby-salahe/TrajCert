@@ -1,32 +1,32 @@
 \section{Study design and numerical diagnostics}\label{sec:diagnostics}
 
-\subsection{Population and stream designs}
+\subsection{Population and stream designs}\label{sec:designs}
 
 Table~\ref{tab:laws} specifies the generating laws. The first six form the decision grid. Their parameters span weak and strong selection while keeping harm relatively rare. The slopes determine relative band probabilities, so multiplying the time unit by a constant has no effect on the designs. Pairing the first two and the next two isolates timing under equal and unequal resolution probabilities. The last two grid laws stress the amount of missing mass and the prevalence of harm. The risk thresholds were $0.03,0.05,0.06,0.07,0.08,0.10$. The information budgets were $0$, $0.0025$, $0.005$, $0.01$, $0.02$, $0.03$, $0.05$, $0.075$, $0.10$, $0.15$, $0.20$, $0.30$, $0.40$, $0.50$ and $\log 2$, covering independence through an unrestricted binary outcome.
 
 \begin{table*}[!tb]
-\caption{Synthetic laws in index order. Risk $\theta$, non-resolution probabilities $\pi_\ell$ and timing slopes $\lambda_\ell$ refer to the generating population. The last four laws extend the numerical and comparator checks}\label{tab:laws}
+\caption{Synthetic laws by ID. Rows 1--6 form the decision grid. Risk $\theta$, non-resolution probabilities $\pi_\ell$ and timing slopes $\lambda_\ell$ refer to the generating population. The last four laws extend the numerical and comparator checks}\label{tab:laws}
 \centering
-\begin{tabular}{@{}lrrrrr@{}}
+\begin{tabular}{@{}rlrrrrr@{}}
 \toprule
-Law & $\theta$ & $\pi_1$ & $\pi_0$ & $\lambda_1$ & $\lambda_0$\\
+ID & Law & $\theta$ & $\pi_1$ & $\pi_0$ & $\lambda_1$ & $\lambda_0$\\
 \midrule
-Independent & 0.05 & 0.10 & 0.10 & 0 & 0\\
-Timing alone & 0.05 & 0.10 & 0.10 & 0.45 & $-0.15$\\
-Terminal selection & 0.05 & 0.30 & 0.05 & 0 & 0\\
-Late harm & 0.05 & 0.30 & 0.05 & 0.45 & $-0.15$\\
-High unresolvedness & 0.05 & 0.70 & 0.40 & 0.35 & $-0.10$\\
-Low prevalence & 0.01 & 0.30 & 0.05 & 0.45 & $-0.15$\\
+1 & Independent & 0.05 & 0.10 & 0.10 & 0 & 0\\
+2 & Timing alone & 0.05 & 0.10 & 0.10 & 0.45 & $-0.15$\\
+3 & Terminal selection & 0.05 & 0.30 & 0.05 & 0 & 0\\
+4 & Late harm & 0.05 & 0.30 & 0.05 & 0.45 & $-0.15$\\
+5 & High unresolvedness & 0.05 & 0.70 & 0.40 & 0.35 & $-0.10$\\
+6 & Low prevalence & 0.01 & 0.30 & 0.05 & 0.45 & $-0.15$\\
 \midrule
-Strong contrast & 0.02 & 0.30 & 0.20 & 1.50 & $-0.60$\\
-Matched control & 0.02 & 0.30 & 0.20 & 0 & 0\\
-Near degeneracy & 0.01 & 0.90 & 0.01 & 0.80 & $-0.80$\\
-Intrinsic failure & 0.15 & 0.10 & 0.10 & 0 & 0\\
+7 & Strong contrast & 0.02 & 0.30 & 0.20 & 1.50 & $-0.60$\\
+8 & Matched control & 0.02 & 0.30 & 0.20 & 0 & 0\\
+9 & Near degeneracy & 0.01 & 0.90 & 0.01 & 0.80 & $-0.80$\\
+10 & Intrinsic failure & 0.15 & 0.10 & 0.10 & 0 & 0\\
 \midrule
-Early harm & 0.05 & 0.05 & 0.30 & $-0.45$ & 0.15\\
-High prevalence & 0.20 & 0.30 & 0.05 & 0.45 & $-0.15$\\
-Equal endpoints, flat & 0.05 & 0.20 & 0.10 & 0 & 0\\
-Equal endpoints, tilted & 0.05 & 0.20 & 0.10 & 0.60 & $-0.20$\\
+11 & Early harm & 0.05 & 0.05 & 0.30 & $-0.45$ & 0.15\\
+12 & High prevalence & 0.20 & 0.30 & 0.05 & 0.45 & $-0.15$\\
+13 & Equal endpoints, flat & 0.05 & 0.20 & 0.10 & 0 & 0\\
+14 & Equal endpoints, tilted & 0.05 & 0.20 & 0.10 & 0.60 & $-0.20$\\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -62,7 +62,7 @@ The cap held at the tested resolution in 29 of 32 conditions. Of these, 20 also 
 
 The late-harm example at $\rho=0.02$ is particularly instructive. The cap holds for the endpoint but fails for two bands, where the observed floor alone would still permit the model. At four and eight bands even the population floors exceed $0.02$. Yet at four bands, 16 streams certified the true inequality $\theta\le 0.06$ under a false assumption. A confidence region can contain compatible alternatives even when the true law is incompatible.
 
-A reference procedure applied a Bernoulli confidence sequence to resolved labels under an assumption of ignorable resolution. Under independence it certified 98 streams at $\beta=0.09$ by 20,000, matching the endpoint result. Under late harm at $\beta=0.04$ it falsely certified seven streams. This comparison shows why treating resolution as ignorable can give false reassurance.
+A reference procedure applied a Bernoulli confidence sequence to resolved labels under an assumption of ignorable resolution. Under independence it certified 98 streams at $\beta=0.09$ by 20,000, matching the endpoint result. The late-harm comparison in Section~\ref{sec:streams} violates this assumption because harmful cases are less likely to resolve by the deadline.
 
 \subsection{Short-stream stress tests}
 
@@ -70,11 +70,21 @@ Seven shorter tests used 500 streams per condition, updating the region at each 
 
 A failure meant an empty running intersection or a projected upper risk below truth at a look. There was one empty intersection under independence and one under high unresolvedness, with no other failures. The one-sided 95\% binomial upper limits were $0.00946$ or less, below the design tolerance of $0.06$ per condition. No stream certified. These short runs assess conservative behavior in small samples, where low failure rates alone provide little evidence of decision value.
 
-\subsection{Accuracy and computational cost}
+\subsection{Accuracy and computational cost}\label{sec:costcheck}
+
+For the strong contrast in Section~\ref{sec:streams}, the search cutoff holds at both $\beta=0.07$ and $\beta=0.09$. At risk at least $0.60$, a null law assigns at most $0.40$ to resolved non-harm, compared with $0.98(1-0.20)=0.784$ under the generating law. Aggregation to this event and monotonicity of binary divergence give
+\[
+ \mathrm{KL}(p\Vert w)\ge\mathrm{kl}(0.784\Vert 0.40)>0.306 .
+\]
+For comparison, retain the marginal distribution of $Z$ and choose an independent Bernoulli outcome of mean $\beta$. This feasible null law has observable divergence
+\[
+ -0.014\log\beta-0.784\log(1-\beta)-D_p<0.108
+\]
+at either threshold, since the resolved harm mass is $0.014$ and the resolved entropy sum $D_p$ is nonnegative. This excludes the omitted region at every resolution. Within the grid range, an exactly feasible objective would bound the minimum from above. The floating-point search establishes neither exact feasibility nor global optimality, so the numerical quotients remain estimates.
 
 A separate population solver calculated joint mutual information to 100 digits of precision, found its minimum using a golden section search, and bracketed the two boundaries to width $10^{-14}$, with an equality tolerance of $10^{-12}$ at the minimum. For all 14 laws, four partitions and five offsets (280 in total), the two solvers agreed on the states and absolute upper-risk differences were below $4.62\times10^{-13}$. All 54 nesting checks and 18 strict-gain checks agreed with the theoretical criteria. These tests concern the scalar population calculation. Thirty hand cases checked sequential decision logic.
 
-For all 120 count vectors, the raw confidence limits matched independent arbitrary-precision bisection to bit precision. Six projections (one- and two-band) were tested against the existence of feasible risks over a $21\times21$ grid in $(a,b)$, with local refinement of up to eight solutions. The search targeted a gap of $0.005$ with a limit of 400 nodes. The reported gaps between the enclosures and the largest feasible risks found ranged from $0.00387$ to $0.11063$. These gaps include any shortfall of the feasible search. They measure neither exact optimization error nor a uniform guarantee.
+For all 120 count vectors, the raw confidence limits matched independent arbitrary-precision bisection to bit precision. Six projections (one- and two-band) were tested against the existence of feasible risks over a $21\times21$ grid in $(a,b)$, with local refinement of up to eight solutions. The search targeted a gap of $0.005$ with a limit of 400 nodes. The gap between an upper enclosure and the largest feasible risk found includes any shortfall of the feasible search. It neither measures the exact optimization error nor provides a uniform guarantee.
 
 The main solver used root tolerance $10^{-12}$ and identity tolerance $10^{-10}$, the latter also used for cohort containment. Projection used 128-bit ball arithmetic for entropy calculations, a target gap of $10^{-6}$ and a limit of two million nodes. Only a verified gap between the upper enclosure and a feasible value demonstrates the requested accuracy. A node limit alone cannot establish it. For instance, in a deterministic low-prevalence stream tracking expected category counts at $K=8$, $\rho=0.02$ and $\beta=0.05$, the reported upper bound fell from $0.05403$ at 5,000 observations to $0.04035$ at 10,000. At 10,000 the remaining gap to a feasible value was $0.01669$. The upper bound sufficed for a decision despite substantial uncertainty about the optimum.
 

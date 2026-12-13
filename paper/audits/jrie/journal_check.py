@@ -18,6 +18,8 @@ for a in m:
  a['publication']='published'
  a['usage']='screened'
  a['access']='publisher abstract'
+ if a.get('path') in json.loads((d/'finalization/removed.json').read_text()):
+  a['removed_local']=a.pop('path')
  if 'path' in a:
   p=P(a['path'])
   assert hashlib.sha256(p.read_bytes()).hexdigest()==a['sha256']
@@ -32,7 +34,8 @@ for a in m:
  a.update(key=key,claim=claim,usage='numbered',pages_or_article=issues[k],locations=['sections/related_work.tex:'+str(i) for i,l in enumerate(P('sections/related_work.tex').read_text().splitlines(),1) if r'\cite{'+key+'}' in l])
  assert a['locations']
 allhash.extend(a['sha256'] for a in ref.values() if a.get('local'))
-assert len(allhash)==len(set(allhash))==42
+allhash.append(ref['tsiatis2006']['preview']['sha256'])
+assert len(allhash)==len(set(allhash))==41
 assert set(re.findall(r'@\w+\{([^,]+),',bib))=={a['key'] for a in m if a['usage']=='numbered'}|{k for k,a in ref.items() if a['usage']=='numbered'}
 (d/'journal_articles.json').write_text(json.dumps(m,indent=2))
-print('11 journal records, 5 cited, 8 publisher PDFs, 42 unique local reading copies overall')
+print('11 journal records, 5 cited, 4 publisher PDFs, 41 unique local reading copies overall')

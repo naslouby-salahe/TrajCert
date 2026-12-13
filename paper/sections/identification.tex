@@ -1,5 +1,5 @@
 \section{What the observed record identifies}\label{sec:model}
-An audit starts by defining the cases at risk. For overall error, a case could be a flow classified by a fixed detector, with harm defined as disagreement with a specified reference. A false-negative rate instead requires a population of actual attacks and an indicator of a missed attack. An alert-only review would exclude the misses needed for that denominator. A false-positive rate requires benign cases and an indicator of an alert.
+An audit starts by defining the cases at risk. Table~\ref{tab:audit} summarizes the notation and its operational meaning. For overall error, a case could be a flow classified by a fixed detector, with harm defined as disagreement with a specified reference. A false-negative rate instead requires a population of actual attacks and an indicator of a missed attack. An alert-only review would exclude the misses needed for that denominator. A false-positive rate requires benign cases and an indicator of an alert.
 
 Fix one population and adjudication protocol. Each case has a binary outcome $Y$, equal to 1 for harm, whether or not verification finishes. Its risk is $\theta=P(Y=1)$. A resolution time $T$ (which may be infinite) is banded at pre-specified times $0=t_0<t_1<\cdots<t_K=H$. Write $Z=k$ for resolution in $(t_{k-1},t_k]$ (including time zero in the first band), and $Z=*$ for $T>H$. If the case has aged $H$, then $Z$ is known, and, provided $Z\ne *$, $Y$ is also correctly ascertained. Let $R=1\{Z\ne *\}$. An endpoint record retains only $R$ and, for a resolved case, $Y$.
 
@@ -47,7 +47,7 @@ There are no gaps in the interval because the observed table leaves one continuo
 When $c=0$ the risk is $a$, and compatibility requires $\rho\ge h(a)-D$. If $r=0$ then $Z$ is degenerate, the floor is zero and any risk level in $[0,1]$ may occur. No division by a vanishing cell is needed. The sharpness argument explains why a general optimization over joint laws gives the same answer under these constraints. Calculation of $a,b,D$ requires $O(K)$ operations. Each subsequent profile evaluation costs $O(1)$. The number of bisections required to achieve a bracket of width at most $\epsilon$ is no more than $\lceil\log_2\max(1,c/\epsilon)\rceil$ on each branch in exact arithmetic. This does not include the cost of computing logs or the cost of sampling uncertainty.
 
 \section{Exactly when timing changes a decision}\label{sec:value}
-Compare nested partitions $C$ (coarse) and $F$ (fine) at the same deadline on the same population. Only resolved bands split. Write $\Theta(C,\rho)$ and $\Theta(F,\rho)$ for the corresponding risk sets. The comparison uses one externally justified cap. For example, $I(Y;T)\le\rho$ suffices by data processing because each record is a deterministic function of $T$. A restriction on the finest retained record alone also suffices for every deterministic coarsening.
+Compare nested partitions $C$ (coarse) and $F$ (fine) at the same deadline on the same population. Only resolved bands split. Write $\Theta(C,\rho)$ and $\Theta(F,\rho)$ for the corresponding risk sets. A finer record may carry more information even though both records share one externally justified cap $\rho$. A bound $I(Y;T)\le\rho$ suffices by data processing, as does a bound on the finest retained record alone. Each coarsening is a deterministic function of that record. Observed timing differences account for $\tau$ of the total, leaving at most $\rho-\tau$ for dependence between the outcome and resolution status. Fixing this residual separately at the same value for every partition would give identical risk intervals. The timing differences alone cannot justify the cap.
 
 Sharpness survives coarsening when the within-band allocation is unknown. In each coarse band choose one probability vector over its sub-bands and split both label masses in those same proportions. Conditional on the coarse band, the new index then carries no information about $Y$. Every admissible coarse completion thus has a fine extension at the same cost. Observing the actual split can rule out such an extension.
 
@@ -62,29 +62,32 @@ For every $u$, $S_F(u)-S_C(u)=\Delta=D_C-D_F=\tau_F-\tau_C\ge0$, with equality i
 Both terms containing $u$ in~\eqref{eq:profile} are the same. As the coarse rate in any non-empty coarse band is a weighted average of the rates of the constituent fine bands, strict concavity of $h$ gives the sign and equality condition after multiplication by the band mass. Translating back, the set identity holds. If the fine upper endpoint saturates, both endpoints equal $a+c$. Otherwise $u_F=U_F-a<c$, $S_F(u_F)=\rho$ and a positive translation gives $S_C(u_F)<\rho$, so continuity admits a larger coarse hidden mass. A zero shift gives identical sets.
 \end{proof}
 
+A population certificate requires compatibility and $U\le\beta$, for $0\le\beta\le1$. In particular, an empty set cannot establish safety. A threshold in terms of information is provided by the following.
+
+\begin{theorem}[Safety frontier]\label{thm:frontier}
+Let $0<c<1$. There are no certifying budgets if $\beta<q$. All compatible budgets certify if $\beta\ge a+c$. In the remaining range $q\le\beta<a+c$, the certifying budgets form the interval
+\begin{equation}\label{eq:front}
+ [\tau,\bar\rho(\beta)],\qquad \bar\rho(\beta)=\tau+J(\beta-a).
+\end{equation}
+ For $q\le\beta<a+c$, a change from a compatible coarse failure to a fine certification occurs precisely for budgets in
+\[
+ [\tau_F,\bar\rho_F(\beta)]\ \cap\ (\bar\rho_C(\beta),\infty),
+\]
+ an interval of length $\min\{\Delta,J(\beta-a)\}$.
+\end{theorem}
+\begin{proof}
+Since $a+cq=q$ lies in any nonempty interval, the maximum permissible value of the hidden mass on the increasing part of the curve is at most $\beta-a<c$ exactly when $\rho\le S_p(\beta-a)$, with equality in the budget comparison when the upper risk equals the threshold. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $\bar\rho_F-\bar\rho_C=\Delta$ and $\bar\rho_F-\tau_F=J(\beta-a)$.
+\end{proof}
+
+At $\beta=q$ and $\Delta>0$, the switch occurs only at $\rho=\tau_F$, so the window has zero length. For a threshold just above $q$, the width can be small even with a large timing contrast. The gain shifts the entire certifying interval, including its lower limit.
+
+For the early and late pairs in Section~\ref{sec:model}, the harm rate among resolved cases is $0.125$ and $\tau_F=0.06914$ nats. At $\beta=0.18$, the endpoint frontier is $0.03538$ and the two-band frontier is $0.10451$. A cap of $0.08$ therefore certifies with two bands. A cap of $0.05$ would instead contradict the observed timing contrast. Section~\ref{sec:experiments} illustrates the same calculation for a population with eight bands.
+
+\begin{remark}[Band-specific and endpoint odds restrictions]
 The nesting property depends on how selection is restricted. As an example, suppose a policy requires the odds ratio of closure for harmful versus harmless cells, given that the cell remains open at each band, to lie in $[1/2,2]$. Assume the probability of closure of a harmless cell is $1/10$ in each band, and those of a harmful cell $2/11$ and $1/19$. Then, with risk $1/2$, the corresponding odds ratios are $2$ and $1/2$. Varying $u$ with the already resolved cells held constant will decrease both of these if $u$ increases, and increase them if $u$ decreases. Thus again only risk $1/2$ can satisfy the condition. Imposing the analogous condition on the odds ratio on closure by the deadline yields $[0.40710,0.66962]$ after rounding. Since the odds ratio there is $a(c-u)/(bu)$, the range of possible amounts of hidden mass is $ac/(a+2b)$ to $2ac/(2a+b)$. Here the intervals happen to nest. But if the probability of closure of a harmful cell were $2/11$ in \emph{both} bands, both conditional odds ratios would be 2, while the final odds ratio would be
 \[
  \frac{1-(9/11)^2}{(9/11)^2}\bigg/\frac{1-(9/10)^2}{(9/10)^2}
  =\frac{40}{19}>2.
 \]
  Thus the fine law satisfies both conditional restrictions while violating the endpoint restriction. An information cap avoids this dependence on which risk sets enter the odds comparison.
-
-A population certificate requires compatibility and $U\le\beta$, for $0\le\beta\le1$. In particular, an empty set cannot establish safety. A threshold in terms of information is provided by the following.
-
-\begin{theorem}[Safety frontier]\label{thm:frontier}
-Let $0<c<1$. There are no certifying budgets if $\beta<q$. All compatible budgets certify if $\beta\ge a+c$. If $q\le\beta<a+c$, then the set of certifying budgets is given by
-\begin{equation}\label{eq:front}
- [\tau,B(\beta)],\qquad B(\beta)=\tau+J(\beta-a).
-\end{equation}
- A change from a compatible coarse failure to a fine certification occurs precisely for budgets in
-\[
- [\tau_F,B_F(\beta)]\ \cap\ (B_C(\beta),\infty),
-\]
- an interval of length $\min\{\Delta,J(\beta-a)\}$.
-\end{theorem}
-\begin{proof}
-Since $a+cq=q$ lies in any nonempty interval, the maximum permissible value of the hidden mass on the increasing part of the curve is at most $\beta-a<c$ exactly when $\rho\le S_p(\beta-a)$, with equality in the budget comparison when the upper risk equals the threshold. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $B_F-B_C=\Delta$ and $B_F-\tau_F=J(\beta-a)$.
-\end{proof}
-
-At $\beta=q$ the fine certificate can occur at a single budget even though the window has zero length. For a threshold just above $q$, the width can be small even with a large timing contrast. The gain shifts the entire certifying interval, including its lower limit. If instead the analyst fixes the residual allowance $\rho-\tau$ for the unknown association with closure, all partitions give identical risk intervals. This distinction matters when eliciting the sensitivity assumption.
-For the early and late pairs in Section~\ref{sec:model}, the harm rate among resolved cases is $0.125$ and $\tau_F=0.06914$ nats. At $\beta=0.18$, the endpoint frontier is $0.03538$ and the two-band frontier is $0.10451$. A cap of $0.08$ therefore certifies with two bands. A cap of $0.05$ would instead contradict the observed timing contrast. Section~\ref{sec:experiments} illustrates the same calculation for a population with eight bands.
+\end{remark}

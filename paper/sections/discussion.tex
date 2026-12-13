@@ -1,13 +1,5 @@
-\section{Implications for security monitoring}\label{sec:end}
-
-\subsection{What an auditor can decide}
-Table~\ref{tab:audit} links the audit design to the decision. Before monitoring begins, specify the population, detector version, operating threshold, reference protocol and deadline. The risk limit $\beta$ applies to the resulting decisions. It is distinct from the score threshold that triggers an alert. Choose $\delta$ to limit the probability of ever issuing a false certificate for this audit.
-
-For each monitoring decision, report the observed errors and open cases, the compatibility diagnostic and the upper enclosure alongside the risk limit. A reviewer can then trace a certificate to an explicit comparison and distinguish a failed assumption from insufficient evidence. This explains the population decision. Explaining which features triggered an individual alert requires a separate analysis of the detector.
-
-Run the support and direct checks before an expensive search. If the upper enclosure still exceeds the limit, withhold certification. The fixed inputs in Section~\ref{sec:fixed} establish complementary decisions, with no general ordering of runtime or sequential power.
-
-Extending the deadline postpones each observation and may reveal more outcomes. Recording finer times at the same deadline leaves exactly the same cases open. Its value comes from differences among the cases already closed. If the upper risk exceeds the limit even with the population law known, collecting more of the same records cannot overcome that ambiguity. An inconclusive finite audit alone cannot establish that diagnosis.
+\section{Implications for reliable IoT security monitoring}\label{sec:end}
+At sites with different review practices, the same detector can call for different verification records. What an auditor can certify depends on which timing differences the record preserves and which information cap the site can justify.
 
 \begin{table*}[t]
 \caption{Quantities needed to interpret a certificate for one monitoring population}\label{tab:audit}
@@ -17,15 +9,24 @@ Extending the deadline postpones each observation and may reveal more outcomes. 
 Quantity & Operational meaning\\
 \midrule
 $Y,\theta$ & A specified error on one decision and its probability across all eligible cases.\\
-$T,H$ & Time to verification and the fixed deadline at which each case enters the audit.\\
+$T,H$ & Time from enrollment to verification and the fixed horizon after which the enrolled case enters the mature sequence.\\
 $Z,K$ & One of $K$ closing bands or an unresolved case, retained in the denominator.\\
 $\rho,\tau$ & The assumed information cap and the minimum compatible with the observable law.\\
 $U$ & The largest population risk still possible if that law were known exactly.\\
 $\overline V_n$ & A conservative upper bound accounting for sampling and numerical uncertainty.\\
-$\beta,\delta$ & The operational risk limit and tolerance for ever certifying above that limit.\\
+$\beta,\delta$ & The risk limit and the tolerated probability of ever issuing a false certificate under the stated assumptions.\\
 \bottomrule
 \end{tabular}
 \end{table*}
+
+\subsection{What an auditor can decide}
+Table~\ref{tab:audit} links the audit design to the decision. Before monitoring begins, specify the population, detector version, operating threshold, reference protocol and deadline. The risk limit $\beta$ applies to the resulting decisions. It is distinct from the score threshold that triggers an alert. Choose $\delta$ to limit the probability of ever issuing a false certificate for this audit.
+
+For each monitoring decision, report the observed errors and open cases, the compatibility diagnostic and the upper enclosure alongside the risk limit. A reviewer can then trace a certificate to an explicit comparison and distinguish a failed assumption from insufficient evidence. This explains the population decision. Explaining which features triggered an individual alert requires a separate analysis of the detector.
+
+Run the support and direct checks before an expensive search. If the upper enclosure still exceeds the limit, withhold certification. The fixed inputs in Section~\ref{sec:fixed} establish complementary decisions, with no general ordering of runtime or sequential power.
+
+Extending the deadline postpones each observation and may reveal more outcomes. Recording finer times at the same deadline leaves exactly the same cases open. Its value comes from differences among the cases already closed. If the upper risk exceeds the limit even with the population law known, collecting more of the same records cannot overcome that ambiguity. An inconclusive finite audit alone cannot establish that diagnosis.
 
 \subsection{Choosing a defensible range}
 Consider a separate historical audit in which follow-up eventually established outcomes even for cases still open at $H$. Reconstruct the finest proposed record at that deadline. Let $\tau_{\rm ref},r_{\rm ref},q_{\rm ref},c_{\rm ref}$ describe that cohort, with $0<c_{\rm ref}<1$. For a plausible harm rate $v$ among its open cases, the corresponding information cost is
@@ -39,7 +40,7 @@ Convexity bounds this cost over a range of $v$ by the larger endpoint value. The
 
 In the two-band example the auditor can reject $0.05$ at the population level. The timing contrast alone cannot justify $0.08$, even though that value permits certification at $0.18$. In the absence of supporting evidence the appropriate report is a sensitivity curve.
 
-Compare the proposed range with the compatibility floor and safety frontier. A range entirely below the population floor contradicts the observable law. With finite data, use the lower confidence bound on the floor for this comparison. A range crossing the frontier leaves the decision sensitive to unobserved selection. The cap $\log 2$ always admits the unrestricted interval because a binary outcome has at most that much entropy. At the other extreme, choosing the floor when both groups have positive mass assumes equal risk among resolved and unresolved cases. The 15-second replay illustrates the consequence of this assumption even when the gap in information is small.
+Compare the proposed range with the compatibility floor and safety frontier. A range entirely below the population floor contradicts the observable law. With finite data, use the lower confidence bound on the floor for this comparison. A range crossing the frontier leaves the decision sensitive to unobserved selection. The cap $\log 2$ always admits the unrestricted interval because a binary outcome has at most that much entropy. At the other extreme, choosing the floor when both groups have positive mass assumes equal risk among resolved and unresolved cases. The 15-second replay illustrates how a residual of just $0.00031$ nats can matter near a risk limit. The $0.08$ nats in the strong contrast instead bound total information, including timing differences. Neither value supplies a transferable default.
 
 \subsection{Recording and analysing review times}
 Keeping the finest available time stamp preserves the option to merge bands. For a common cap valid at that resolution, Theorem~\ref{thm:cost} shows that free recording cannot increase the optimal first-order sample cost. In the matched control, estimating more cell probabilities reduced the power of the coordinatewise procedure without changing the population bound. Historical reviews can guide a choice of bands by showing where resolved error rates differ and whether the proposed budgets intersect the decision window. Reserve fresh cases for monitoring or account for selection across partitions.
@@ -53,11 +54,20 @@ Drift can break the guarantee in two ways. If observed category probabilities ch
 
 Trustworthy ascertainment remains essential because manipulated times, poisoned records and incorrect verdicts can invalidate the premises.
 
-\section{Conclusion}
+\section{Conclusion}\label{sec:conclusion}
 For an intrusion detector under audit, the timing of verified errors can determine whether a risk limit is certifiable. Under a common valid information cap, an observable shift in the information profile locates the thresholds for which finer records make eventual certification attainable. Equality at the risk limit suffices for a known population, whereas sequential certification with power one requires a strict margin. The least favourable observable law determines when refinement also reduces the optimal first-order sampling cost.
 
-Two bands crossed the sequential boundary in the strong-contrast simulation. The matched control shows the finite-sample cost of estimating extra categories without a timing contrast. In HITL-IoT, restoring the masked labels exposed the sensitivity of the reviewed cohort's risk to a small change in the cap. Sites sharing detection models have a reason to retain review times and seek independent follow-up of open cases in the population for which assurance is needed.
+Two bands crossed the sequential boundary in the strong-contrast simulation. The matched control shows the finite-sample cost of estimating extra categories without a timing contrast. In HITL-IoT, restoring the masked labels exposed the sensitivity of the reviewed cohort's risk to a small change in the cap. Operational certification requires a stable observation process, a justified information cap, correctly ascertained outcomes for resolved cases and conservative numerical enclosures. Sites sharing detection models have a reason to retain review times and seek independent follow-up of open cases in the population for which assurance is needed.
 
 \section*{Statements and Declarations}
+\subsection*{Funding}
+This research received no external funding.
+
+\subsection*{Competing interests}
+The authors declare no competing interests.
+
+\subsection*{Author contributions}
+All authors contributed to the conceptualization and development of the study. Salaheddine Naslouby led the methodological development, mathematical analysis, experimental evaluation, and manuscript preparation. Mohamed Lachgar and Hamid Hrimech contributed to the scientific development, methodological discussion, interpretation of the results, and manuscript revision.
+
 \subsection*{Code and data availability}
 \url{https://github.com/naslouby-salahe/TrajCert}

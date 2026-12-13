@@ -105,7 +105,7 @@
     "usage": "numbered",
     "current_entry": "@article{shardell,\n  author = {Shardell, Michelle and El-Kamary, Samer S.},\n  title = {{Sensitivity Analysis of Informatively Coarsened Data Using Pattern Mixture Models}},\n  journal = {Journal of Biopharmaceutical Statistics},\n  year = {2009},\n  volume = {19},\n  number = {6},\n  pages = {1018--1038},\n  doi = {10.1080/10543400903242779}\n}",
     "locations": [
-      "sections/related_work.tex:22"
+      "sections/related_work.tex:26"
     ]
   },
   "johansson2017": {
@@ -218,7 +218,7 @@
     "usage": "numbered",
     "current_entry": "@article{jiang2018,\n  author = {Jiang, Zhichao and Ding, Peng},\n  title = {{Using missing types to improve partial identification with application to a study of HIV prevalence in Malawi}},\n  journal = {The Annals of Applied Statistics},\n  year = {2018},\n  volume = {12},\n  number = {3},\n  pages = {1831--1852},\n  doi = {10.1214/17-aoas1133}\n}",
     "locations": [
-      "sections/related_work.tex:20"
+      "sections/related_work.tex:22"
     ]
   },
   "howard2021": {
@@ -278,7 +278,7 @@
     "current_entry": "@article{howard2021,\n  author = {Howard, Steven R. and Ramdas, Aaditya and McAuliffe, Jon and Sekhon, Jasjeet},\n  title = {{Time-uniform, nonparametric, nonasymptotic confidence sequences}},\n  journal = {The Annals of Statistics},\n  year = {2021},\n  volume = {49},\n  number = {2},\n  pages = {1055--1080},\n  doi = {10.1214/20-aos1991}\n}",
     "locations": [
       "sections/inference.tex:7",
-      "sections/related_work.tex:30"
+      "sections/related_work.tex:34"
     ]
   },
   "lindon2022": {
@@ -331,7 +331,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{lindon2022,\n  author = {Lindon, Michael and Malek, Alan},\n  title = {{Anytime-Valid Inference for Multinomial Count Data}},\n  booktitle = {Advances in Neural Information Processing Systems},\n  volume = {35},\n  pages = {2817--2831},\n  year = {2022},\n  doi = {10.52202/068431-0204}\n}",
     "locations": [
-      "sections/related_work.tex:30"
+      "sections/related_work.tex:34"
     ]
   },
   "zhao2022": {
@@ -388,7 +388,7 @@
     "usage": "numbered",
     "current_entry": "@article{zhao2022,\n  author = {Zhao, Jiwei and Ma, Yanyuan},\n  title = {{A Versatile Estimation Procedure Without Estimating the Nonignorable Missingness Mechanism}},\n  journal = {Journal of the American Statistical Association},\n  year = {2022},\n  volume = {117},\n  number = {540},\n  pages = {1916--1930},\n  doi = {10.1080/01621459.2021.1893176}\n}",
     "locations": [
-      "sections/related_work.tex:20"
+      "sections/related_work.tex:22"
     ]
   },
   "jiang2023": {
@@ -421,7 +421,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{jiang2023,\n  author = {Jiang, Ziwei and Wei, Lai and Kocaoglu, Murat},\n  title = {{Approximate Causal Effect Identification under Weak Confounding}},\n  booktitle = {Proceedings of the 40th International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {202},\n  pages = {15125--15143},\n  year = {2023},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v202/jiang23h.html}\n}",
     "locations": [
-      "sections/related_work.tex:27"
+      "sections/related_work.tex:31"
     ]
   },
   "ramdas2023": {
@@ -480,7 +480,7 @@
     "usage": "numbered",
     "current_entry": "@article{ramdas2023,\n  author = {Ramdas, Aaditya and Grünwald, Peter and Vovk, Vladimir and Shafer, Glenn},\n  title = {{Game-Theoretic Statistics and Safe Anytime-Valid Inference}},\n  journal = {Statistical Science},\n  year = {2023},\n  volume = {38},\n  number = {4},\n  pages = {576--601},\n  doi = {10.1214/23-sts894}\n}",
     "locations": [
-      "sections/related_work.tex:30"
+      "sections/related_work.tex:34"
     ]
   },
   "safe2024": {
@@ -538,7 +538,7 @@
     "usage": "numbered",
     "current_entry": "@article{safe2024,\n  author = {Gr{\\\"u}nwald, Peter and de Heide, Rianne and Koolen, Wouter},\n  title = {{Safe testing}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2024},\n  volume = {86},\n  number = {5},\n  pages = {1091--1128},\n  doi = {10.1093/jrsssb/qkae011}\n}",
     "locations": [
-      "sections/related_work.tex:30"
+      "sections/related_work.tex:34"
     ]
   },
   "smith2024": {
@@ -599,7 +599,7 @@
     "usage": "numbered",
     "current_entry": "@article{smith2024,\n  author = {Smith, Bonnie B. and Gao, Yujing and Yang, Shu and Varadhan, Ravi and Apter, Andrea J. and Scharfstein, Daniel O.},\n  title = {{Semi-parametric sensitivity analysis for trials with irregular and informative assessment times}},\n  journal = {Biometrics},\n  year = {2024},\n  volume = {80},\n  number = {4},\n  pages = {ujae154},\n  doi = {10.1093/biomtc/ujae154}\n}",
     "locations": [
-      "sections/related_work.tex:22"
+      "sections/related_work.tex:26"
     ]
   },
   "waudby2024": {
@@ -656,7 +656,7 @@
     "usage": "numbered",
     "current_entry": "@article{waudby2024,\n  author = {Waudby-Smith, Ian and Ramdas, Aaditya},\n  title = {{Estimating means of bounded random variables by betting}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2024},\n  volume = {86},\n  number = {1},\n  pages = {1--27},\n  doi = {10.1093/jrsssb/qkad009}\n}",
     "locations": [
-      "sections/related_work.tex:30"
+      "sections/related_work.tex:34"
     ]
   },
   "agrawal2025": {
@@ -733,7 +733,7 @@
     ],
     "usage": "text only",
     "locations": [
-      "sections/related_work.tex:34"
+      "sections/related_work.tex:38"
     ]
   },
   "miao2025": {
@@ -792,8 +792,8 @@
     "usage": "numbered",
     "current_entry": "@article{miao2025,\n  author = {Miao, Wang and Li, Xinyu and Zhang, Ping and Sun, Baoluo},\n  title = {{A stableness of resistance model for nonresponse adjustment with callback data}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2025},\n  volume = {87},\n  number = {2},\n  pages = {433--456},\n  doi = {10.1093/jrsssb/qkae097}\n}",
     "locations": [
-      "main.tex:36",
-      "sections/related_work.tex:20"
+      "main.tex:38",
+      "sections/related_work.tex:22"
     ]
   },
   "cortinovis2026": {
@@ -851,7 +851,7 @@
     "usage": "numbered",
     "current_entry": "@article{cortinovis2026,\n  author = {Cortinovis, Stefano and Kilian, Valentin and Caron, Fran\\c{c}ois},\n  title = {{Confidence sequences with informative, bounded-influence priors}},\n  journal = {Electronic Journal of Statistics},\n  year = {2026},\n  volume = {20},\n  number = {2},\n  pages = {4727--4762},\n  doi = {10.1214/26-ejs2575}\n}",
     "locations": [
-      "sections/related_work.tex:30"
+      "sections/related_work.tex:34"
     ]
   },
   "dalygrafstein2026": {
@@ -907,7 +907,7 @@
     "usage": "numbered",
     "current_entry": "@article{dalygrafstein2026,\n  author = {Daly-Grafstein, Daniel and Gustafson, Paul},\n  title = {{Partial identification with categorical data and nonignorable missing outcomes}},\n  journal = {Canadian Journal of Statistics},\n  volume = {54},\n  number = {3},\n  pages = {e70037},\n  year = {2026},\n  doi = {10.1002/cjs.70037}\n}",
     "locations": [
-      "sections/related_work.tex:22"
+      "sections/related_work.tex:26"
     ]
   },
   "eggen2026": {
@@ -965,8 +965,8 @@
     "usage": "numbered",
     "current_entry": "@article{eggen2026,\n  author = {Eggen, B. and van der Pas, S. L. and van der Vaart, A. W.},\n  title = {{Bayesian sensitivity analysis for a missing data model}},\n  journal = {Electronic Journal of Statistics},\n  year = {2026},\n  volume = {20},\n  number = {2},\n  pages = {3546--3581},\n  doi = {10.1214/26-ejs2568}\n}",
     "locations": [
-      "main.tex:36",
-      "sections/related_work.tex:22"
+      "main.tex:38",
+      "sections/related_work.tex:26"
     ]
   },
   "jin2026": {
@@ -1022,7 +1022,7 @@
     "usage": "numbered",
     "current_entry": "@article{jin2026,\n  author = {Jin, Ying and Ren, Zhimei and Zhou, Zhengyuan},\n  title = {{Sensitivity analysis under the {$f$}-sensitivity model: A distributional robustness perspective}},\n  journal = {Operations Research},\n  year = {2026},\n  volume = {74},\n  number = {2},\n  pages = {860--878},\n  doi = {10.1287/opre.2023.0001}\n}",
     "locations": [
-      "sections/related_work.tex:25"
+      "sections/related_work.tex:29"
     ]
   },
   "jung2026": {
@@ -1054,7 +1054,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{jung2026,\n  author = {Jung, Yonghan and Kang, Bogyeong},\n  title = {{Information-Theoretic Causal Bounds under Unmeasured Confounding}},\n  booktitle = {Proceedings of the Fifth Conference on Causal Learning and Reasoning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {323},\n  pages = {1656--1692},\n  year = {2026},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v323/jung26a.html}\n}",
     "locations": [
-      "sections/related_work.tex:25"
+      "sections/related_work.tex:29"
     ]
   },
   "lindon2026": {
@@ -1086,7 +1086,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{lindon2026,\n  author = {Lindon, Michael and Kallus, Nathan},\n  title = {{Design-Based Anytime-Valid Inference for Randomized Experiments with Delayed Outcomes and Staggered Entry}},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {75193--75210},\n  year = {2026},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v306/lindon26a.html}\n}",
     "locations": [
-      "sections/related_work.tex:32"
+      "sections/related_work.tex:36"
     ]
   },
   "ramdas2026": {
@@ -1158,7 +1158,7 @@
     ],
     "usage": "text only",
     "locations": [
-      "sections/related_work.tex:34"
+      "sections/related_work.tex:38"
     ]
   },
   "skiredj2026": {
@@ -1233,7 +1233,7 @@
     ],
     "usage": "text only",
     "locations": [
-      "sections/related_work.tex:34"
+      "sections/related_work.tex:38"
     ]
   },
   "wang2026": {
@@ -1304,7 +1304,7 @@
     ],
     "usage": "text only",
     "locations": [
-      "sections/related_work.tex:34"
+      "sections/related_work.tex:38"
     ]
   },
   "Wakili2025": {
@@ -1349,8 +1349,8 @@
     "usage": "numbered",
     "current_entry": "@misc{Wakili2025,\n  author = {Wakili, Abubakar},\n  title = {{HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}},\n  year = {2025},\n  howpublished = {Zenodo, data set},\n  doi = {10.5281/zenodo.17862334}\n}",
     "locations": [
-      "main.tex:34",
-      "sections/results.tex:73"
+      "main.tex:36",
+      "sections/results.tex:67"
     ]
   },
   "yang2024": {
@@ -1389,7 +1389,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{yang2024,\n  author = {Yang, Limin and Chen, Zhi and Wang, Chenkai and Zhang, Zhenning and Booma, Sushruth and Cao, Phuong and Adam, Constantin and Withers, Alexander and Kalbarczyk, Zbigniew and Iyer, Ravishankar K. and Wang, Gang},\n  title = {{True attacks, attack attempts, or benign triggers? An empirical measurement of network alerts in a security operations center}},\n  booktitle = {33rd USENIX Security Symposium},\n  publisher = {USENIX Association},\n  year = {2024},\n  pages = {1525--1542},\n  url = {https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin}\n}",
     "locations": [
-      "main.tex:32"
+      "main.tex:34"
     ]
   },
   "botacin2025": {
@@ -1446,7 +1446,7 @@
     "usage": "numbered",
     "current_entry": "@article{botacin2025,\n  author = {Botacin, Marcus and Gomes, Heitor},\n  title = {{Towards more realistic evaluations: The impact of label delays in malware detection pipelines}},\n  journal = {Computers \\& Security},\n  year = {2025},\n  volume = {148},\n  pages = {104122},\n  doi = {10.1016/j.cose.2024.104122}\n}",
     "locations": [
-      "sections/related_work.tex:13"
+      "sections/related_work.tex:15"
     ]
   },
   "holubenko2025": {
@@ -1506,8 +1506,8 @@
     "usage": "numbered",
     "current_entry": "@article{holubenko2025,\n  author = {Holubenko, Vitalina and Gaspar, Diogo and Leal, R{\\'u}ben and Silva, Paulo},\n  title = {{Autonomous intrusion detection for IoT: a decentralized and privacy preserving approach}},\n  journal = {International Journal of Information Security},\n  year = {2025},\n  volume = {24},\n  number = {1},\n  pages = {7},\n  doi = {10.1007/s10207-024-00926-9}\n}",
     "locations": [
-      "main.tex:32",
-      "sections/related_work.tex:10"
+      "main.tex:34",
+      "sections/related_work.tex:12"
     ]
   },
   "ciaramella2026": {
@@ -1518,7 +1518,6 @@
     "pages": 21,
     "sha256": "6b5a3db87a72f58374d3859517033e5c04450c3961ead894673159c9a3a4df3e",
     "status": "published",
-    "local": "references_pdf/2026_Ciaramella_FederatedMobileMalware.pdf",
     "verified_entry": "@article{ciaramella2026,\n  author = {Ciaramella, Giovanni and Martinelli, Fabio and Santone, Antonella and Mercaldo, Francesco},\n  title = {{An explainable privacy-preserving method for mobile malware detection through federated machine learning}},\n  journal = {International Journal of Information Security},\n  year = {2026},\n  volume = {25},\n  number = {3},\n  pages = {102},\n  doi = {10.1007/s10207-026-01268-4}\n}",
     "metadata_source": "https://api.crossref.org/works/10.1007/s10207-026-01268-4",
     "claim": "Figure 4 and the adjacent experimental setup show simulated heterogeneous partitions of Android applications among 20 clients. Published 28 May 2026.",
@@ -1558,7 +1557,8 @@
       ]
     },
     "usage": "inactive",
-    "locations": []
+    "locations": [],
+    "removed_local": "references_pdf/2026_Ciaramella_FederatedMobileMalware.pdf"
   },
   "zhang2026": {
     "file": "references_pdf/2026_Zhang_PredictionPoweredRiskMonitoring.pdf",
@@ -1593,7 +1593,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{zhang2026,\n  author = {Zhang, Guangyi and Cai, Yunlong and Yu, Guanding and Simeone, Osvaldo},\n  title = {{Prediction-powered risk monitoring of deployed models for detecting harmful distribution shifts}},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {154241--154262},\n  year = {2026},\n  url = {https://proceedings.mlr.press/v306/zhang26g.html}\n}",
     "locations": [
-      "sections/related_work.tex:15"
+      "sections/related_work.tex:17"
     ]
   },
   "li2022": {
@@ -1649,7 +1649,7 @@
     "usage": "numbered",
     "current_entry": "@article{li2022,\n  author = {Li, Wenjuan and Meng, Weizhi and Kwok, Lam For},\n  title = {{Surveying trust-based collaborative intrusion detection: State-of-the-art, challenges and future directions}},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  year = {2022},\n  volume = {24},\n  number = {1},\n  pages = {280--305},\n  doi = {10.1109/COMST.2021.3139052}\n}",
     "locations": [
-      "sections/related_work.tex:8"
+      "sections/related_work.tex:10"
     ]
   },
   "ahmed2026": {
@@ -1702,7 +1702,7 @@
     "usage": "numbered",
     "current_entry": "@article{ahmed2026,\n  author = {Ahmed, Wali and Rahaman, Md Azizul and Roy, Pappu and Alam, Parves},\n  title = {{The dashboard says ``perfect:'' a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection}},\n  journal = {Frontiers in Artificial Intelligence},\n  year = {2026},\n  volume = {9},\n  pages = {1928858},\n  doi = {10.3389/frai.2026.1928858}\n}",
     "locations": [
-      "sections/related_work.tex:15"
+      "sections/related_work.tex:17"
     ]
   },
   "alotaibi2025": {
@@ -1762,7 +1762,7 @@
     "usage": "numbered",
     "current_entry": "@inproceedings{alotaibi2025,\n  author = {Alotaibi, Fahad and Goodbrand, Euan and Maffeis, Sergio},\n  title = {{Deep learning from imperfectly labeled malware data}},\n  booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},\n  year = {2025},\n  publisher = {ACM},\n  pages = {3990--4004},\n  doi = {10.1145/3719027.3765197}\n}",
     "locations": [
-      "sections/related_work.tex:13"
+      "sections/related_work.tex:15"
     ]
   },
   "oladele2026": {
@@ -1818,7 +1818,7 @@
     "usage": "numbered",
     "current_entry": "@article{oladele2026,\n  author = {Oladele, Daniel Ayo and Ige, Ayokunle and Agbo-Ajala, Olatunbosun and Ekundayo, Olufisayo and Thottempudi, Sree Ganesh and Sibiya, Malusi and Mnkandla, Ernest},\n  title = {{G-PFL-ID: Graph-driven personalized federated learning for unsupervised intrusion detection in non-IID IoT systems}},\n  journal = {IoT},\n  volume = {7},\n  number = {1},\n  pages = {13},\n  year = {2026},\n  doi = {10.3390/iot7010013}\n}",
     "locations": [
-      "sections/related_work.tex:10"
+      "sections/related_work.tex:12"
     ]
   },
   "bai2026": {
@@ -1867,7 +1867,7 @@
     },
     "usage": "numbered",
     "locations": [
-      "sections/related_work.tex:18"
+      "sections/related_work.tex:20"
     ],
     "current_entry": "@article{bai2026,\n author={Bai, Siyang and Fang, Zheng and Chen, Jie},\n title={{Risk-Controlling Predictive Sets for Time-Series Events Under Selective Observation with Finite-Sample Guarantees}},\n journal={Axioms}, year={2026}, volume={15}, number={9}, pages={706}, doi={10.3390/axioms15090706}\n}"
   },
@@ -1900,8 +1900,158 @@
     ],
     "usage": "numbered",
     "locations": [
-      "sections/related_work.tex:18"
+      "sections/related_work.tex:20"
     ],
     "current_entry": "@inproceedings{chen2025,\n author={Chen, Jian and Li, Zhehao and Mao, Xiaojie},\n title={{Learning with Selectively Labeled Data from Multiple Decision-makers}},\n booktitle={Proceedings of the 42nd International Conference on Machine Learning},\n series={Proceedings of Machine Learning Research}, volume={267}, pages={8480--8519}, year={2025}, publisher={PMLR},\n url={https://proceedings.mlr.press/v267/chen25al.html}\n}"
+  },
+  "scharfstein1999": {
+    "local": "references_pdf/1999_Scharfstein_NonignorableDropout.pdf",
+    "sha256": "5961944854a7899591c6a401a273867a1adaea73c36db579a1152e7bc0765baa",
+    "pages": 25,
+    "text_length": 126288,
+    "source": "https://web.archive.org/web/20100705102554/http://www.biostat.harvard.edu/~robins/3R13de29.pdf",
+    "version": "Harvard author copy, archived",
+    "registry": {
+      "title": [
+        "Adjusting for Nonignorable Drop-Out Using Semiparametric Nonresponse Models"
+      ],
+      "publisher": "Informa UK Limited",
+      "container-title": [
+        "Journal of the American Statistical Association"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1999,
+            12
+          ]
+        ]
+      },
+      "volume": "94",
+      "issue": "448",
+      "page": "1096-1120",
+      "DOI": "10.1080/01621459.1999.10473862",
+      "type": "journal-article",
+      "authors": [
+        "Daniel O. Scharfstein",
+        "Andrea Rotnitzky",
+        "James M. Robins"
+      ]
+    },
+    "status": "published",
+    "verified_entry": "@article{scharfstein1999,\n  author = {Scharfstein, Daniel O. and Rotnitzky, Andrea and Robins, James M.},\n  title = {{Adjusting for Nonignorable Drop-Out Using Semiparametric Nonresponse Models}},\n  journal = {Journal of the American Statistical Association},\n  year = {1999},\n  volume = {94},\n  number = {448},\n  pages = {1096--1120},\n  doi = {10.1080/01621459.1999.10473862}\n}",
+    "claim": "JASA 1096 and §2.3. Selection bias parameter links the hazard of dropout to the unobserved endpoint.",
+    "metadata_source": "https://api.crossref.org/works/10.1080/01621459.1999.10473862",
+    "doi_resolution": [
+      302,
+      "https://www.tandfonline.com/doi/full/10.1080/01621459.1999.10473862"
+    ],
+    "usage": "numbered",
+    "current_entry": "@article{scharfstein1999,\n  author = {Scharfstein, Daniel O. and Rotnitzky, Andrea and Robins, James M.},\n  title = {{Adjusting for Nonignorable Drop-Out Using Semiparametric Nonresponse Models}},\n  journal = {Journal of the American Statistical Association},\n  year = {1999},\n  volume = {94},\n  number = {448},\n  pages = {1096--1120},\n  doi = {10.1080/01621459.1999.10473862}\n}",
+    "locations": [
+      "sections/related_work.tex:24"
+    ]
+  },
+  "tsiatis2006": {
+    "local": "references_pdf/2006_Tsiatis_MissingData_Preface.pdf",
+    "sha256": "56455a54718af0f06dd0f9541e38cdcaf1da1bb8ac49feee77607831380aeb28",
+    "pages": 14,
+    "text_length": 29088,
+    "source": "https://link.springer.com/content/pdf/bfm:978-0-387-37345-4/1",
+    "version": "Springer front matter including preface",
+    "preview": {
+      "local": "references_pdf/2006_Tsiatis_Chapter6_Preview.pdf",
+      "sha256": "f48773875c1de46df2a22eb11c741995d48b0f1e196b00b7f449681e6dadd66e",
+      "pages": 2,
+      "text_length": 4188,
+      "source": "https://page-one.springer.com/pdf/preview/10.1007/0-387-37345-4_6",
+      "version": "Springer preview, pp. 137–138 only"
+    },
+    "registry": {
+      "title": [
+        "Semiparametric Theory and Missing Data"
+      ],
+      "publisher": "Springer New York",
+      "container-title": [
+        "Springer Series in Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2006
+          ]
+        ]
+      },
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "DOI": "10.1007/0-387-37345-4",
+      "type": "book",
+      "authors": [
+        "Anastasios A. Tsiatis"
+      ]
+    },
+    "status": "published",
+    "verified_entry": "@book{tsiatis2006,\n  author = {Tsiatis, Anastasios A.},\n  title = {{Semiparametric Theory and Missing Data}},\n  publisher = {Springer},\n  address = {New York},\n  year = {2006},\n  doi = {10.1007/0-387-37345-4}\n}",
+    "claim": "Preface and §6.1 preview. Distinction between the model for full data and the observation mechanism. Springer New York, first edition 2006. Full volume and complete chapter require subscription.",
+    "metadata_source": "https://api.crossref.org/works/10.1007/0-387-37345-4",
+    "doi_resolution": [
+      302,
+      "http://link.springer.com/10.1007/0-387-37345-4"
+    ],
+    "usage": "numbered",
+    "current_entry": "@book{tsiatis2006,\n  author = {Tsiatis, Anastasios A.},\n  title = {{Semiparametric Theory and Missing Data}},\n  publisher = {Springer},\n  address = {New York},\n  year = {2006},\n  doi = {10.1007/0-387-37345-4}\n}",
+    "locations": [
+      "sections/related_work.tex:24"
+    ]
+  },
+  "rotnitzky2001": {
+    "local": "references_pdf/2001_Rotnitzky_CompetingCensoring.pdf",
+    "sha256": "5049ec9c5bce153eb8f471a17fe6028de84a5c282cb287748f41625eef252924",
+    "pages": 11,
+    "text_length": 43654,
+    "source": "https://citeseerx.ist.psu.edu/document?doi=06ccdd98b91ab7f88d99562dcbd8686a69ef785b&repid=rep1&type=pdf",
+    "version": "Article via Penn State CiteSeerX",
+    "registry": {
+      "title": [
+        "Methods for Conducting Sensitivity Analysis of Trials with Potentially Nonignorable Competing Causes of Censoring"
+      ],
+      "publisher": "Oxford University Press (OUP)",
+      "container-title": [
+        "Biometrics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2001,
+            3
+          ]
+        ]
+      },
+      "volume": "57",
+      "issue": "1",
+      "page": "103-113",
+      "DOI": "10.1111/j.0006-341x.2001.00103.x",
+      "type": "journal-article",
+      "authors": [
+        "Rotnitzky Andrea",
+        "Daniel Scharfstein",
+        "Ting‐Li Su",
+        "James Robins"
+      ]
+    },
+    "status": "published",
+    "verified_entry": "@article{rotnitzky2001,\n  author = {Rotnitzky, Andrea and Scharfstein, Daniel and Su, Ting-Li and Robins, James},\n  title = {{Methods for Conducting Sensitivity Analysis of Trials with Potentially Nonignorable Competing Causes of Censoring}},\n  journal = {Biometrics},\n  year = {2001},\n  volume = {57},\n  number = {1},\n  pages = {103--113},\n  doi = {10.1111/j.0006-341X.2001.00103.x}\n}",
+    "claim": "Biometrics 103 and sensitivity analysis discussion. Varying selection bias by cause of censoring.",
+    "metadata_source": "https://api.crossref.org/works/10.1111/j.0006-341x.2001.00103.x",
+    "doi_resolution": [
+      302,
+      "https://academic.oup.com/biometrics/article/57/1/103-113/7276098"
+    ],
+    "usage": "numbered",
+    "current_entry": "@article{rotnitzky2001,\n  author = {Rotnitzky, Andrea and Scharfstein, Daniel and Su, Ting-Li and Robins, James},\n  title = {{Methods for Conducting Sensitivity Analysis of Trials with Potentially Nonignorable Competing Causes of Censoring}},\n  journal = {Biometrics},\n  year = {2001},\n  volume = {57},\n  number = {1},\n  pages = {103--113},\n  doi = {10.1111/j.0006-341X.2001.00103.x}\n}",
+    "locations": [
+      "sections/related_work.tex:24"
+    ]
   }
 }

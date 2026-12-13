@@ -57,7 +57,8 @@ names=[laws[k][0] for k in keys]
 def tabrows(label):
  t=P('paper/sections/appendix.tex').read_text().split('label{tab:'+label+'}')[1].split('end{tabular}')[0].split('midrule',1)[1]
  return [[s.strip().replace('$','').replace('\\','') for s in line.split('&')] for line in t.splitlines() if '&' in line]
-for key,row in zip(keys,tabrows('laws'),strict=True):
+for idx,(key,row) in enumerate(zip(keys,tabrows('laws'),strict=True),1):
+ assert int(row.pop(0))==idx
  name,p,j=laws[key]
  for k,v in zip(['theta','q1','q0','lambda1','lambda0'],row[1:],strict=True):
   assert float(v)==cfg['laws'][key][k]
@@ -324,8 +325,13 @@ for row in ledger:
  if row[-1]=='strict lower limit':row[7]=row[3]
 for row in ledger:
  if row[8]=='Verified derived arithmetic' and row[-1] in ('strict upper limit','conservative ceiling'):row[7]=row[3]
-with (D/'numerical_claims_audit.csv').open('w',newline='') as f:
- out=csv.writer(f)
- out.writerow(['claim_id','location','quantity_or_type','reported','artifact','condition_and_locator','recorded_or_calculated','expected_display','status','action_or_disposition'])
- out.writerows(ledger)
+prior=list(csv.reader((D/'numerical_claims_audit.csv').open()))[1:]
+assert len(prior)==len(ledger)
+for u,v in zip(prior,ledger):
+ if v[8]=='Unverifiable':
+  # Historical flags now have final dispositions backed by the separate proof record.
+  assert list(map(str,v[:6]))==u[:6] and 'seven_gaps.md' in u[9]
+  assert u[8] in {'Removed precision','Removed output','Removed attribution','Independent mathematical verification'}
+  v[6:]=u[6:]
+ else:assert list(map(str,v))==u,(u,v)
 print(len(ledger),collections.Counter(x[8] for x in ledger))
