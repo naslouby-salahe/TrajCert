@@ -1,17 +1,17 @@
-The answer to the opening question depends on how errors are distributed among closures. The fraction resolved and the error rate among resolved cases determine the shape of the information profile. Timing determines its vertical displacement. This separation yields a sharp risk interval and a simple test for the value of recording an extra band.
+For the two sites, the fraction resolved and the error rate among resolved cases determine the same curve relating hidden error mass to information. Timing shifts the first site's curve upward by an observable amount. This shift can exclude high risks compatible with the second site's record. If it exceeds the cap even at the minimum, the first site's data contradict the assumption.
 
 TrajCert makes four contributions.
 \begin{enumerate}
-\item \emph{Sharp identification and the exact value of timing} (Sections~\ref{sec:model} and~\ref{sec:value}). The set of risks compatible with an information cap is an interval, with minimum and maximum values corresponding to particular compatible completions. Changing to a more refined record merely adds an observable constant to all elements of the information profile; this gives precisely the range of budgets over which the more refined record will certify a threshold uncertifiable under the coarser record.
-\item \emph{Limits of certification} (Section~\ref{sec:limits}). If the upper bound to compatible risks reaches the threshold, every valid rule has probability at most $\delta$ of ever certifying, no matter how large the sample. If the upper bound is less than the threshold, some valid rule will certify with probability one. Hence timing may convert an otherwise infeasible problem to a feasible one.
-\item \emph{Optimal sampling cost and refinement} (Section~\ref{sec:limits}). The optimal first-order cost is $\log(1/\delta)$ divided by a Kullback--Leibler information rate. Finer records never reduce this rate, and an equality criterion identifies when they leave it unchanged.
+\item \emph{Sharp identification and the exact value of timing} (Sections~\ref{sec:model} and~\ref{sec:value}). The set of risks compatible with an information cap is an interval, with minimum and maximum values corresponding to particular compatible completions. Refining the record adds an observable constant to the entire information profile. This identifies exactly which budgets allow a population certificate only at the finer resolution.
+\item \emph{Limits of certification} (Section~\ref{sec:limits}). If the sharp upper risk reaches or exceeds the threshold, every valid rule has probability at most $\delta$ of ever certifying, no matter how large the sample. If the upper bound is less than the threshold, a single valid rule can eventually certify with probability one. Hence timing may convert an otherwise infeasible problem to a feasible one.
+\item \emph{Optimal sampling cost and refinement} (Section~\ref{sec:limits}). For a fixed law strictly below the boundary, the optimal first-order cost as the error tolerance vanishes is $\log(1/\delta)$ divided by a Kullback--Leibler information rate. Finer records never reduce this rate, and an equality criterion identifies when they leave it unchanged.
 \item \emph{Conservative sequential certification} (Section~\ref{sec:seq}). A time-uniform confidence region for the observed law is projected through all compatible completions, and two linear-time checks can establish certification at a fixed threshold without a search.
 \end{enumerate}
 The most consequential case occurs when the threshold lies strictly above the refined upper risk and at or below the endpoint upper risk. Even an unlimited supply of endpoint observations then cannot match what timing makes attainable. This explains why differences between recording schemes can persist even if one replaces the statistical algorithm.
 
 Figure~\ref{fig:framework} shows how TrajCert turns this population argument into a monitoring rule. It projects uncertainty about the observed frequencies through all compatible completions. For a fixed decision, two direct checks can bypass the optimization.
 
-\begin{figure}[ht]
+\begin{figure*}[t]
 \centering
 \begin{tikzpicture}[node distance=9mm and 7mm,stage/.append style={text width=30mm},
  grp/.style={draw=ink!40,dashed,rounded corners=3pt,inner sep=4pt},
@@ -27,7 +27,7 @@ Figure~\ref{fig:framework} shows how TrajCert turns this population argument int
 \draw[flow](a)--(b);\draw[flow](b)--(c);\draw[flow](a)--(d);
 \draw[flow](d)--(e);\draw[flow](e)--(f);\draw[flow](c.south)--++(0,-4.5mm)-|(e.north);
 \end{tikzpicture}
-\caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. A single upper bound covers their union at each monitoring time.}\label{fig:framework}
-\end{figure}
+\caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. A single upper bound covers their union at each monitoring time}\label{fig:framework}
+\end{figure*}
 
-Section~\ref{sec:related} describes how the proposed model compares with other models under incomplete information. The interval and timing value are obtained in Sections~\ref{sec:model} and~\ref{sec:value}, respectively. The limits for all rules are established in Section~\ref{sec:limits}. Methods for the projection and direct checks are described in Section~\ref{sec:seq}. Properties of the method are explored and a retrospective study carried out in Section~\ref{sec:experiments}. Practical considerations are discussed in Section~\ref{sec:end}.
+The evaluation separates gains in population information from the cost of estimating more categories. A synthetic borrowing control in Section~\ref{sec:local} also examines whether another population's timing pattern can support a local decision.

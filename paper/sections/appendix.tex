@@ -4,7 +4,7 @@
 
 Table~\ref{tab:laws} specifies the generating laws. The first six form the decision grid. Their parameters span weak and strong selection while keeping harm relatively rare. The slopes determine relative band probabilities, so multiplying the time unit by a constant has no effect on the designs. Pairing the first two and the next two isolates timing under equal and unequal resolution probabilities. The last two grid laws stress the amount of missing mass and the prevalence of harm. The risk thresholds were $.03,.05,.06,.07,.08,.10$. The information budgets were $0,.0025,.005,.01,.02,.03,.05,.075,.10,.15,.20,.30,.40,.50$ and $\log 2$, covering independence through an unrestricted binary outcome.
 
-\begin{table}[!tb]
+\begin{table}[!hb]
 \caption{Parameters for the synthetic populations. The two slopes apply to resolved outcomes. The last four laws extend the numerical and comparator checks.}\label{tab:laws}
 \centering
 \begin{tabular}{@{}lrrrrr@{}}
@@ -33,7 +33,7 @@ Equal endpoints, tilted & .05 & .20 & .10 & .60 & $-.20$\\
 
 Table~\ref{tab:powerall} extends Figure~\ref{fig:power} with final counts for all 32 conditions. The design fixed the laws, budgets, horizons and looks before the power simulations. Independent pseudorandom streams used PCG64 with seeds derived from the generating law, finest resolution and replicate index. The 100 indices starting at one million were disjoint from pilot indices. Histories recur across budgets and partitions of a given law. All intervals describe individual conditions, with no simultaneous claim across the design. In the first four replicates the optimizer sought the full bound. In the rest it could stop as soon as the comparison with $\beta$ was decided.
 
-\begin{table}[!tb]
+\begin{table*}[!tb]
 \caption{Streams ever certified through the final look, out of 100 per entry. A dash indicates an untested partition. Looks are in thousands of matured cases, with $*$ denoting increments of 250 through 2,000 and 500 thereafter through 10,000.}\label{tab:powerall}
 \centering
 \small
@@ -57,21 +57,19 @@ Near degeneracy & .0493 & .05 & 2,5,10,20 & 99 & -- & -- & 99\\
 Independent & .02 & .065 & $*$ & 0 & -- & -- & --\\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
-All 20 conditions had a valid cap at the resolution used and had a population certificate; 15 reached the prespecified target power, that is, had a lower bound of at least $.80$ on their two-sided 95\% CI. None of the streams issued a certificate for any threshold less than the actual risk. With zero events over 100 trials, the one-sided 95\% upper confidence limit would be $.0295$. For each condition, one to six streams failed to cover the true observable law at some point during their run. This does not imply a spurious certificate.
+Of the 32 conditions, 20 had both a valid cap at the resolution used and a population certificate. Of these, 15 reached the prespecified target power, that is, had a lower bound of at least $.80$ on their two-sided 95\% confidence interval. None of the streams issued a certificate for any threshold less than the actual risk. With zero events over 100 trials, the one-sided 95\% upper confidence limit would be $.0295$. For each condition, one to six streams failed to cover the true observable law at some point during their run. This does not imply a spurious certificate.
 
 The late-harm example at $\rho=.02$ is particularly instructive. The cap holds for the endpoint but fails for two bands, where the observed floor alone would still permit the model. At four and eight bands even the population floors exceed $.02$. Yet at four bands, 16 streams certified the true inequality $\theta\le .06$ under a false assumption. A confidence region can contain compatible alternatives even when the true law is incompatible.
 
 A reference procedure applied a Bernoulli confidence sequence to resolved labels under an assumption of ignorable resolution. Under independence it certified 98 streams at $\beta=.09$ by 20,000, matching the endpoint result. Under late harm at $\beta=.04$ it falsely certified seven streams. This comparison shows why treating resolution as ignorable can give false reassurance.
 
-\subsection{Stress tests and locality}
+\subsection{Short-stream stress tests}
 
 Seven shorter tests used 500 streams per condition, updating the region at each observation and checking upper risk every 100 cases through 500. They covered independence, high unresolvedness, low prevalence, near degeneracy, a 32-band late-harm law, a completion at the late-harm floor, and late harm with $\beta$ set $.002$ above the population upper risk. The default design used eight bands, $\beta=.05$ and a cap $.01$ above true information. For the minimum-information completion the increment was $.002$.
 
 A failure meant an empty running intersection or a projected upper risk below truth at a look. There was one empty intersection under independence and one under high unresolvedness, with no other failures. The one-sided 95\% binomial upper limits were $.00946$ or less, below the design tolerance of $.06$ per condition. No stream certified. These short runs assess conservative behavior in small samples, where low failure rates alone provide little evidence of decision value.
-
-A separate control deliberately borrowed information across populations. Number the laws in Table~\ref{tab:laws} from one. Each law was paired with its successor in the cycle 1, 2, 3, 4, 11, 5, 6, 12, 10, 9, 13, 14, 7, 8. The design used four partitions and five budgets $\tau+d$ with $d=0,.0025,.01,.05,.15$. The risk threshold lay halfway between $q$ and $a+c$. Replacing the timing slopes alone preserved local endpoint probabilities. Equal-weight pooling of observable laws could also alter the endpoints. The control counted newly introduced noncoverage, underestimation of risk by the upper bound, or false certification. Of 280 comparisons per method, 62 substitutions and 43 pooled laws were incompatible. Among compatible alternatives, substitution introduced errors in 3 of 218 comparisons and pooling in 60 of 237. When the two laws coincided, all 280 comparisons agreed with the local result for each method. Even local intervals missed the true risk in 88 cases because the floor plus the selected increment need not cover the true information.
 
 \subsection{Accuracy and computational cost}
 

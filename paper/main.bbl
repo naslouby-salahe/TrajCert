@@ -1,344 +1,206 @@
-\begin{thebibliography}{24}
-% BibTex style file: imsart-number.bst, 2017-11-03
-% Default style options (sort=1,type=number).
-% Used options (sort=1,type=number).
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{DOI~\discretionary{}{}{}#1}\else
+  \providecommand{\doi}{DOI~\discretionary{}{}{}\begingroup
+  \urlstyle{rm}\Url}\fi
 
-\bibitem{agrawal2025}
-\begin{bmisc}[author]
-\bauthor{\bsnm{Agrawal},~\bfnm{Shubhada}\binits{S.}},
-  \bauthor{\bsnm{Ram},~\bfnm{Ashwin}\binits{A.}} \AND
-  \bauthor{\bsnm{Ramdas},~\bfnm{Aaditya}\binits{A.}}
-(\byear{2025}).
-\btitle{{On Stopping Times of Power-one Sequential Tests: Tight Lower and Upper
-  Bounds}}.
-\bhowpublished{arXiv:2504.19952, version 3 (2026)}.
-\bdoi{10.48550/arXiv.2504.19952}
-\end{bmisc}
-\endbibitem
+\bibitem{ahmed2026}
+Ahmed, W., Rahaman, M.A., Roy, P., Alam, P.: {The dashboard says ``perfect:'' a
+  systematic audit of label-free model monitoring and test-time adaptation
+  under temporal distribution shift in network intrusion detection}.
+\newblock Frontiers in Artificial Intelligence \textbf{9}, 1928858 (2026).
+\newblock \doi{10.3389/frai.2026.1928858}
+
+\bibitem{alotaibi2025}
+Alotaibi, F., Goodbrand, E., Maffeis, S.: {Deep learning from imperfectly
+  labeled malware data}.
+\newblock In: Proceedings of the 2025 ACM SIGSAC Conference on Computer and
+  Communications Security, pp. 3990--4004. ACM (2025).
+\newblock \doi{10.1145/3719027.3765197}
+
+\bibitem{botacin2025}
+Botacin, M., Gomes, H.: {Towards more realistic evaluations: The impact of
+  label delays in malware detection pipelines}.
+\newblock Computers \& Security \textbf{148}, 104122 (2025).
+\newblock \doi{10.1016/j.cose.2024.104122}
+
+\bibitem{ciaramella2026}
+Ciaramella, G., Martinelli, F., Santone, A., Mercaldo, F.: {An explainable
+  privacy-preserving method for mobile malware detection through federated
+  machine learning}.
+\newblock International Journal of Information Security \textbf{25}(3), 102
+  (2026).
+\newblock \doi{10.1007/s10207-026-01268-4}
 
 \bibitem{clopper1934}
-\begin{barticle}[author]
-\bauthor{\bsnm{Clopper},~\bfnm{C.~J.}\binits{C.~J.}} \AND
-  \bauthor{\bsnm{Pearson},~\bfnm{E.~S.}\binits{E.~S.}}
-(\byear{1934}).
-\btitle{{The use of confidence or fiducial limits illustrated in the case of
-  the binomial}}.
-\bjournal{Biometrika}
-\bvolume{26}
-\bpages{404--413}.
-\bdoi{10.1093/biomet/26.4.404}
-\end{barticle}
-\endbibitem
+Clopper, C.J., Pearson, E.S.: {The use of confidence or fiducial limits
+  illustrated in the case of the binomial}.
+\newblock Biometrika \textbf{26}(4), 404--413 (1934).
+\newblock \doi{10.1093/biomet/26.4.404}
 
 \bibitem{cortinovis2026}
-\begin{barticle}[author]
-\bauthor{\bsnm{Cortinovis},~\bfnm{Stefano}\binits{S.}},
-  \bauthor{\bsnm{Kilian},~\bfnm{Valentin}\binits{V.}} \AND
-  \bauthor{\bsnm{Caron},~\bfnm{Fran\c{c}ois}\binits{F.}}
-(\byear{2026}).
-\btitle{{Confidence sequences with informative, bounded-influence priors}}.
-\bjournal{Electronic Journal of Statistics}
-\bvolume{20}
-\bpages{4727--4762}.
-\bdoi{10.1214/26-ejs2575}
-\end{barticle}
-\endbibitem
+Cortinovis, S., Kilian, V., Caron, F.: {Confidence sequences with informative,
+  bounded-influence priors}.
+\newblock Electronic Journal of Statistics \textbf{20}(2), 4727--4762 (2026).
+\newblock \doi{10.1214/26-ejs2575}
 
 \bibitem{dalygrafstein2026}
-\begin{barticle}[author]
-\bauthor{\bsnm{Daly-Grafstein},~\bfnm{Daniel}\binits{D.}} \AND
-  \bauthor{\bsnm{Gustafson},~\bfnm{Paul}\binits{P.}}
-(\byear{2026}).
-\btitle{{Partial identification with categorical data and nonignorable missing
-  outcomes}}.
-\bjournal{Canadian Journal of Statistics}
-\bvolume{54}
-\bpages{e70037}.
-\bdoi{10.1002/cjs.70037}
-\end{barticle}
-\endbibitem
+Daly-Grafstein, D., Gustafson, P.: {Partial identification with categorical
+  data and nonignorable missing outcomes}.
+\newblock Canadian Journal of Statistics \textbf{54}(3), e70037 (2026).
+\newblock \doi{10.1002/cjs.70037}
 
 \bibitem{eggen2026}
-\begin{barticle}[author]
-\bauthor{\bsnm{Eggen},~\bfnm{B.}\binits{B.}}, \bauthor{\bparticle{van~der}
-  \bsnm{Pas},~\bfnm{S.~L.}\binits{S.~L.}} \AND \bauthor{\bparticle{van~der}
-  \bsnm{Vaart},~\bfnm{A.~W.}\binits{A.~W.}}
-(\byear{2026}).
-\btitle{{Bayesian sensitivity analysis for a missing data model}}.
-\bjournal{Electronic Journal of Statistics}
-\bvolume{20}
-\bpages{3546--3581}.
-\bdoi{10.1214/26-ejs2568}
-\end{barticle}
-\endbibitem
+Eggen, B., van~der Pas, S.L., van~der Vaart, A.W.: {Bayesian sensitivity
+  analysis for a missing data model}.
+\newblock Electronic Journal of Statistics \textbf{20}(2), 3546--3581 (2026).
+\newblock \doi{10.1214/26-ejs2568}
 
 \bibitem{safe2024}
-\begin{barticle}[author]
-\bauthor{\bsnm{Gr{\"u}nwald},~\bfnm{Peter}\binits{P.}}, \bauthor{\bparticle{de}
-  \bsnm{Heide},~\bfnm{Rianne}\binits{R.}} \AND
-  \bauthor{\bsnm{Koolen},~\bfnm{Wouter}\binits{W.}}
-(\byear{2024}).
-\btitle{{Safe testing}}.
-\bjournal{Journal of the Royal Statistical Society Series B: Statistical
-  Methodology}
-\bvolume{86}
-\bpages{1091--1128}.
-\bdoi{10.1093/jrsssb/qkae011}
-\end{barticle}
-\endbibitem
+Gr{\"u}nwald, P., de~Heide, R., Koolen, W.: {Safe testing}.
+\newblock Journal of the Royal Statistical Society Series B: Statistical
+  Methodology \textbf{86}(5), 1091--1128 (2024).
+\newblock \doi{10.1093/jrsssb/qkae011}
+
+\bibitem{holubenko2025}
+Holubenko, V., Gaspar, D., Leal, R., Silva, P.: {Autonomous intrusion detection
+  for IoT: a decentralized and privacy preserving approach}.
+\newblock International Journal of Information Security \textbf{24}(1), 7
+  (2025).
+\newblock \doi{10.1007/s10207-024-00926-9}
 
 \bibitem{howard2021}
-\begin{barticle}[author]
-\bauthor{\bsnm{Howard},~\bfnm{Steven~R.}\binits{S.~R.}},
-  \bauthor{\bsnm{Ramdas},~\bfnm{Aaditya}\binits{A.}},
-  \bauthor{\bsnm{McAuliffe},~\bfnm{Jon}\binits{J.}} \AND
-  \bauthor{\bsnm{Sekhon},~\bfnm{Jasjeet}\binits{J.}}
-(\byear{2021}).
-\btitle{{Time-uniform, nonparametric, nonasymptotic confidence sequences}}.
-\bjournal{The Annals of Statistics}
-\bvolume{49}
-\bpages{1055--1080}.
-\bdoi{10.1214/20-aos1991}
-\end{barticle}
-\endbibitem
+Howard, S.R., Ramdas, A., McAuliffe, J., Sekhon, J.: {Time-uniform,
+  nonparametric, nonasymptotic confidence sequences}.
+\newblock The Annals of Statistics \textbf{49}(2), 1055--1080 (2021).
+\newblock \doi{10.1214/20-aos1991}
 
 \bibitem{jiang2018}
-\begin{barticle}[author]
-\bauthor{\bsnm{Jiang},~\bfnm{Zhichao}\binits{Z.}} \AND
-  \bauthor{\bsnm{Ding},~\bfnm{Peng}\binits{P.}}
-(\byear{2018}).
-\btitle{{Using missing types to improve partial identification with application
-  to a study of HIV prevalence in Malawi}}.
-\bjournal{The Annals of Applied Statistics}
-\bvolume{12}
-\bpages{1831--1852}.
-\bdoi{10.1214/17-aoas1133}
-\end{barticle}
-\endbibitem
+Jiang, Z., Ding, P.: {Using missing types to improve partial identification
+  with application to a study of HIV prevalence in Malawi}.
+\newblock The Annals of Applied Statistics \textbf{12}(3), 1831--1852 (2018).
+\newblock \doi{10.1214/17-aoas1133}
 
 \bibitem{jiang2023}
-\begin{binproceedings}[author]
-\bauthor{\bsnm{Jiang},~\bfnm{Ziwei}\binits{Z.}},
-  \bauthor{\bsnm{Wei},~\bfnm{Lai}\binits{L.}} \AND
-  \bauthor{\bsnm{Kocaoglu},~\bfnm{Murat}\binits{M.}}
-(\byear{2023}).
-\btitle{{Approximate Causal Effect Identification under Weak Confounding}}.
-In \bbooktitle{Proceedings of the 40th International Conference on Machine
-  Learning}.
-\bseries{Proceedings of Machine Learning Research}
-\bvolume{202}
-\bpages{15125--15143}.
-\bpublisher{PMLR}.
-\end{binproceedings}
-\endbibitem
+Jiang, Z., Wei, L., Kocaoglu, M.: {Approximate Causal Effect Identification
+  under Weak Confounding}.
+\newblock In: Proceedings of the 40th International Conference on Machine
+  Learning, \emph{Proceedings of Machine Learning Research}, vol. 202, pp.
+  15125--15143. PMLR (2023).
+\newblock \urlprefix\url{https://proceedings.mlr.press/v202/jiang23h.html}
 
 \bibitem{jin2026}
-\begin{barticle}[author]
-\bauthor{\bsnm{Jin},~\bfnm{Ying}\binits{Y.}},
-  \bauthor{\bsnm{Ren},~\bfnm{Zhimei}\binits{Z.}} \AND
-  \bauthor{\bsnm{Zhou},~\bfnm{Zhengyuan}\binits{Z.}}
-(\byear{2026}).
-\btitle{{Sensitivity analysis under the {$f$}-sensitivity model: A
-  distributional robustness perspective}}.
-\bjournal{Operations Research}
-\bvolume{74}
-\bpages{860--878}.
-\bdoi{10.1287/opre.2023.0001}
-\end{barticle}
-\endbibitem
+Jin, Y., Ren, Z., Zhou, Z.: {Sensitivity analysis under the {$f$}-sensitivity
+  model: A distributional robustness perspective}.
+\newblock Operations Research \textbf{74}(2), 860--878 (2026).
+\newblock \doi{10.1287/opre.2023.0001}
 
 \bibitem{johansson2017}
-\begin{barticle}[author]
-\bauthor{\bsnm{Johansson},~\bfnm{Fredrik}\binits{F.}}
-(\byear{2017}).
-\btitle{{Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval
-  Arithmetic}}.
-\bjournal{IEEE Transactions on Computers}
-\bvolume{66}
-\bpages{1281--1292}.
-\bdoi{10.1109/TC.2017.2690633}
-\end{barticle}
-\endbibitem
+Johansson, F.: {Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval
+  Arithmetic}.
+\newblock IEEE Transactions on Computers \textbf{66}(8), 1281--1292 (2017).
+\newblock \doi{10.1109/TC.2017.2690633}
 
 \bibitem{jung2026}
-\begin{binproceedings}[author]
-\bauthor{\bsnm{Jung},~\bfnm{Yonghan}\binits{Y.}} \AND
-  \bauthor{\bsnm{Kang},~\bfnm{Bogyeong}\binits{B.}}
-(\byear{2026}).
-\btitle{{Information-Theoretic Causal Bounds under Unmeasured Confounding}}.
-In \bbooktitle{Proceedings of the Fifth Conference on Causal Learning and
-  Reasoning}.
-\bseries{Proceedings of Machine Learning Research}
-\bvolume{323}
-\bpages{1656--1692}.
-\bpublisher{PMLR}.
-\end{binproceedings}
-\endbibitem
+Jung, Y., Kang, B.: {Information-Theoretic Causal Bounds under Unmeasured
+  Confounding}.
+\newblock In: Proceedings of the Fifth Conference on Causal Learning and
+  Reasoning, \emph{Proceedings of Machine Learning Research}, vol. 323, pp.
+  1656--1692. PMLR (2026).
+\newblock \urlprefix\url{https://proceedings.mlr.press/v323/jung26a.html}
+
+\bibitem{li2022}
+Li, W., Meng, W., Kwok, L.F.: {Surveying trust-based collaborative intrusion
+  detection: State-of-the-art, challenges and future directions}.
+\newblock IEEE Communications Surveys \& Tutorials \textbf{24}(1), 280--305
+  (2022).
+\newblock \doi{10.1109/COMST.2021.3139052}
 
 \bibitem{lindon2026}
-\begin{binproceedings}[author]
-\bauthor{\bsnm{Lindon},~\bfnm{Michael}\binits{M.}} \AND
-  \bauthor{\bsnm{Kallus},~\bfnm{Nathan}\binits{N.}}
-(\byear{2026}).
-\btitle{{Design-Based Anytime-Valid Inference for Randomized Experiments with
-  Delayed Outcomes and Staggered Entry}}.
-In \bbooktitle{Proceedings of the 43rd International Conference on Machine
-  Learning}.
-\bseries{Proceedings of Machine Learning Research}
-\bvolume{306}
-\bpages{75193--75210}.
-\bpublisher{PMLR}.
-\end{binproceedings}
-\endbibitem
+Lindon, M., Kallus, N.: {Design-Based Anytime-Valid Inference for Randomized
+  Experiments with Delayed Outcomes and Staggered Entry}.
+\newblock In: Proceedings of the 43rd International Conference on Machine
+  Learning, \emph{Proceedings of Machine Learning Research}, vol. 306, pp.
+  75193--75210. PMLR (2026).
+\newblock \urlprefix\url{https://proceedings.mlr.press/v306/lindon26a.html}
 
 \bibitem{lindon2022}
-\begin{binproceedings}[author]
-\bauthor{\bsnm{Lindon},~\bfnm{Michael}\binits{M.}} \AND
-  \bauthor{\bsnm{Malek},~\bfnm{Alan}\binits{A.}}
-(\byear{2022}).
-\btitle{{Anytime-Valid Inference for Multinomial Count Data}}.
-In \bbooktitle{Advances in Neural Information Processing Systems}
-\bvolume{35}
-\bpages{2817--2831}.
-\bdoi{10.52202/068431-0204}
-\end{binproceedings}
-\endbibitem
+Lindon, M., Malek, A.: {Anytime-Valid Inference for Multinomial Count Data}.
+\newblock In: Advances in Neural Information Processing Systems, vol.~35, pp.
+  2817--2831 (2022).
+\newblock \doi{10.52202/068431-0204}
 
 \bibitem{miao2025}
-\begin{barticle}[author]
-\bauthor{\bsnm{Miao},~\bfnm{Wang}\binits{W.}},
-  \bauthor{\bsnm{Li},~\bfnm{Xinyu}\binits{X.}},
-  \bauthor{\bsnm{Zhang},~\bfnm{Ping}\binits{P.}} \AND
-  \bauthor{\bsnm{Sun},~\bfnm{Baoluo}\binits{B.}}
-(\byear{2025}).
-\btitle{{A stableness of resistance model for nonresponse adjustment with
-  callback data}}.
-\bjournal{Journal of the Royal Statistical Society Series B: Statistical
-  Methodology}
-\bvolume{87}
-\bpages{433--456}.
-\bdoi{10.1093/jrsssb/qkae097}
-\end{barticle}
-\endbibitem
+Miao, W., Li, X., Zhang, P., Sun, B.: {A stableness of resistance model for
+  nonresponse adjustment with callback data}.
+\newblock Journal of the Royal Statistical Society Series B: Statistical
+  Methodology \textbf{87}(2), 433--456 (2025).
+\newblock \doi{10.1093/jrsssb/qkae097}
 
-\bibitem{ramdas2026}
-\begin{bmisc}[author]
-\bauthor{\bsnm{Ramdas},~\bfnm{Aaditya}\binits{A.}}
-(\byear{2026}).
-\btitle{{A complete characterization of sequential testability and change
-  detectability in i.i.d. models}}.
-\bhowpublished{arXiv:2609.05752, version 2}.
-\bdoi{10.48550/arXiv.2609.05752}
-\end{bmisc}
-\endbibitem
+\bibitem{oladele2026}
+Oladele, D.A., Ige, A., Agbo-Ajala, O., Ekundayo, O., Thottempudi, S.G.,
+  Sibiya, M., Mnkandla, E.: {G-PFL-ID: Graph-driven personalized federated
+  learning for unsupervised intrusion detection in non-IID IoT systems}.
+\newblock IoT \textbf{7}(1), 13 (2026).
+\newblock \doi{10.3390/iot7010013}
 
 \bibitem{ramdas2023}
-\begin{barticle}[author]
-\bauthor{\bsnm{Ramdas},~\bfnm{Aaditya}\binits{A.}},
-  \bauthor{\bsnm{Grünwald},~\bfnm{Peter}\binits{P.}},
-  \bauthor{\bsnm{Vovk},~\bfnm{Vladimir}\binits{V.}} \AND
-  \bauthor{\bsnm{Shafer},~\bfnm{Glenn}\binits{G.}}
-(\byear{2023}).
-\btitle{{Game-Theoretic Statistics and Safe Anytime-Valid Inference}}.
-\bjournal{Statistical Science}
-\bvolume{38}
-\bpages{576--601}.
-\bdoi{10.1214/23-sts894}
-\end{barticle}
-\endbibitem
+Ramdas, A., Grünwald, P., Vovk, V., Shafer, G.: {Game-Theoretic Statistics and
+  Safe Anytime-Valid Inference}.
+\newblock Statistical Science \textbf{38}(4), 576--601 (2023).
+\newblock \doi{10.1214/23-sts894}
 
 \bibitem{shardell}
-\begin{barticle}[author]
-\bauthor{\bsnm{Shardell},~\bfnm{Michelle}\binits{M.}} \AND
-  \bauthor{\bsnm{El-Kamary},~\bfnm{Samer~S.}\binits{S.~S.}}
-(\byear{2009}).
-\btitle{{Sensitivity Analysis of Informatively Coarsened Data Using Pattern
-  Mixture Models}}.
-\bjournal{Journal of Biopharmaceutical Statistics}
-\bvolume{19}
-\bpages{1018--1038}.
-\bdoi{10.1080/10543400903242779}
-\end{barticle}
-\endbibitem
-
-\bibitem{skiredj2026}
-\begin{bmisc}[author]
-\bauthor{\bsnm{Skiredj},~\bfnm{Abdallah}\binits{A.}},
-  \bauthor{\bsnm{Skiredj},~\bfnm{Abderrahman}\binits{A.}} \AND
-  \bauthor{\bsnm{El~Fallah~Seghrouchni},~\bfnm{Amal}\binits{A.}}
-(\byear{2026}).
-\btitle{{Sequential Certification of Partially Identified Product Targets:
-  Information Limits and Adaptive Sampling}}.
-\bhowpublished{arXiv:2611.07567, version 1}.
-\bdoi{10.48550/arXiv.2611.07567}
-\end{bmisc}
-\endbibitem
+Shardell, M., El-Kamary, S.S.: {Sensitivity Analysis of Informatively Coarsened
+  Data Using Pattern Mixture Models}.
+\newblock Journal of Biopharmaceutical Statistics \textbf{19}(6), 1018--1038
+  (2009).
+\newblock \doi{10.1080/10543400903242779}
 
 \bibitem{smith2024}
-\begin{barticle}[author]
-\bauthor{\bsnm{Smith},~\bfnm{Bonnie~B.}\binits{B.~B.}},
-  \bauthor{\bsnm{Gao},~\bfnm{Yujing}\binits{Y.}},
-  \bauthor{\bsnm{Yang},~\bfnm{Shu}\binits{S.}},
-  \bauthor{\bsnm{Varadhan},~\bfnm{Ravi}\binits{R.}},
-  \bauthor{\bsnm{Apter},~\bfnm{Andrea~J.}\binits{A.~J.}} \AND
-  \bauthor{\bsnm{Scharfstein},~\bfnm{Daniel~O.}\binits{D.~O.}}
-(\byear{2024}).
-\btitle{{Semi-parametric sensitivity analysis for trials with irregular and
-  informative assessment times}}.
-\bjournal{Biometrics}
-\bvolume{80}
-\bpages{ujae154}.
-\bdoi{10.1093/biomtc/ujae154}
-\end{barticle}
-\endbibitem
+Smith, B.B., Gao, Y., Yang, S., Varadhan, R., Apter, A.J., Scharfstein, D.O.:
+  {Semi-parametric sensitivity analysis for trials with irregular and
+  informative assessment times}.
+\newblock Biometrics \textbf{80}(4), ujae154 (2024).
+\newblock \doi{10.1093/biomtc/ujae154}
 
 \bibitem{Wakili2025}
-\begin{bmisc}[author]
-\bauthor{\bsnm{Wakili},~\bfnm{Abubakar}\binits{A.}}
-(\byear{2025}).
-\btitle{{HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}}.
-\bhowpublished{Zenodo, data set}.
-\bdoi{10.5281/zenodo.17862334}
-\end{bmisc}
-\endbibitem
-
-\bibitem{wang2026}
-\begin{bmisc}[author]
-\bauthor{\bsnm{Wang},~\bfnm{Rui}\binits{R.}}
-(\byear{2026}).
-\btitle{{The Certification Exponent: Instance-Optimal Sequential Certification
-  of Policy Improvement from History Dependent Logs}}.
-\bhowpublished{arXiv:2610.24345, version 1}.
-\bdoi{10.48550/arXiv.2610.24345}
-\end{bmisc}
-\endbibitem
+Wakili, A.: {HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}.
+\newblock Zenodo, data set (2025).
+\newblock \doi{10.5281/zenodo.17862334}
 
 \bibitem{waudby2024}
-\begin{barticle}[author]
-\bauthor{\bsnm{Waudby-Smith},~\bfnm{Ian}\binits{I.}} \AND
-  \bauthor{\bsnm{Ramdas},~\bfnm{Aaditya}\binits{A.}}
-(\byear{2024}).
-\btitle{{Estimating means of bounded random variables by betting}}.
-\bjournal{Journal of the Royal Statistical Society Series B: Statistical
-  Methodology}
-\bvolume{86}
-\bpages{1--27}.
-\bdoi{10.1093/jrsssb/qkad009}
-\end{barticle}
-\endbibitem
+Waudby-Smith, I., Ramdas, A.: {Estimating means of bounded random variables by
+  betting}.
+\newblock Journal of the Royal Statistical Society Series B: Statistical
+  Methodology \textbf{86}(1), 1--27 (2024).
+\newblock \doi{10.1093/jrsssb/qkad009}
+
+\bibitem{yang2024}
+Yang, L., Chen, Z., Wang, C., Zhang, Z., Booma, S., Cao, P., Adam, C., Withers,
+  A., Kalbarczyk, Z., Iyer, R.K., Wang, G.: {True attacks, attack attempts, or
+  benign triggers? An empirical measurement of network alerts in a security
+  operations center}.
+\newblock In: 33rd USENIX Security Symposium, pp. 1525--1542. USENIX
+  Association (2024).
+\newblock
+  \urlprefix\url{https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin}
+
+\bibitem{zhang2026}
+Zhang, G., Cai, Y., Yu, G., Simeone, O.: {Prediction-powered risk monitoring of
+  deployed models for detecting harmful distribution shifts}.
+\newblock In: Proceedings of the 43rd International Conference on Machine
+  Learning, \emph{Proceedings of Machine Learning Research}, vol. 306, pp.
+  154241--154262 (2026).
+\newblock \urlprefix\url{https://proceedings.mlr.press/v306/zhang26g.html}
 
 \bibitem{zhao2022}
-\begin{barticle}[author]
-\bauthor{\bsnm{Zhao},~\bfnm{Jiwei}\binits{J.}} \AND
-  \bauthor{\bsnm{Ma},~\bfnm{Yanyuan}\binits{Y.}}
-(\byear{2022}).
-\btitle{{A Versatile Estimation Procedure Without Estimating the Nonignorable
-  Missingness Mechanism}}.
-\bjournal{Journal of the American Statistical Association}
-\bvolume{117}
-\bpages{1916--1930}.
-\bdoi{10.1080/01621459.2021.1893176}
-\end{barticle}
-\endbibitem
+Zhao, J., Ma, Y.: {A Versatile Estimation Procedure Without Estimating the
+  Nonignorable Missingness Mechanism}.
+\newblock Journal of the American Statistical Association \textbf{117}(540),
+  1916--1930 (2022).
+\newblock \doi{10.1080/01621459.2021.1893176}
 
 \end{thebibliography}

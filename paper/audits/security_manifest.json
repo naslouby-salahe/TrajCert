@@ -1,0 +1,74 @@
+{
+  "yang2024": {
+    "file": "references_pdf/2024_Yang_NetworkAlertsSOC.pdf",
+    "source": "https://www.usenix.org/system/files/usenixsecurity24-yang-limin.pdf",
+    "version": "USENIX proceedings",
+    "identifier": "https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin",
+    "pages": 19,
+    "sha256": "5370116654815a819ab35bff01573234087733b07b0c2d7b75c2ee35dfab797d"
+  },
+  "botacin2025": {
+    "file": "references_pdf/2025_Botacin_MalwareLabelDelays.pdf",
+    "source": "https://marcusbotacin.github.io/files/label-delays.pdf",
+    "version": "Author copy, manuscript pagination",
+    "identifier": "10.1016/j.cose.2024.104122",
+    "pages": 26,
+    "sha256": "09b2c9d5949ec7067c7a2a1d5e4f1b7b816ab7f11ad4d44187ef4e3b87129106"
+  },
+  "holubenko2025": {
+    "file": "references_pdf/2025_Holubenko_AutonomousIoTDetection.pdf",
+    "source": "https://link.springer.com/content/pdf/10.1007/s10207-024-00926-9.pdf",
+    "version": "Publisher",
+    "identifier": "10.1007/s10207-024-00926-9",
+    "pages": 11,
+    "sha256": "dcdfecd898bc9500cf55287c9d4e97165de26843de835c04cb22094071a7762b"
+  },
+  "ciaramella2026": {
+    "file": "references_pdf/2026_Ciaramella_FederatedMobileMalware.pdf",
+    "source": "https://link.springer.com/content/pdf/10.1007/s10207-026-01268-4.pdf",
+    "version": "Publisher",
+    "identifier": "10.1007/s10207-026-01268-4",
+    "pages": 21,
+    "sha256": "6b5a3db87a72f58374d3859517033e5c04450c3961ead894673159c9a3a4df3e"
+  },
+  "zhang2026": {
+    "file": "references_pdf/2026_Zhang_PredictionPoweredRiskMonitoring.pdf",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26g/zhang26g.pdf",
+    "version": "PMLR proceedings",
+    "identifier": "https://proceedings.mlr.press/v306/zhang26g.html",
+    "pages": 22,
+    "sha256": "6db8b9e17b46d89557bca1c0b8427766968ddc7fe8b9edbf426de48fcf730afa"
+  },
+  "li2022": {
+    "file": "references_pdf/2022_Li_TrustCollaborativeDetection.pdf",
+    "source": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/266752604/hkkr_Surveying_Trust_based_Collaborative_Intrusion_Detection_State_of_the_Art_Challenges_and_Future_Directions.pdf",
+    "version": "DTU peer-reviewed manuscript",
+    "identifier": "10.1109/COMST.2021.3139052",
+    "pages": 27,
+    "sha256": "12f036268bde66720ab0bec8efb1643403b5ea32e4a0a521f9fae547ffd8e2cc"
+  },
+  "ahmed2026": {
+    "file": "references_pdf/2026_Ahmed_LabelFreeMonitoring.pdf",
+    "source": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1928858/pdf",
+    "version": "Publisher",
+    "identifier": "10.3389/frai.2026.1928858",
+    "pages": 17,
+    "sha256": "96aba117c6c4fdae8e4b47d1e0c6839b24b80499a9cf21d31e645b0abaffbd47"
+  },
+  "alotaibi2025": {
+    "file": "references_pdf/2025_Alotaibi_ImperfectMalwareLabels.pdf",
+    "source": "https://www.doc.ic.ac.uk/~maffeis/papers/ccs25.pdf",
+    "version": "Imperial author-hosted copy",
+    "identifier": "10.1145/3719027.3765197",
+    "pages": 15,
+    "sha256": "4ec93753cc0b0073b9d5f26d21be017742f847a40d48f6e868b310869ee07f7b"
+  },
+  "oladele2026": {
+    "file": "references_pdf/2026_Oladele_PersonalizedFederatedIoT.pdf",
+    "source": "https://mdpi-res.com/IoT/IoT-07-00013/article_deploy/IoT-07-00013.pdf",
+    "version": "Publisher",
+    "identifier": "10.3390/iot7010013",
+    "pages": 32,
+    "sha256": "87cf1707444aa8346e18f0221aa1f4246a49ff449b6a1cf3df44d76be15fece4"
+  }
+}

@@ -2,9 +2,9 @@
 The benchmark in~\eqref{eq:benchmark} requires a divergence minimization over the composite null at each look. For monitoring across several thresholds and information budgets, TrajCert constructs a single confidence region for the observable law. This section shows how to reuse that region and how to decide a fixed threshold in linear time when a direct bound suffices.
 
 \subsection{Monitoring a fixed cohort process}
-Fix the source population, horizon, partition and label protocol before monitoring. Order the cases according to their date of entry into the system, and add each case to the sequence when it reaches maturity, whether or not its final category is known. Postulate that the distribution of the category of the next case, conditional on previous categories, does not depend on those, but is always $p$. Independent sampling under a fixed full law is sufficient. Assume a common target risk and a valid cap for that law. Sorting by completion time can change the sampling law. A change in referral policy, dependence within a cluster or a drifting error rate can also violate the condition. Each further epoch at which one might stop and issue a certificate would need separate consideration as to whether the postulate held, and what fraction of the total allowable error to allocate to it.
+Fix the source population, horizon, partition and label protocol before monitoring. Order the cases according to their date of entry into the system, and add each case to the sequence when it reaches maturity, including cases still unresolved at the horizon. Assume that the conditional law of the next category given all previous categories is always $p$. Independent sampling under a fixed full law is sufficient. Assume a common target risk and a valid cap for that law. Sorting by completion time can change the sampling law. A change in referral policy, dependence within a cluster or a drifting error rate can also violate the condition. For each new monitoring epoch, reassess stability and allocate a share of the total error tolerance.
 
-Let $d=2K+1$. Given $n\ge 1$ let $s$ be the number of cases in one category, and let $\mathrm B$ be the beta function. For a candidate probability $x$ use the Jeffreys mixture likelihood ratio~\cite{howard2021}
+Let $d=2K+1$. Given $n\ge 1$ let $s$ be the number of cases in one category, and let $\mathrm B$ be the beta function. For a candidate probability $x$ use a beta--binomial mixture likelihood ratio~\cite{howard2021} with the Jeffreys prior
 \begin{equation}\label{eq:mix}
  M_n(x)=
  \frac{\mathrm B(s+1/2,n-s+1/2)}
@@ -26,7 +26,7 @@ under the true information cap.
 \end{theorem}
 \begin{proof}
 For the true coordinate $x$ in $(0,1)$, the likelihood ratio against each fixed Bernoulli alternative is a nonnegative martingale. Conditional expectation of its next factor is the sum of the two alternative probabilities. At $x=0,1$ the single possible observation gives expectation at most one. Mixing with the beta$(1/2,1/2)$ density gives~\eqref{eq:mix}, a nonnegative supermartingale starting at one. Ville's inequality bounds the probability of crossing the threshold by $\delta/d$. A union bound over coordinates gives $p\in\mathcal C_n$ for every $n$, with no independence requirement across coordinates. On this event the union contains the entire risk set at $p$ for each compatible budget. The actual completion belongs to that set whenever its information is at most $\rho$. Hence every issued certificate covers the actual risk on this event.
-\end{proof}
+\qed\end{proof}
 
 One confidence sequence supports a sensitivity curve. Picking the smallest budget for which the curve is favorable provides no evidence for the assumption. Observing a number of partitions until one is certified requires coverage over all of them; this might be achieved, for instance, by dividing $\delta$ or by coarsening a common confidence region. A larger alphabet can widen the projected bound because the coordinate intervals have to cover more probabilities. Theorem~\ref{thm:cost} shows why this is a cost of the procedure, even when timing is recorded at no additional expense.
 
@@ -34,7 +34,7 @@ One confidence sequence supports a sensitivity curve. Picking the smallest budge
 \subsection{An enclosure that survives early termination}
 It suffices to search over triples $(a,b,u)$ while bounding $D$ from above. To see this, let $A,B,W$ be intervals for these three coordinates in a search box. Intersect $1-A-B$ with the confidence interval for $c$ to obtain $C$, using interval operations. Impose $0\le u\le c$, and let $X$ enclose the resulting $a+u$ in $[0,1]$. Empty ranges rule out the box. Given an upper bound $D^+$ to $D$ over the relevant categories, a lower bound to the information required is
 \begin{equation}\label{eq:box}
- \max\{0,\min_{x\in X}h(x)-D^+-m(\sup W,\max(0,\sup C-\inf W))\}.
+\begin{gathered} \max\{0,\min_{x\in X}h(x)-D^+\\-m(\sup W,\max(0,\sup C-\inf W))\}.\end{gathered}
 \end{equation}
 Here and below the intervals may be tightened by necessary constraints. The minimum entropy is achieved at some end-point. Each partial derivative of $m$ in the positive quadrant is nonnegative, for instance $\partial_s m=\log(1+t/s)$. Continuity extends monotonicity to the axes. So we need only sum over the top ends of the categories to get $D^+$. The last term bounds the unresolved entropy even if its two arguments cannot occur together.
 
@@ -43,17 +43,17 @@ Start with a box covering all feasible triples. Reject any for violating the mas
 \end{proposition}
 \begin{proof}
 Every feasible triple starts covered. Each exclusion preserves coverage of all triples above the retained feasible value, by~\eqref{eq:box} and the mass constraints. A split preserves the same property. Induction gives the claim since the objective is $a+u$.
-\end{proof}
+\qed\end{proof}
 
 At each stage the box with highest upper limit is selected. If this lies at or below $\beta$, the upper comparison is settled. If a verified feasible value exceeds $\beta$, no certificate can be issued at that look. If the gap between the box and the highest feasible value is small, the search may stop with the \emph{upper limit} retained. Discarding that limit could understate risk by the gap. The search may also end due to the width of boxes, node limits or insufficient reduction. In none of these cases is the maximization error necessarily controlled. A fixed $D^+$ can remain loose even as boxes shrink. The experiments use a conservative variant of~\eqref{eq:box}. For the terminal entropy they use the smaller of an interval evaluation and the upper total mass times $\log 2$, using the latter alone when either interval touches zero. So it may happen that an infeasible final state persists, though the box is very small.
 
-For example, take $a=b=.4$, $c=.2$, $K=1$ and $\rho=0$, the sharp risk is $.5$. With $u=c$ the lower bound supplied by the more conservative form of~\eqref{eq:box} is $\max\{0,h(.6)-\log 2\}=0$, so such boxes will not be excluded. However, evaluating directly at $\beta=.55$ tends towards $h(.55)-.8\log 2-.2h(.75)>0$. So the choice can affect the power. Both calculations preserve the upper-bound guarantee.
+For example, take $a=b=.4$, $c=.2$, $K=1$ and $\rho=0$. The sharp risk is $.5$. With $u=c$ the lower bound supplied by the more conservative form of~\eqref{eq:box} is $\max\{0,h(.6)-\log 2\}=0$, so such boxes will not be excluded. However, evaluating directly at $\beta=.55$ tends towards $h(.55)-.8\log 2-.2h(.75)>0$. So the choice can affect the power. Both calculations preserve the upper-bound guarantee.
 
 The implemented comparison uses binary representations of the input budgets. Ordinary floating-point calculations propose roots to accelerate inversion. Only those exclusions are accepted for which a definite sign can be established, with Arb midpoint-radius arithmetic~\cite{johansson2017} for special functions and outward brackets for confidence limits. The enclosure argument assumes valid ball evaluations at the current precision, outwards rounding of end-points, correctly signed remainders when adding in the direction of interest, and retention of all current upper limits no matter how the search terminates. The test for roots may fail to detect a zero, returning a larger interval. Projection failure gives no certificate. These are the properties relied upon. Independent optimization checks in Appendix~\ref{sec:diagnostics} test its realization on particular inputs.
 
 \subsection{Reading a monitoring decision}
-Figure~\ref{fig:states} gives the order of the scientific checks after a successful calculation. $\underline\tau$ and $\underline q$ are lower bounds, respectively, to the floor over $\mathcal C_n$ and to the harm rate among resolved cases over those laws in $\mathcal C_n$ which are compatible at $\rho$. Zero is always a valid fallback. For instance $m(\inf A,\inf B)-D^+$ and, if the denominator is positive, $(\inf A)/(\inf A+\sup B)$ are valid lower bounds. Use zero for an undefined ratio. The factor $g=10^{-12}$ ensures these checks reject slightly more often.
-\begin{figure}[ht]
+Figure~\ref{fig:states} gives the order of the scientific checks after a successful calculation. $\underline\tau$ and $\underline q$ are lower bounds, respectively, to the floor over $\mathcal C_n$ and to the harm rate among resolved cases over those laws in $\mathcal C_n$ which are compatible at $\rho$. Zero is always a valid fallback. For instance $m(\inf A,\inf B)-D^+$ and, if the denominator is positive, $(\inf A)/(\inf A+\sup B)$ are valid lower bounds. Use zero for an undefined ratio. The guard $g=10^{-12}$ requires a positive margin before declaring incompatibility or intrinsic impossibility.
+\begin{figure*}[t]
 \centering
 \begin{tikzpicture}[node distance=5mm and 13mm,every node/.style={font=\small}]
 \node[stage] (a) {Minimum counts reached?};
@@ -70,7 +70,7 @@ Figure~\ref{fig:states} gives the order of the scientific checks after a success
 \foreach \x/\y/\z in {a/f/no,b/h/yes,c/i/yes,d/j/yes}
 \draw[flow](\x)--node[above,font=\footnotesize]{\z}(\y);
 \end{tikzpicture}
-\caption{Decisions are made at some monitored prefix. Only matured and resolved outcomes contribute to the count. A technical failure suspends the calculation before entry. New observations trigger a fresh assessment.}\label{fig:states}
-\end{figure}
+\caption{Decisions are made at some monitored prefix. The count gate checks both the number of mature cases and the number resolved among them. A technical failure suspends the calculation before entry. New observations trigger a fresh assessment}\label{fig:states}
+\end{figure*}
 
 Intrinsic impossibility concerns the best upper endpoint achievable by changing the budget. It does not assert that the true risk exceeds the threshold. Failure to certify may arise from random fluctuation, an inadequate bound or from the sharp endpoint itself being high. Passing the compatibility check means that incompatibility was not established. The implemented gate does not demand a separate existence witness. Under the assumptions of Theorem~\ref{thm:seq}, the true completion supplies one on the simultaneous coverage event.

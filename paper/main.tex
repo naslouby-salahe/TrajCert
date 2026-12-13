@@ -1,56 +1,57 @@
-\documentclass[ejsv2,noshowframe]{imsart}
-\RequirePackage[numbers,sort&compress]{natbib}
-\RequirePackage{graphicx,booktabs,amsmath,tikz}
+\RequirePackage{fix-cm}
+\documentclass[twocolumn,envcountsect,envcountsame]{svjour3}
+\smartqed
+\raggedbottom
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,amsmath,amssymb,tikz}
 \usetikzlibrary{arrows.meta,positioning,fit}
-\RequirePackage[colorlinks,citecolor=blue,urlcolor=blue,linkcolor=blue]{hyperref}
-\startlocaldefs
-% Select upright before small caps to avoid a transient italic small-cap request.
-\setpkgattr{tablename}{size}{\upshape\scshape}
-\setpkgattr{figurename}{size}{\upshape\scshape}
-\theoremstyle{plain}
-\newtheorem{theorem}{Theorem}[section]
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
+\usepackage{cite,xurl}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\newcommand{\doi}[1]{\url{https://doi.org/#1}}
+\hyphenation{Traj-Cert}
+\emergencystretch=1em
 \clubpenalty=10000
 \widowpenalty=10000
 \definecolor{ink}{RGB}{22,58,89}
 \definecolor{sea}{RGB}{0,103,99}
 \tikzset{stage/.style={draw=ink,fill=ink!4,rounded corners=2pt,align=center,font=\small,inner sep=4pt},terminal/.style={stage,draw=sea,fill=sea!6},flow/.style={-Stealth,thick,ink}}
-\endlocaldefs
+\journalname{International Journal of Information Security}
 \begin{document}
-\begin{frontmatter}
-\title{TrajCert: When does resolution timing enable risk certification under informative missingness?}
-\runtitle{Risk certification from resolution timing}
-\begin{aug}
-\author[A]{\fnms{Salaheddine}~\snm{Naslouby}\ead[label=e1]{naslouby.salahe@gmail.com}\orcid{0009-0002-7295-7816}},
-\author[B]{\fnms{Mohamed}~\snm{Lachgar}\ead[label=e2]{m.lachgar@uca.ac.ma}\orcid{0000-0002-6155-3309}}
-\and
-\author[A]{\fnms{Hamid}~\snm{Hrimech}\ead[label=e3]{hamid.hrimech@uhp.ac.ma}\orcid{0000-0002-3980-1214}}
-\address[A]{LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\printead[presep={,\ }]{e1,e3}}
-\address[B]{L2IS Laboratory, Higher Normal School, Cadi Ayyad University, Marrakech, Morocco\printead[presep={,\ }]{e2}}
-\runauthor{S. Naslouby, M. Lachgar and H. Hrimech}
-\end{aug}
+\title{TrajCert: Sequential Risk Certification for IoT Intrusion Detection under Informative Missingness}
+\titlerunning{Risk Certification for IoT Intrusion Detection}
+\author{Salaheddine Naslouby \and Mohamed Lachgar \and Hamid Hrimech}
+\authorrunning{S. Naslouby et al.}
+\institute{S. Naslouby (corresponding author) \at
+LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\\
+\email{naslouby.salahe@gmail.com}\\
+\url{https://orcid.org/0009-0002-7295-7816}
+\and M. Lachgar \at
+L2IS Laboratory, Higher Normal School, Cadi Ayyad University, Marrakech, Morocco\\
+\email{m.lachgar@uca.ac.ma}\\
+\url{https://orcid.org/0000-0002-6155-3309}
+\and H. Hrimech \at
+LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\\
+\email{hamid.hrimech@uhp.ac.ma}\\
+\url{https://orcid.org/0000-0002-3980-1214}}
+\date{}
+\maketitle
 \begin{abstract}
-When harmful outcomes take longer to verify, can recording resolution times make a risk threshold certifiable? TrajCert assumes an upper bound on the mutual information between a binary outcome and its resolution category, including nonresolution. Finer timing shifts the entire information profile by an observable constant. The sharp risk interval is derived, along with an exact characterization of when the shift changes what any sequential procedure can achieve. If the sharp upper endpoint reaches the threshold, no uniformly valid procedure can ever certify with probability greater than the specified error rate. Below the threshold, eventual certification with probability one is possible. The optimal first-order sample cost is characterized, an equality condition for refinement is given, and linear-time checks for a fixed threshold are derived. With two bands over a designed population, the upper risk was decreased from 7.96\% to 5.91\%. With a 7\% threshold, all 100 simulated streams were certified by 50,000 observations with two bands, and none did with endpoint data. A matched control shows why additional bands can slow a particular procedure even when finer observations cannot worsen optimal performance.
+When intrusion detection errors take longer to verify, completed reviews can understate the risk across an Internet of Things (IoT) network. TrajCert records each case's resolution time band or its unresolved status at a fixed deadline. Under an externally justified cap on mutual information between this record and a binary outcome, observed differences across bands constrain the possible error rate among open cases. The resulting sharp risk interval determines when sequential certification can succeed with probability one under stable sampling while controlling the probability of ever issuing a false certificate. The analysis gives the optimal first-order sample cost and linear-time checks for a fixed threshold. In a synthetic population, two bands reduced the sharp upper risk from 7.96\% to 5.91\%. At a 7\% threshold, all 100 two-band streams certified by 50,000 observations, compared with none using resolution status alone. Extra bands slowed certification in a matched control. A retrospective replay using deliberation times as delay proxies in 10,227 reviewed IoT records illustrates how assumptions about unresolved cases affect bounds on classifier disagreement.
+\keywords{IoT intrusion detection \and Risk certification \and Delayed verification \and Informative missingness \and Partial identification \and Sequential inference}
 \end{abstract}
-\begin{keyword}[class=MSC]
-\kwdgroup[type=primary]{\kwd{62D10}\kwd{62L12}}
-\kwdgroup[type=secondary]{\kwd{62B10}\kwd{62F25}}
-\end{keyword}
-\begin{keyword}
-\kwd{partial identification}\kwd{informative verification}\kwd{mutual information}\kwd{sensitivity analysis}\kwd{confidence sequences}
-\end{keyword}
-\end{frontmatter}
 \section{Introduction}
-Consider a monitoring service that sends suspected errors for adjudication. Routine decisions close within a day. Cases involving harm often require several reviews, and some files remain open at the reporting deadline. Suppose two services report the same fraction of open cases and the same error rate among closed cases. At one service, errors concentrate in the last days of review. At the other, they occur at a steady rate among closures. Should the two services receive the same upper bound on their overall error risk?
+Consider two sites that use the same intrusion detector on Internet of Things (IoT) traffic. Each audits a sample of decisions, including decisions that raised no alert. At a fixed deadline the sites have verified the same fraction of their cases and found the same error rate among them. At one site, errors occur disproportionately among the last cases to close. At the other, the error rate is constant across review times. Under what assumptions could the first site use closure times to rule out risks that the second site cannot exclude?
 
-The answer depends on what restricts the missing outcomes. With unrestricted missingness, every open case could be an error at either service. With a positive probability of verification independent of outcome, the closed cases identify overall risk. Between these extremes, the probability of remaining unresolved may depend on the unobserved outcome itself, a missing not at random (MNAR) mechanism~\cite{eggen2026,miao2025}. Even the complete distribution of observed closing times cannot determine how many open cases involve harm.
+This question arises after a detector and its operating threshold have been chosen. Federated training can give sites a common model~\cite{holubenko2025}, while each site retains its own process for investigating suspected errors. A decision may require evidence from a device owner or a second analyst. In one security operations centre, the longest recorded investigation among 28 attacks with timing data lasted 253 days~\cite{yang2024}. Such delays make the reporting deadline consequential. The further possibility that errors themselves affect the chance of timely verification makes the risk among completed cases an unreliable guide to the risk across all cases.
 
-TrajCert assumes there is at most $\rho$ information in the whole record regarding whether the outcome is 0 or 1. The record may consist of a time-band, or may be ``unresolved''. Some information about the outcome will therefore be captured by the variation in error rates over different bands. So, holding $\rho$ constant, there can be less information due to the closed vs. open distinction. The bound must apply to the entire record; applying it only to the indicator variable for being closed would leave timing unrestricted.
+A concrete example comes from the HITL-IoT intrusion detection dataset~\cite{Wakili2025}. The classifier disagrees with the supplied reference label in 279 of the 10,227 reviewed records. Section~\ref{sec:replay} asks what an auditor could infer about that cohort if each reference outcome became available only after the recorded deliberation time. The replay separates two questions that a deployment would face together. How much can an incomplete record reveal about error risk? How much sampling uncertainty remains when a team checks that risk repeatedly?
 
-There are various models of informative assessment (that is, of when an outcome becomes known)~\cite{smith2024}, and a range of procedures to decide when to end observation of delayed outcomes~\cite{lindon2026}. None of these provides an indication of how much a difference in times changes the maximum possible risk, given the incomplete records.
+With unrestricted missingness, every open case could be an error. If verification by the deadline is independent of the outcome and has positive probability, the verified cases identify overall risk. Between these extremes, the chance of remaining unresolved may depend on the unobserved outcome itself, a missing not at random mechanism~\cite{eggen2026,miao2025}. Even complete knowledge of the distribution of observed closing times cannot determine how many errors remain hidden.
 
-Which risks are attainable under the information cap? Exactly when can timing move the largest attainable risk at or below a threshold $\beta$? Can a monitoring service act at a data-dependent time while limiting the probability of ever issuing a false certificate to $\delta$? These quantities have separate roles. Subject matter knowledge informs $\rho$, the decision maker sets $\beta$, and the sampling guarantee uses $\delta$.
+TrajCert bounds the mutual information between a binary outcome and the resolution record, which specifies a time band or indicates that the case remains open. Differences in observed error rates across bands account for part of this information. Under the same valid cap $\rho$, less dependence can then remain between the outcome and whether the case resolves at all. A cap on resolution status alone would leave the timing contrast unrestricted.
+
+The security team sets a maximum acceptable risk $\beta$ and a tolerance $\delta$ for the probability of ever certifying a risk above it. Neither quantity determines $\rho$, which needs independent justification. The central question is when recording time changes the answer at a given threshold, even if an unlimited number of cases could be collected.
 
 \input{sections/introduction}
 \input{sections/related_work}
@@ -59,9 +60,8 @@ Which risks are attainable under the information cap? Exactly when can timing mo
 \input{sections/inference}
 \input{sections/results}
 \input{sections/discussion}
-\begin{appendix}
+\appendix
 \input{sections/appendix}
-\end{appendix}
-\bibliographystyle{imsart-number}
+\bibliographystyle{spmpsci}
 \bibliography{references}
 \end{document}

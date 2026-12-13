@@ -1,5 +1,5 @@
 # Build from this directory with: latexmk main.tex
-# The official IMS template (imsart.cls, imsart.sty, imsart-number.bst) lives in template/.
+# Springer SVJour3, its global options and spmpsci live in template/.
 $pdf_mode = 1;
 ensure_path('TEXINPUTS', './template//');
 ensure_path('BSTINPUTS', './template//');

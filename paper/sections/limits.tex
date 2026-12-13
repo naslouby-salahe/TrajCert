@@ -1,5 +1,5 @@
 \section{What any monitoring rule can achieve}\label{sec:limits}
-Suppose a large number of cases have been observed and the service still cannot certify. Can some stronger method achieve certification, or does the nature of data recorded require change? To distinguish between these alternatives, consider independent cases from any common joint law satisfying the cap. The rule observes only the sequence of successively matured categories. Let $T_{\rm cert}$, the time of first certificate, be a stopping time relative to these sequences, augmented by an arbitrary (distribution-free) randomization. We take $T_{\rm cert}=\infty$ if no certificate ever occurs. A rule is valid for given $0<\beta<1$ and $0<\delta<1$ if
+If an audit keeps ending without a certificate, would more cases help, or must the team change what it records? To distinguish between these alternatives, consider independent cases from any common joint law satisfying the cap. The rule observes only the sequence of successively matured categories. Let $T_{\rm cert}$, the time of first certificate, be a stopping time relative to these sequences, augmented by an arbitrary (distribution-free) randomization. Set $T_{\rm cert}=\infty$ if no certificate ever occurs. A rule is valid for given $0<\beta<1$ and $0<\delta<1$ if
 \[
  \sup_{\theta>\beta,\ I(Y;Z)\le\rho}
  P(T_{\rm cert}<\infty)\le\delta ,
@@ -15,8 +15,8 @@ For all compatible $p$ with $U(p,\rho)\ge\beta$, any valid rule has total power 
 \begin{proof}
 For a completion with risk above $\beta$, validity gives the assertion because every completion induces the same observation sequence in distribution. At equality, independently change each zero label to one with probability $\epsilon$. Since $Z$ is unchanged, this defines a stochastic mapping from $Y$; hence, by data processing, the information cap is preserved. Risk becomes $\beta+\epsilon(1-\beta)$. Coupling the two sequences gives probability at most $n\epsilon$ of any change through time $n$. Thus $P_p(T_{\rm cert}\le n)\le\delta+n\epsilon$. Send $\epsilon$ to zero and then $n$ to infinity. For the converse, put $d=2K+1$, write $\widehat p_n$ for the empirical category frequencies and define
 \[
- \mathcal I(p)=\min_{w\in\mathcal N}\mathrm{KL}(p\Vert w),\qquad
- \mathrm{KL}(p\Vert w)=\sum_{i:p_i>0}p_i\log(p_i/w_i),
+\begin{gathered} \mathcal I(p)=\min_{w\in\mathcal N}\mathrm{KL}(p\Vert w),\\
+ \mathrm{KL}(p\Vert w)=\sum_{i:p_i>0}p_i\log(p_i/w_i),\end{gathered}
 \]
 using infinity at a positive mass divided by zero. A full-support independent law with harm probability $\beta$ gives a finite objective. Compactness and lower semicontinuity give a minimum and make $\mathcal I$ lower semicontinuous. It vanishes precisely on $\mathcal N$. Stop at the first $n\ge1$ satisfying
 \begin{equation}\label{eq:benchmark}
@@ -24,7 +24,7 @@ using infinity at a positive mass divided by zero. A full-support independent la
  \log\{(n+1)^d n(n+1)/\delta\}.
 \end{equation}
 Under $w\in\mathcal N$, each empirical vector $v$ has probability at most $\exp\{-n\mathrm{KL}(v\Vert w)\}$, by comparing its likelihood with that under $v$. There are at most $(n+1)^d$ such vectors. Summing over them and then over $n$ gives the error bound $\sum_{n\ge1}\delta/[n(n+1)]=\delta$. Off $\mathcal N$, the strong law and lower semicontinuity give $\liminf_n\mathcal I(\widehat p_n)\ge\mathcal I(p)>0$ almost surely. The threshold grows logarithmically.
-\end{proof}
+\qed\end{proof}
 
 The distinction at equality matters. A known population with upper endpoint $\beta$ meets the safety requirement. A sample from this population can be arbitrarily hard to distinguish from a population that violates it.
 
@@ -34,19 +34,19 @@ For nested records and a cap valid at the finer resolution, timing moves the pro
  U_F<\beta\le U_C .
 \] For $0<c<1$ and $q<\beta\le a+c$, this is equivalent to
 \begin{equation}\label{eq:window}
- \rho\in[\max\{\tau_F,B_C(\beta)\},B_F(\beta)),
- \qquad B_j(a+c)=S_j(c),\quad j=C,F.
+\begin{gathered} \rho\in[\max\{\tau_F,B_C(\beta)\},B_F(\beta)),
+ \\ B_j(a+c)=S_j(c),\quad j=C,F.\end{gathered}
 \end{equation}
 Outside this threshold range there is no switch.
 \end{corollary}
 \begin{proof}
 The equal-proportion lift in Section~\ref{sec:value} makes every adverse coarse completion possible under the fine cap when timing is hidden. Apply Theorem~\ref{thm:limit} at each resolution. On the strictly increasing branch, $U_j<\beta$ holds exactly below $S_j(\beta-a)$ for a compatible budget, including at the support limit $\beta=a+c$. Both intervals contain $q$ and end at or below $a+c$.
-\end{proof}
+\qed\end{proof}
 
 The open and closed ends in~\eqref{eq:window} correspond to the opposite endpoint types in Theorem~\ref{thm:frontier}. Inside the window no increase in endpoint sample size can match the power attainable with timing.
 
 \subsection{The statistical value of finer records}
-The benchmark~\eqref{eq:benchmark} distinguishes between what information can be obtained from a record and how well any given algorithm performs. The underlying change-of-measure argument is standard in the theory of power-one tests~\cite{agrawal2025,ramdas2026}. It is the structure of the resolution problem that dictates when refinement changes its information rate.
+The benchmark~\eqref{eq:benchmark} distinguishes between what information can be obtained from a record and how well any given algorithm performs. The underlying change-of-measure argument is standard in the theory of power-one tests, as in the preprints by Agrawal et al.\ and Ramdas discussed in Section~\ref{sec:related}. It is the structure of the resolution problem that dictates when refinement changes its information rate.
 
 \begin{theorem}[Sampling cost and equality under refinement]\label{thm:cost}
 Suppose $p\notin\mathcal N$. Any valid rule of power one at $p$ satisfies
@@ -63,6 +63,6 @@ Fix $w\in\mathcal N$ with finite divergence. The expected log likelihood ratio t
 since $\log(n+1)/n$ decreases. Failure to stop by $n$ therefore requires leaving that neighborhood at $n$. Summing the tail gives $E_p T_{\rm cert}\le n_0+o(1)$. Let $\gamma,\eta$ decrease to zero.
 
 Each fine null law maps to a coarse null law. By the chain rule, its divergence from the data law, in the order $\mathrm{KL}(p_F\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The minimum is attained. With full support, equality requires a coarse minimizer and zero divergence in every conditional distribution. Conversely the specified lift has exactly the coarse divergence.
-\end{proof}
+\qed\end{proof}
 
 In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\beta$, this added cost rules out the lift and the rate increases strictly. These statements concern optimal first-order performance. The computable rule below uses coordinate intervals, whose sampling cost can increase with the number of bands.

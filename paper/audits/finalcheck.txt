@@ -1,0 +1,7 @@
+blocks 23 match
+displays 28 match
+Tracked external files, figures, scripts, research SHA-256 and Git scope passed
+29 unique cited records
+Evaluation and appendix numeric tokens removed Counter() added Counter({'32': 1})
+32 unique reference document hashes match
+Reference list and external PDF destinations match sources
