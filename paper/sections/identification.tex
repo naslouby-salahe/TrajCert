@@ -7,7 +7,7 @@ The observable law $p$ has $2K+1$ masses
 \[
 \begin{gathered} a_k=P(Y=1,Z=k),\quad b_k=P(Y=0,Z=k),\\c=P(Z=*).\end{gathered}
 \]
-Write $a=\sum_k a_k$, $b=\sum_k b_k$ and $r=a+b=1-c$. The sole free cell is $u=P(Y=1,Z=*)\in[0,c]$, since the other missing cell has mass $c-u$. Thus $\theta=a+u$. For example, suppose the early and late pairs are $(.01,.49)$ and $(.09,.21)$, with $c=.20$. Of every hundred cases in population proportions, ten are known errors and twenty remain open. Five hidden errors per hundred would give $u=.05$ and risk $.15$. Without a restriction the risk spans $[.10,.30]$.
+Write $a=\sum_k a_k$, $b=\sum_k b_k$ and $r=a+b=1-c$. The sole free cell is $u=P(Y=1,Z=*)\in[0,c]$, since the other missing cell has mass $c-u$. Thus $\theta=a+u$. For example, suppose the early and late pairs are $(0.01,0.49)$ and $(0.09,0.21)$, with $c=0.20$. Of every hundred cases in population proportions, ten are known errors and twenty remain open. Five hidden errors per hundred would give $u=0.05$ and risk $0.15$. Without a restriction the risk spans $[0.10,0.30]$.
 
 \subsection{The information restriction}
 A completion indexed by $u$ must satisfy $I(Y;Z)\le\rho$, where $0\le\rho<\infty$ (with natural logarithms). Note that $Z$ does not include the label. Including it would charge the budget for the act of observing the outcome. With $h(x)=-x\log x-(1-x)\log(1-x)$ and $0\log0=0$, define
@@ -15,7 +15,7 @@ A completion indexed by $u$ must satisfy $I(Y;Z)\le\rho$, where $0\le\rho<\infty
 \begin{gathered} m(s,t)=(s+t)h\{s/(s+t)\},\quad m(0,0)=0,\\
  D=\sum_{k=1}^K m(a_k,b_k).\end{gathered}
 \]
- Subtracting the conditional entropies from the marginals gives the profile
+ Subtracting the conditional entropy from the marginal entropy gives the profile
 \begin{equation}\label{eq:profile}
  S_p(u)=h(a+u)-D-m(u,c-u).
 \end{equation}
@@ -31,23 +31,25 @@ Write $\Theta(p,\rho)$ for the set of risks attainable under the cap. For $0<c<1
 \[
  \Theta(p,\rho)=[L,U]=a+\{u\in[0,c]:S_p(u)\le\rho\}.
 \]
-At equality it is $\{q\}$. The upper endpoint is $a+c$ if $\rho\ge S_p(c)$, and otherwise $a$ plus the unique root of $S_p(u)=\rho$ on $[u_*,c]$. The lower endpoint is $a$ if $\rho\ge S_p(0)$, and otherwise uses the root on $[0,u_*]$.
+At $\rho=\tau$ it is $\{q\}$. The upper endpoint is $a+c$ if $\rho\ge S_p(c)$, and otherwise $a$ plus the unique root of $S_p(u)=\rho$ on $[u_*,c]$. The lower endpoint is $a$ if $\rho\ge S_p(0)$, and otherwise uses the root on $[0,u_*]$.
 \end{theorem}
 \begin{proof}
-Continuity extends to the whole closed domain. Inside, with $v=u/c$ and $x=a+u=rq+cv$, we obtain
+Continuity extends to the whole closed domain. Inside, with $v=u/c$ and $x=a+u=rq+cv$, differentiation gives
 \[
 \begin{gathered} S'_p(u)=\log\frac{v(1-x)}{x(1-v)},\\
  S''_p(u)=\frac{1}{cv(1-v)}-\frac{1}{x(1-x)}.\end{gathered}
 \]
  Since $x(1-x)=cv(1-v)+rq(1-q)+rc(v-q)^2$, the second derivative is positive even for $q=0,1$. The first derivative has the same sign as $v-q$, which covers all monotone one-sided cases. Substitution gives $J(cq)=0$. The sublevel set is therefore a closed interval with the stated endpoints. Conversely each point of this interval supplies nonnegative cells $(a_k,b_k)$ and $(u,c-u)$ summing to one. This joint law gives exactly the observed probabilities and satisfies the cap by~\eqref{eq:profile}. Times may be allocated to the various cells (within their respective ranges), and infinity to the remaining open cases. Every candidate risk is attained.
-\qed\end{proof}
+\end{proof}
 
 There are no gaps in the interval because the observed table leaves one continuous degree of freedom and the information cap cuts out a convex subset of it. The same argument shows why the compatibility floor is observable. At the minimizing completion the missing group has exactly the resolved harm rate, so only differences among observed bands contribute information.
 
-When $c=0$ the risk is $a$, and compatibility requires $\rho\ge h(a)-D$. If $r=0$ then $Z$ is degenerate, the floor is zero and any risk level in $[0,1]$ may occur. No division by a vanishing cell is needed. The sharpness argument explains why a general optimization over joint laws gives the same answer under these constraints. Calculation of $a,b,D$ requires $O(K)$ operations; all further calculations are $O(1)$. The number of bisections required to achieve an absolute endpoint error of less than $\epsilon$ is no more than $\lceil\log_2\max(1,c/\epsilon)\rceil$ on each branch in exact arithmetic. This does not include the cost of computing logs or the cost of sampling uncertainty.
+When $c=0$ the risk is $a$, and compatibility requires $\rho\ge h(a)-D$. If $r=0$ then $Z$ is degenerate, the floor is zero and any risk level in $[0,1]$ may occur. No division by a vanishing cell is needed. The sharpness argument explains why a general optimization over joint laws gives the same answer under these constraints. Calculation of $a,b,D$ requires $O(K)$ operations. Each subsequent profile evaluation costs $O(1)$. The number of bisections required to achieve a bracket of width at most $\epsilon$ is no more than $\lceil\log_2\max(1,c/\epsilon)\rceil$ on each branch in exact arithmetic. This does not include the cost of computing logs or the cost of sampling uncertainty.
 
 \section{Exactly when timing changes a decision}\label{sec:value}
-Consider two different partitions over the same set of cases and horizon. Each coarse band consists of several fine bands, with an unchanged ``unresolved'' band. Let $C$ and $F$ denote these partitions, and use appropriate subscripts to refer to associated quantities. The numerical cap applies at both levels of detail. Write $\Theta(F,\rho)$ and $\Theta(C,\rho)$ for the induced observable laws. Any true cap on the finer record will be a cap on the coarsened one. On the other hand, any admissible completion of the coarse record can be viewed as arising from a fine record giving the same information. Divide all the resolved bands in the same relative proportions under each label. Hence the bounds derived here remain sharp when the cap relates to some still finer record, about whose distribution within the coarse bands nothing more is known.
+Compare nested partitions $C$ (coarse) and $F$ (fine) at the same deadline on the same population. Only resolved bands split. Write $\Theta(C,\rho)$ and $\Theta(F,\rho)$ for the corresponding risk sets. The comparison uses one externally justified cap. For example, $I(Y;T)\le\rho$ suffices by data processing because each record is a deterministic function of $T$. A restriction on the finest retained record alone also suffices for every deterministic coarsening.
+
+Sharpness survives coarsening when the within-band allocation is unknown. In each coarse band choose one probability vector over its sub-bands and split both label masses in those same proportions. Conditional on the coarse band, the new index then carries no information about $Y$. Every admissible coarse completion thus has a fine extension at the same cost. Observing the actual split can rule out such an extension.
 
 \begin{proposition}[Translation and strict gain]\label{prop:gain}
 For every $u$, $S_F(u)-S_C(u)=\Delta=D_C-D_F=\tau_F-\tau_C\ge0$, with equality if and only if all the fine bands with positive mass inside a given coarse band have the same rate of harm. For $\rho\ge\tau_F$,
@@ -58,14 +60,14 @@ For every $u$, $S_F(u)-S_C(u)=\Delta=D_C-D_F=\tau_F-\tau_C\ge0$, with equality i
 \end{proposition}
 \begin{proof}
 Both terms containing $u$ in~\eqref{eq:profile} are the same. As the coarse rate in any non-empty coarse band is a weighted average of the rates of the constituent fine bands, strict concavity of $h$ gives the sign and equality condition after multiplication by the band mass. Translating back, the set identity holds. If the fine upper endpoint saturates, both endpoints equal $a+c$. Otherwise $u_F=U_F-a<c$, $S_F(u_F)=\rho$ and a positive translation gives $S_C(u_F)<\rho$, so continuity admits a larger coarse hidden mass. A zero shift gives identical sets.
-\qed\end{proof}
+\end{proof}
 
-The nesting property depends on how selection is restricted. As an example, suppose a policy requires the odds ratio of closure for harmful versus harmless cells, given that the cell remains open at each band, to lie in $[1/2,2]$. Assume the probability of closure of a harmless cell is $1/10$ in each band, and those of a harmful cell $2/11$ and $1/19$. Then, with risk $1/2$, the corresponding odds ratios are $2$ and $1/2$. Varying $u$ with the already resolved cells held constant will decrease both of these if $u$ increases, and increase them if $u$ decreases. Thus again only risk $1/2$ can satisfy the condition. Imposing the analogous condition on the odds ratio at the final band yields $[.40710,.66962]$ after rounding. Since the odds ratio there is $a(c-u)/(bu)$, the range of possible amounts of hidden mass is $ac/(a+2b)$ to $2ac/(2a+b)$. Here the intervals happen to nest. But if the probability of closure of a harmful cell were $2/11$ in \emph{both} bands, both conditional odds ratios would be 2, while the final odds ratio would be
+The nesting property depends on how selection is restricted. As an example, suppose a policy requires the odds ratio of closure for harmful versus harmless cells, given that the cell remains open at each band, to lie in $[1/2,2]$. Assume the probability of closure of a harmless cell is $1/10$ in each band, and those of a harmful cell $2/11$ and $1/19$. Then, with risk $1/2$, the corresponding odds ratios are $2$ and $1/2$. Varying $u$ with the already resolved cells held constant will decrease both of these if $u$ increases, and increase them if $u$ decreases. Thus again only risk $1/2$ can satisfy the condition. Imposing the analogous condition on the odds ratio on closure by the deadline yields $[0.40710,0.66962]$ after rounding. Since the odds ratio there is $a(c-u)/(bu)$, the range of possible amounts of hidden mass is $ac/(a+2b)$ to $2ac/(2a+b)$. Here the intervals happen to nest. But if the probability of closure of a harmful cell were $2/11$ in \emph{both} bands, both conditional odds ratios would be 2, while the final odds ratio would be
 \[
  \frac{1-(9/11)^2}{(9/11)^2}\bigg/\frac{1-(9/10)^2}{(9/10)^2}
  =\frac{40}{19}>2.
 \]
- So the fine law would exceed the limit set by the coarse one. An information cap avoids this dependence on which risk sets enter the odds comparison.
+ Thus the fine law satisfies both conditional restrictions while violating the endpoint restriction. An information cap avoids this dependence on which risk sets enter the odds comparison.
 
 A population certificate requires compatibility and $U\le\beta$, for $0\le\beta\le1$. In particular, an empty set cannot establish safety. A threshold in terms of information is provided by the following.
 
@@ -81,8 +83,8 @@ Let $0<c<1$. There are no certifying budgets if $\beta<q$. All compatible budget
  an interval of length $\min\{\Delta,J(\beta-a)\}$.
 \end{theorem}
 \begin{proof}
-Since $a+cq=q$ lies in any nonempty interval, the maximum permissible value of the hidden mass on the increasing part of the curve is at most $\beta-a<c$ exactly when $\rho\le S_p(\beta-a)$, with equality at the minimum. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $B_F-B_C=\Delta$ and $B_F-\tau_F=J(\beta-a)$.
-\qed\end{proof}
+Since $a+cq=q$ lies in any nonempty interval, the maximum permissible value of the hidden mass on the increasing part of the curve is at most $\beta-a<c$ exactly when $\rho\le S_p(\beta-a)$, with equality in the budget comparison when the upper risk equals the threshold. Subtracting the coarse certifying interval from the fine one yields the intersection. Its length follows from $B_F-B_C=\Delta$ and $B_F-\tau_F=J(\beta-a)$.
+\end{proof}
 
 At $\beta=q$ the fine certificate can occur at a single budget even though the window has zero length. For a threshold just above $q$, the width can be small even with a large timing contrast. The gain shifts the entire certifying interval, including its lower limit. If instead the analyst fixes the residual allowance $\rho-\tau$ for the unknown association with closure, all partitions give identical risk intervals. This distinction matters when eliciting the sensitivity assumption.
-For the early and late pairs in Section~\ref{sec:model}, the harm rate among resolved cases is $.125$ and $\tau_F=.06914$ nats. At $\beta=.18$, the endpoint frontier is $.03538$ and the two-band frontier is $.10451$. A cap of $.08$ therefore certifies with two bands. A cap of $.05$ would instead contradict the observed timing contrast. Section~\ref{sec:experiments} illustrates the same calculation for a population with eight bands.
+For the early and late pairs in Section~\ref{sec:model}, the harm rate among resolved cases is $0.125$ and $\tau_F=0.06914$ nats. At $\beta=0.18$, the endpoint frontier is $0.03538$ and the two-band frontier is $0.10451$. A cap of $0.08$ therefore certifies with two bands. A cap of $0.05$ would instead contradict the observed timing contrast. Section~\ref{sec:experiments} illustrates the same calculation for a population with eight bands.

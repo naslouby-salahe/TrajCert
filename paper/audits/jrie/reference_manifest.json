@@ -1,0 +1,1907 @@
+{
+  "clopper1934": {
+    "claim": "Results. Exact binomial inversion for marginal simulation intervals, construction (4)-(5).",
+    "metadata_source": "https://api.crossref.org/works/10.1093/biomet/26.4.404",
+    "verified_entry": "@article{clopper1934,\n  author = {Clopper, C. J. and Pearson, E. S.},\n  title = {{The use of confidence or fiducial limits illustrated in the case of the binomial}},\n  journal = {Biometrika},\n  year = {1934},\n  volume = {26},\n  number = {4},\n  pages = {404--413},\n  doi = {10.1093/biomet/26.4.404}\n}",
+    "status": "published",
+    "local": "references_pdf/1934_Clopper_ConfidenceLimitsBinomial.pdf",
+    "sha256": "e49da40d3fc184d591ec87681f30eae8077a2fb57b27850856207f54a7116e39",
+    "pages": 11,
+    "provenance": "JSTOR scan http://links.jstor.org/sici?sici=0006-3444%28193412%2926%3A4%3C404%3ATUOCOF%3E2.0.CO%3B2-U",
+    "version": "Published scan, personal use",
+    "text_length": 21268,
+    "doi_resolution": [
+      302,
+      "https://academic.oup.com/biomet/article-lookup/doi/10.1093/biomet/26.4.404"
+    ],
+    "registry": {
+      "title": [
+        "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL"
+      ],
+      "container-title": [
+        "Biometrika"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1934
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1934
+          ]
+        ]
+      },
+      "volume": "26",
+      "issue": "4",
+      "page": "404-413",
+      "article-number": null,
+      "DOI": "10.1093/biomet/26.4.404",
+      "type": "journal-article",
+      "authors": [
+        "C. J. CLOPPER",
+        "E. S. PEARSON"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{clopper1934,\n  author = {Clopper, C. J. and Pearson, E. S.},\n  title = {{The use of confidence or fiducial limits illustrated in the case of the binomial}},\n  journal = {Biometrika},\n  year = {1934},\n  volume = {26},\n  number = {4},\n  pages = {404--413},\n  doi = {10.1093/biomet/26.4.404}\n}",
+    "locations": [
+      "sections/results.tex:30"
+    ]
+  },
+  "shardell": {
+    "claim": "Related work. Pattern-mixture sensitivity for informative coarsening, framework and examples in the BioC body.",
+    "metadata_source": "https://api.crossref.org/works/10.1080/10543400903242779",
+    "verified_entry": "@article{shardell,\n  author = {Shardell, Michelle and El-Kamary, Samer S.},\n  title = {{Sensitivity Analysis of Informatively Coarsened Data Using Pattern Mixture Models}},\n  journal = {Journal of Biopharmaceutical Statistics},\n  year = {2009},\n  volume = {19},\n  number = {6},\n  pages = {1018--1038},\n  doi = {10.1080/10543400903242779}\n}",
+    "status": "published",
+    "local": "references_pdf/2009_Shardell_InformativelyCoarsenedPatternMixture_PMC3727411.xml",
+    "sha256": "817f6d1f814cea1bc9df2b062691a2f171cbae3ca5d6d85aa62d3673a9544a2d",
+    "provenance": "PMC3727411",
+    "version": "BioC XML author manuscript",
+    "text_length": 61785,
+    "doi_resolution": [
+      302,
+      "https://www.tandfonline.com/doi/full/10.1080/10543400903242779"
+    ],
+    "registry": {
+      "title": [
+        "Sensitivity Analysis of Informatively Coarsened Data Using Pattern Mixture Models"
+      ],
+      "container-title": [
+        "Journal of Biopharmaceutical Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2009,
+            10,
+            21
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2009,
+            10,
+            29
+          ]
+        ]
+      },
+      "volume": "19",
+      "issue": "6",
+      "page": "1018-1038",
+      "article-number": null,
+      "DOI": "10.1080/10543400903242779",
+      "type": "journal-article",
+      "authors": [
+        "Michelle Shardell",
+        "Samer S. El-Kamary"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{shardell,\n  author = {Shardell, Michelle and El-Kamary, Samer S.},\n  title = {{Sensitivity Analysis of Informatively Coarsened Data Using Pattern Mixture Models}},\n  journal = {Journal of Biopharmaceutical Statistics},\n  year = {2009},\n  volume = {19},\n  number = {6},\n  pages = {1018--1038},\n  doi = {10.1080/10543400903242779}\n}",
+    "locations": [
+      "sections/related_work.tex:22"
+    ]
+  },
+  "johansson2017": {
+    "claim": "Sequential certification. Ball representation and special function evaluation, introduction and library implementation. No validation of this project's code follows.",
+    "metadata_source": "https://api.crossref.org/works/10.1109/TC.2017.2690633",
+    "verified_entry": "@article{johansson2017,\n  author = {Johansson, Fredrik},\n  title = {{Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic}},\n  journal = {IEEE Transactions on Computers},\n  volume = {66},\n  number = {8},\n  pages = {1281--1292},\n  year = {2017},\n  doi = {10.1109/TC.2017.2690633}\n}",
+    "status": "published",
+    "local": "references_pdf/2017_Johansson_ArbIntervalArithmetic_arXiv1611.02831v1.pdf",
+    "sha256": "44802d5cce02bf91a3d155870b8f315f2955866e283bfb48f6776a07f35f6ebf",
+    "pages": 12,
+    "provenance": "https://arxiv.org/abs/1611.02831v1",
+    "version": "arXiv author text",
+    "text_length": 68371,
+    "doi_resolution": [
+      302,
+      "http://ieeexplore.ieee.org/document/7891956/"
+    ],
+    "registry": {
+      "title": [
+        "Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic"
+      ],
+      "container-title": [
+        "IEEE Transactions on Computers"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            8,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            8,
+            1
+          ]
+        ]
+      },
+      "volume": "66",
+      "issue": "8",
+      "page": "1281-1292",
+      "article-number": null,
+      "DOI": "10.1109/tc.2017.2690633",
+      "type": "journal-article",
+      "authors": [
+        "Fredrik Johansson"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{johansson2017,\n  author = {Johansson, Fredrik},\n  title = {{Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic}},\n  journal = {IEEE Transactions on Computers},\n  volume = {66},\n  number = {8},\n  pages = {1281--1292},\n  year = {2017},\n  doi = {10.1109/TC.2017.2690633}\n}",
+    "locations": [
+      "sections/inference.tex:52"
+    ]
+  },
+  "jiang2018": {
+    "claim": "Related work. Ignorability of a specific nonresponse type can sharpen bounds, Assumption 1 and Theorem 1.",
+    "metadata_source": "https://api.crossref.org/works/10.1214/17-aoas1133",
+    "verified_entry": "@article{jiang2018,\n  author = {Jiang, Zhichao and Ding, Peng},\n  title = {{Using missing types to improve partial identification with application to a study of HIV prevalence in Malawi}},\n  journal = {The Annals of Applied Statistics},\n  year = {2018},\n  volume = {12},\n  number = {3},\n  pages = {1831--1852},\n  doi = {10.1214/17-aoas1133}\n}",
+    "status": "published",
+    "local": "references_pdf/2018_Jiang_MissingTypesPartialIdentification_arXiv.pdf",
+    "sha256": "67e5a45c170d30b1317f14ac709f5e619d336a0c5675d2d4e3e45af43fc19637",
+    "pages": 24,
+    "provenance": "https://arxiv.org/abs/1610.01198v6",
+    "version": "arXiv author text",
+    "text_length": 59107,
+    "doi_resolution": [
+      302,
+      "https://projecteuclid.org/journals/annals-of-applied-statistics/volume-12/issue-3/Using-missing-types-to-improve-partial-identification-with-application-to/10.1214/17-AOAS1133.full"
+    ],
+    "registry": {
+      "title": [
+        "Using missing types to improve partial identification with application to a study of HIV prevalence in Malawi"
+      ],
+      "container-title": [
+        "The Annals of Applied Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            1
+          ]
+        ]
+      },
+      "volume": "12",
+      "issue": "3",
+      "page": "1831-1852",
+      "article-number": null,
+      "DOI": "10.1214/17-aoas1133",
+      "type": "journal-article",
+      "authors": [
+        "Zhichao Jiang",
+        "Peng Ding"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{jiang2018,\n  author = {Jiang, Zhichao and Ding, Peng},\n  title = {{Using missing types to improve partial identification with application to a study of HIV prevalence in Malawi}},\n  journal = {The Annals of Applied Statistics},\n  year = {2018},\n  volume = {12},\n  number = {3},\n  pages = {1831--1852},\n  doi = {10.1214/17-aoas1133}\n}",
+    "locations": [
+      "sections/related_work.tex:20"
+    ]
+  },
+  "howard2021": {
+    "claim": "Related work and sequential certification. Time-uniform confidence sequences and two-sided beta-binomial mixtures, Proposition 7. Jeffreys mixing is the manuscript's choice.",
+    "metadata_source": "https://api.crossref.org/works/10.1214/20-aos1991",
+    "verified_entry": "@article{howard2021,\n  author = {Howard, Steven R. and Ramdas, Aaditya and McAuliffe, Jon and Sekhon, Jasjeet},\n  title = {{Time-uniform, nonparametric, nonasymptotic confidence sequences}},\n  journal = {The Annals of Statistics},\n  year = {2021},\n  volume = {49},\n  number = {2},\n  pages = {1055--1080},\n  doi = {10.1214/20-aos1991}\n}",
+    "status": "published",
+    "local": "references_pdf/2021_Howard_TimeUniformConfidenceSequences_arXiv1810.08240v9.pdf",
+    "sha256": "eb3efd547349adfbff25514ae0854c142cd29b96b398be38c9000d69a2f64ca8",
+    "pages": 48,
+    "provenance": "https://arxiv.org/abs/1810.08240v9",
+    "version": "arXiv author text",
+    "text_length": 157278,
+    "doi_resolution": [
+      302,
+      "https://projecteuclid.org/journals/annals-of-statistics/volume-49/issue-2/Time-uniform-nonparametric-nonasymptotic-confidence-sequences/10.1214/20-AOS1991.full"
+    ],
+    "registry": {
+      "title": [
+        "Time-uniform, nonparametric, nonasymptotic confidence sequences"
+      ],
+      "container-title": [
+        "The Annals of Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            1
+          ]
+        ]
+      },
+      "volume": "49",
+      "issue": "2",
+      "page": "1055-1080",
+      "article-number": null,
+      "DOI": "10.1214/20-aos1991",
+      "type": "journal-article",
+      "authors": [
+        "Steven R. Howard",
+        "Aaditya Ramdas",
+        "Jon McAuliffe",
+        "Jasjeet Sekhon"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{howard2021,\n  author = {Howard, Steven R. and Ramdas, Aaditya and McAuliffe, Jon and Sekhon, Jasjeet},\n  title = {{Time-uniform, nonparametric, nonasymptotic confidence sequences}},\n  journal = {The Annals of Statistics},\n  year = {2021},\n  volume = {49},\n  number = {2},\n  pages = {1055--1080},\n  doi = {10.1214/20-aos1991}\n}",
+    "locations": [
+      "sections/inference.tex:7",
+      "sections/related_work.tex:30"
+    ]
+  },
+  "lindon2022": {
+    "claim": "Related work. Joint multinomial monitoring by Dirichlet mixing, Section 2 and posterior odds inversion.",
+    "metadata_source": "https://api.crossref.org/works/10.52202/068431-0204",
+    "verified_entry": "@inproceedings{lindon2022,\n  author = {Lindon, Michael and Malek, Alan},\n  title = {{Anytime-Valid Inference for Multinomial Count Data}},\n  booktitle = {Advances in Neural Information Processing Systems},\n  volume = {35},\n  pages = {2817--2831},\n  year = {2022},\n  doi = {10.52202/068431-0204}\n}",
+    "status": "published",
+    "local": "references_pdf/2022_Lindon_AnytimeValidMultinomialCounts_arXiv2011.03567v2.pdf",
+    "sha256": "9f4b03576f54c80f3d4244244c8592c9c7f3e6265841c4679fcc0dc3648a9aab",
+    "pages": 18,
+    "provenance": "https://arxiv.org/abs/2011.03567v2",
+    "version": "arXiv author text",
+    "text_length": 64173,
+    "doi_resolution": [
+      302,
+      "http://www.proceedings.com/068431-0204.html"
+    ],
+    "registry": {
+      "title": [
+        "Anytime-Valid Inference for Multinomial Count Data"
+      ],
+      "container-title": [
+        "Advances in Neural Information Processing Systems 35"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "volume": null,
+      "issue": null,
+      "page": "2817-2831",
+      "article-number": null,
+      "DOI": "10.52202/068431-0204",
+      "type": "proceedings-article",
+      "authors": [
+        "Michael Lindon",
+        "Alan Malek"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@inproceedings{lindon2022,\n  author = {Lindon, Michael and Malek, Alan},\n  title = {{Anytime-Valid Inference for Multinomial Count Data}},\n  booktitle = {Advances in Neural Information Processing Systems},\n  volume = {35},\n  pages = {2817--2831},\n  year = {2022},\n  doi = {10.52202/068431-0204}\n}",
+    "locations": [
+      "sections/related_work.tex:30"
+    ]
+  },
+  "zhao2022": {
+    "claim": "Related work. Shadow-variable conditional independence and identification with model conditions, Eq. (2.1) and Lemma 1.",
+    "metadata_source": "https://api.crossref.org/works/10.1080/01621459.2021.1893176",
+    "verified_entry": "@article{zhao2022,\n  author = {Zhao, Jiwei and Ma, Yanyuan},\n  title = {{A Versatile Estimation Procedure Without Estimating the Nonignorable Missingness Mechanism}},\n  journal = {Journal of the American Statistical Association},\n  year = {2022},\n  volume = {117},\n  number = {540},\n  pages = {1916--1930},\n  doi = {10.1080/01621459.2021.1893176}\n}",
+    "status": "published",
+    "local": "references_pdf/2022_Zhao_VersatileNonignorableMissingness_arXiv1907.03682v1.pdf",
+    "sha256": "526b541c24cf28b004fe3b5a510d73561cdefd613ab07981b601c57c9a6db15d",
+    "pages": 24,
+    "provenance": "https://arxiv.org/abs/1907.03682v1",
+    "version": "arXiv author text",
+    "text_length": 54056,
+    "doi_resolution": [
+      302,
+      "https://www.tandfonline.com/doi/full/10.1080/01621459.2021.1893176"
+    ],
+    "registry": {
+      "title": [
+        "A Versatile Estimation Procedure Without Estimating the Nonignorable Missingness Mechanism"
+      ],
+      "container-title": [
+        "Journal of the American Statistical Association"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            20
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            10,
+            2
+          ]
+        ]
+      },
+      "volume": "117",
+      "issue": "540",
+      "page": "1916-1930",
+      "article-number": null,
+      "DOI": "10.1080/01621459.2021.1893176",
+      "type": "journal-article",
+      "authors": [
+        "Jiwei Zhao",
+        "Yanyuan Ma"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{zhao2022,\n  author = {Zhao, Jiwei and Ma, Yanyuan},\n  title = {{A Versatile Estimation Procedure Without Estimating the Nonignorable Missingness Mechanism}},\n  journal = {Journal of the American Statistical Association},\n  year = {2022},\n  volume = {117},\n  number = {540},\n  pages = {1916--1930},\n  doi = {10.1080/01621459.2021.1893176}\n}",
+    "locations": [
+      "sections/related_work.tex:20"
+    ]
+  },
+  "jiang2023": {
+    "claim": "Related work. Entropy-constrained counterfactual relaxation and tightening threshold, Theorem 3.2 and Definition 4.1. The normalized binary mapping is TrajCert's comparison.",
+    "metadata_source": "https://proceedings.mlr.press/v202/jiang23h.html",
+    "verified_entry": "@inproceedings{jiang2023,\n  author = {Jiang, Ziwei and Wei, Lai and Kocaoglu, Murat},\n  title = {{Approximate Causal Effect Identification under Weak Confounding}},\n  booktitle = {Proceedings of the 40th International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {202},\n  pages = {15125--15143},\n  year = {2023},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v202/jiang23h.html}\n}",
+    "status": "published",
+    "local": "references_pdf/2023_Jiang_ApproximateCausalEffectIdentification.pdf",
+    "sha256": "8b57aec8d917b0107d640dcb3fb80b2a3301bef88f9b753ed714bd2a07a49a02",
+    "pages": 19,
+    "provenance": "https://proceedings.mlr.press/v202/jiang23h.html",
+    "version": "PMLR proceedings",
+    "text_length": 63485,
+    "registry": [
+      "<meta name=\"citation_publisher\" content=\"PMLR\"/>",
+      "<meta name=\"citation_title\" content=\"Approximate Causal Effect Identification under Weak Confounding\"/>",
+      "<meta name=\"citation_language\" content=\"en\"/>",
+      "<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v202/jiang23h.html\"/>",
+      "<meta name=\"citation_pdf_url\" content=\"https://proceedings.mlr.press/v202/jiang23h/jiang23h.pdf\">",
+      "<meta name=\"citation_firstpage\" content=\"15125\">",
+      "<meta name=\"citation_lastpage\" content=\"15143\">",
+      "<meta name=\"citation_author\" content=\"Ziwei Jiang\">",
+      "<meta name=\"citation_author\" content=\"Lai Wei\">",
+      "<meta name=\"citation_author\" content=\"Murat Kocaoglu\">",
+      "<meta name=\"citation_publication_date\" content=\"2023/07/03\">",
+      "<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_issn\" content=\"2640-3498\">"
+    ],
+    "usage": "numbered",
+    "current_entry": "@inproceedings{jiang2023,\n  author = {Jiang, Ziwei and Wei, Lai and Kocaoglu, Murat},\n  title = {{Approximate Causal Effect Identification under Weak Confounding}},\n  booktitle = {Proceedings of the 40th International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {202},\n  pages = {15125--15143},\n  year = {2023},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v202/jiang23h.html}\n}",
+    "locations": [
+      "sections/related_work.tex:27"
+    ]
+  },
+  "ramdas2023": {
+    "claim": "Related work. Safe anytime-valid testing and confidence sequences under optional stopping, test martingale and confidence sequence discussions.",
+    "metadata_source": "https://api.crossref.org/works/10.1214/23-sts894",
+    "verified_entry": "@article{ramdas2023,\n  author = {Ramdas, Aaditya and Grünwald, Peter and Vovk, Vladimir and Shafer, Glenn},\n  title = {{Game-Theoretic Statistics and Safe Anytime-Valid Inference}},\n  journal = {Statistical Science},\n  year = {2023},\n  volume = {38},\n  number = {4},\n  pages = {576--601},\n  doi = {10.1214/23-sts894}\n}",
+    "status": "published",
+    "local": "references_pdf/2023_Ramdas_GameTheoreticStatisticsSafeInference_arXiv2210.01948v2.pdf",
+    "sha256": "19dfc4e968574a3c487db3bb262373d2c7ffad331171de2f69dba06583fb4a35",
+    "pages": 25,
+    "provenance": "https://arxiv.org/abs/2210.01948v2",
+    "version": "arXiv author text",
+    "text_length": 141824,
+    "doi_resolution": [
+      302,
+      "https://projecteuclid.org/journals/statistical-science/volume-38/issue-4/Game-Theoretic-Statistics-and-Safe-Anytime-Valid-Inference/10.1214/23-STS894.full"
+    ],
+    "registry": {
+      "title": [
+        "Game-Theoretic Statistics and Safe Anytime-Valid Inference"
+      ],
+      "container-title": [
+        "Statistical Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            1
+          ]
+        ]
+      },
+      "volume": "38",
+      "issue": "4",
+      "page": "576-601",
+      "article-number": null,
+      "DOI": "10.1214/23-sts894",
+      "type": "journal-article",
+      "authors": [
+        "Aaditya Ramdas",
+        "Peter Grünwald",
+        "Vladimir Vovk",
+        "Glenn Shafer"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{ramdas2023,\n  author = {Ramdas, Aaditya and Grünwald, Peter and Vovk, Vladimir and Shafer, Glenn},\n  title = {{Game-Theoretic Statistics and Safe Anytime-Valid Inference}},\n  journal = {Statistical Science},\n  year = {2023},\n  volume = {38},\n  number = {4},\n  pages = {576--601},\n  doi = {10.1214/23-sts894}\n}",
+    "locations": [
+      "sections/related_work.tex:30"
+    ]
+  },
+  "safe2024": {
+    "claim": "Related work. Conditional e-variables and sequential evidence, Section 2.",
+    "metadata_source": "https://api.crossref.org/works/10.1093/jrsssb/qkae011",
+    "verified_entry": "@article{safe2024,\n  author = {Gr{\\\"u}nwald, Peter and de Heide, Rianne and Koolen, Wouter},\n  title = {{Safe testing}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2024},\n  volume = {86},\n  number = {5},\n  pages = {1091--1128},\n  doi = {10.1093/jrsssb/qkae011}\n}",
+    "status": "published",
+    "local": "references_pdf/2024_Grunwald_SafeTesting_arXiv1906.07801v5.pdf",
+    "sha256": "4f0de769eeda72d4dd920c8d7bc23773224a7bd326ce6cf80b34f61e7c941919",
+    "pages": 47,
+    "provenance": "https://arxiv.org/abs/1906.07801v5",
+    "version": "arXiv author text",
+    "text_length": 147399,
+    "doi_resolution": [
+      302,
+      "https://academic.oup.com/jrsssb/article/86/5/1091/7623686"
+    ],
+    "registry": {
+      "title": [
+        "Safe testing"
+      ],
+      "container-title": [
+        "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            7
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            13
+          ]
+        ]
+      },
+      "volume": "86",
+      "issue": "5",
+      "page": "1091-1128",
+      "article-number": null,
+      "DOI": "10.1093/jrsssb/qkae011",
+      "type": "journal-article",
+      "authors": [
+        "Peter Grünwald",
+        "Rianne de Heide",
+        "Wouter Koolen"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{safe2024,\n  author = {Gr{\\\"u}nwald, Peter and de Heide, Rianne and Koolen, Wouter},\n  title = {{Safe testing}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2024},\n  volume = {86},\n  number = {5},\n  pages = {1091--1128},\n  doi = {10.1093/jrsssb/qkae011}\n}",
+    "locations": [
+      "sections/related_work.tex:30"
+    ]
+  },
+  "smith2024": {
+    "claim": "Introduction and related work. Informative assessment times, tilt and marginal means, Definition 1 and Assumptions 1 and 3.",
+    "metadata_source": "https://api.crossref.org/works/10.1093/biomtc/ujae154",
+    "verified_entry": "@article{smith2024,\n  author = {Smith, Bonnie B. and Gao, Yujing and Yang, Shu and Varadhan, Ravi and Apter, Andrea J. and Scharfstein, Daniel O.},\n  title = {{Semi-parametric sensitivity analysis for trials with irregular and informative assessment times}},\n  journal = {Biometrics},\n  year = {2024},\n  volume = {80},\n  number = {4},\n  pages = {ujae154},\n  doi = {10.1093/biomtc/ujae154}\n}",
+    "status": "published",
+    "local": "references_pdf/2024_Smith_SensitivityIrregularAssessmentTimes_arXiv2204.11979v4.pdf",
+    "sha256": "48ab3b4d4b92f46c76e581a1dbf0e12bc303e2b5e6237cbd96995c24bd6de405",
+    "pages": 64,
+    "provenance": "https://arxiv.org/abs/2204.11979v4",
+    "version": "arXiv author text",
+    "text_length": 120512,
+    "doi_resolution": [
+      302,
+      "https://academic.oup.com/biometrics/article/doi/10.1093/biomtc/ujae154/7932723"
+    ],
+    "registry": {
+      "title": [
+        "Semi-parametric sensitivity analysis for trials with irregular and informative assessment times"
+      ],
+      "container-title": [
+        "Biometrics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            3
+          ]
+        ]
+      },
+      "volume": "80",
+      "issue": "4",
+      "page": null,
+      "article-number": "ujae154",
+      "DOI": "10.1093/biomtc/ujae154",
+      "type": "journal-article",
+      "authors": [
+        "Bonnie B Smith",
+        "Yujing Gao",
+        "Shu Yang",
+        "Ravi Varadhan",
+        "Andrea J Apter",
+        "Daniel O Scharfstein"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{smith2024,\n  author = {Smith, Bonnie B. and Gao, Yujing and Yang, Shu and Varadhan, Ravi and Apter, Andrea J. and Scharfstein, Daniel O.},\n  title = {{Semi-parametric sensitivity analysis for trials with irregular and informative assessment times}},\n  journal = {Biometrics},\n  year = {2024},\n  volume = {80},\n  number = {4},\n  pages = {ujae154},\n  doi = {10.1093/biomtc/ujae154}\n}",
+    "locations": [
+      "sections/related_work.tex:22"
+    ]
+  },
+  "waudby2024": {
+    "claim": "Related work. Betting confidence sequences for bounded means, hedged capital Theorem 3.",
+    "metadata_source": "https://api.crossref.org/works/10.1093/jrsssb/qkad009",
+    "verified_entry": "@article{waudby2024,\n  author = {Waudby-Smith, Ian and Ramdas, Aaditya},\n  title = {{Estimating means of bounded random variables by betting}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2024},\n  volume = {86},\n  number = {1},\n  pages = {1--27},\n  doi = {10.1093/jrsssb/qkad009}\n}",
+    "status": "published",
+    "local": "references_pdf/2024_WaudbySmith_BettingBoundedMeans_arXiv.pdf",
+    "sha256": "dcb935ff1821bb9457f4fedbc8822a0b0fb7398370613907fd84243425e8dca8",
+    "pages": 35,
+    "provenance": "Author manuscript, corresponding preprint https://arxiv.org/abs/2010.09686",
+    "version": "Prepublication discussion paper, version number unmarked",
+    "text_length": 90807,
+    "doi_resolution": [
+      302,
+      "https://academic.oup.com/jrsssb/article/86/1/1/7043257"
+    ],
+    "registry": {
+      "title": [
+        "Estimating means of bounded random variables by betting"
+      ],
+      "container-title": [
+        "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            16
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            8
+          ]
+        ]
+      },
+      "volume": "86",
+      "issue": "1",
+      "page": "1-27",
+      "article-number": null,
+      "DOI": "10.1093/jrsssb/qkad009",
+      "type": "journal-article",
+      "authors": [
+        "Ian Waudby-Smith",
+        "Aaditya Ramdas"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{waudby2024,\n  author = {Waudby-Smith, Ian and Ramdas, Aaditya},\n  title = {{Estimating means of bounded random variables by betting}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2024},\n  volume = {86},\n  number = {1},\n  pages = {1--27},\n  doi = {10.1093/jrsssb/qkad009}\n}",
+    "locations": [
+      "sections/related_work.tex:30"
+    ]
+  },
+  "agrawal2025": {
+    "claim": "Related work and sampling cost. Power-one stopping-time bounds, Theorem 3.1 and upper-bound analysis. Its general denominator can differ from the raw KL projection.",
+    "metadata_source": "https://api.datacite.org/dois/10.48550/arXiv.2504.19952",
+    "verified_entry": "@misc{agrawal2025,\n  author = {Agrawal, Shubhada and Ram, Ashwin and Ramdas, Aaditya},\n  title = {{On Stopping Times of Power-one Sequential Tests: Tight Lower and Upper Bounds}},\n  year = {2025},\n  howpublished = {arXiv:2504.19952, version 3 (2026)},\n  doi = {10.48550/arXiv.2504.19952}\n}",
+    "status": "preprint, text only",
+    "local": "references_pdf/2025_Agrawal_StoppingTimesPowerOneTests_arXiv2504.19952v3.pdf",
+    "sha256": "51cf807597a2bc236785a1b2fd06725f348be53edf69c186e1ebf56965c13080",
+    "pages": 66,
+    "provenance": "https://arxiv.org/abs/2504.19952v3",
+    "version": "arXiv author text",
+    "text_length": 159334,
+    "doi_resolution": [
+      302,
+      "https://arxiv.org/abs/2504.19952"
+    ],
+    "registry": {
+      "titles": [
+        {
+          "title": "On Stopping Times of Power-one Sequential Tests: Tight Lower and Upper Bounds"
+        }
+      ],
+      "publicationYear": 2025,
+      "doi": "10.48550/arxiv.2504.19952",
+      "types": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "Article",
+        "resourceTypeGeneral": "Preprint"
+      },
+      "relatedIdentifiers": [],
+      "url": "https://arxiv.org/abs/2504.19952",
+      "authors": [
+        "Agrawal, Shubhada",
+        "Ram, Ashwin",
+        "Ramdas, Aaditya"
+      ]
+    },
+    "arxiv": [
+      "<meta name=\"citation_title\" content=\"On Stopping Times of Power-one Sequential Tests: Tight Lower and Upper Bounds\" />",
+      "<meta name=\"citation_author\" content=\"Agrawal, Shubhada\" />",
+      "<meta name=\"citation_author\" content=\"Ram, Ashwin\" />",
+      "<meta name=\"citation_author\" content=\"Ramdas, Aaditya\" />",
+      "<meta name=\"citation_date\" content=\"2025/04/28\" />",
+      "<meta name=\"citation_online_date\" content=\"2026/12/06\" />",
+      "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2504.19952\" />",
+      "<meta name=\"citation_arxiv_id\" content=\"2504.19952\" />",
+      "[v1]</a></strong>",
+      "[v2]</a></strong>",
+      "[v3]</strong>"
+    ],
+    "query": [
+      [
+        [
+          "Stopping Times of Some One-Sample Sequential Rank Tests"
+        ],
+        "10.1214/aos/1176342884"
+      ],
+      [
+        [
+          "Upper and lower optimal stopping bounds"
+        ],
+        "10.33276/s0000129-4-1"
+      ],
+      [
+        [
+          "Stopping times of one-sample rank order sequential probability ratio tests"
+        ],
+        "10.1016/0378-3758(84)90006-5"
+      ]
+    ],
+    "usage": "text only",
+    "locations": [
+      "sections/related_work.tex:34"
+    ]
+  },
+  "miao2025": {
+    "claim": "Introduction and related work. Callback identification uses stability across attempts and positivity, Assumption 1 and Theorem 1.",
+    "metadata_source": "https://api.crossref.org/works/10.1093/jrsssb/qkae097",
+    "verified_entry": "@article{miao2025,\n  author = {Miao, Wang and Li, Xinyu and Zhang, Ping and Sun, Baoluo},\n  title = {{A stableness of resistance model for nonresponse adjustment with callback data}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2025},\n  volume = {87},\n  number = {2},\n  pages = {433--456},\n  doi = {10.1093/jrsssb/qkae097}\n}",
+    "status": "published",
+    "local": "references_pdf/2025_Miao_StablenessOfResistanceCallback_arXiv2112.02822v5.pdf",
+    "sha256": "0cf71705e0498d8111b43cb9b83fccfd2a6055bef568cc51740affeac2492ac4",
+    "pages": 26,
+    "provenance": "https://arxiv.org/abs/2112.02822v5",
+    "version": "arXiv author text",
+    "text_length": 86222,
+    "doi_resolution": [
+      302,
+      "https://academic.oup.com/jrsssb/article/87/2/433/7821199"
+    ],
+    "registry": {
+      "title": [
+        "A stableness of resistance model for nonresponse adjustment with callback data"
+      ],
+      "container-title": [
+        "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            14
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            11
+          ]
+        ]
+      },
+      "volume": "87",
+      "issue": "2",
+      "page": "433-456",
+      "article-number": null,
+      "DOI": "10.1093/jrsssb/qkae097",
+      "type": "journal-article",
+      "authors": [
+        "Wang Miao",
+        "Xinyu Li",
+        "Ping Zhang",
+        "Baoluo Sun"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{miao2025,\n  author = {Miao, Wang and Li, Xinyu and Zhang, Ping and Sun, Baoluo},\n  title = {{A stableness of resistance model for nonresponse adjustment with callback data}},\n  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},\n  year = {2025},\n  volume = {87},\n  number = {2},\n  pages = {433--456},\n  doi = {10.1093/jrsssb/qkae097}\n}",
+    "locations": [
+      "main.tex:36",
+      "sections/related_work.tex:20"
+    ]
+  },
+  "cortinovis2026": {
+    "claim": "Related work. Prior influence on confidence sequences, Section 3.2 and Theorem 4.3.",
+    "metadata_source": "https://api.crossref.org/works/10.1214/26-ejs2575",
+    "verified_entry": "@article{cortinovis2026,\n  author = {Cortinovis, Stefano and Kilian, Valentin and Caron, Fran\\c{c}ois},\n  title = {{Confidence sequences with informative, bounded-influence priors}},\n  journal = {Electronic Journal of Statistics},\n  year = {2026},\n  volume = {20},\n  number = {2},\n  pages = {4727--4762},\n  doi = {10.1214/26-ejs2575}\n}",
+    "status": "published",
+    "local": "references_pdf/2026_Cortinovis_ConfidenceSequencesInformativePriors_arXiv2506.22925v3.pdf",
+    "sha256": "9a759439a0c7251ad06ca75ef83bed025ea33a7fb94878cf5193966ff0bcdc31",
+    "pages": 33,
+    "provenance": "https://arxiv.org/abs/2506.22925v3",
+    "version": "arXiv author text",
+    "text_length": 73791,
+    "doi_resolution": [
+      302,
+      "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-20/issue-2/Confidence-sequences-with-informative-bounded-influence-priors/10.1214/26-EJS2575.full"
+    ],
+    "registry": {
+      "title": [
+        "Confidence sequences with informative, bounded-influence priors"
+      ],
+      "container-title": [
+        "Electronic Journal of Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ]
+      },
+      "volume": "20",
+      "issue": "2",
+      "page": "4727-4762",
+      "article-number": null,
+      "DOI": "10.1214/26-ejs2575",
+      "type": "journal-article",
+      "authors": [
+        "Stefano Cortinovis",
+        "Valentin Kilian",
+        "François Caron"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{cortinovis2026,\n  author = {Cortinovis, Stefano and Kilian, Valentin and Caron, Fran\\c{c}ois},\n  title = {{Confidence sequences with informative, bounded-influence priors}},\n  journal = {Electronic Journal of Statistics},\n  year = {2026},\n  volume = {20},\n  number = {2},\n  pages = {4727--4762},\n  doi = {10.1214/26-ejs2575}\n}",
+    "locations": [
+      "sections/related_work.tex:30"
+    ]
+  },
+  "dalygrafstein2026": {
+    "claim": "Related work. Restrictions on unobserved probabilities narrow discrete identification regions, instrumental-variable example around Eq. (1).",
+    "metadata_source": "https://api.crossref.org/works/10.1002/cjs.70037",
+    "verified_entry": "@article{dalygrafstein2026,\n  author = {Daly-Grafstein, Daniel and Gustafson, Paul},\n  title = {{Partial identification with categorical data and nonignorable missing outcomes}},\n  journal = {Canadian Journal of Statistics},\n  volume = {54},\n  number = {3},\n  pages = {e70037},\n  year = {2026},\n  doi = {10.1002/cjs.70037}\n}",
+    "status": "published",
+    "local": "references_pdf/2026_DalyGrafstein_PartialIdentificationNonignorableOutcomes_arXiv2308.07319v2.pdf",
+    "sha256": "87467fcea25c4233b8f0cec78fdd5f3014ad7b9cf00a77563c54b453d322a823",
+    "pages": 41,
+    "provenance": "https://arxiv.org/abs/2308.07319v2",
+    "version": "arXiv author text",
+    "text_length": 62778,
+    "doi_resolution": [
+      302,
+      "https://onlinelibrary.wiley.com/doi/10.1002/cjs.70037"
+    ],
+    "registry": {
+      "title": [
+        "Partial identification with categorical data and nonignorable missing outcomes"
+      ],
+      "container-title": [
+        "Canadian Journal of Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            26
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            9
+          ]
+        ]
+      },
+      "volume": "54",
+      "issue": "3",
+      "page": null,
+      "article-number": "e70037",
+      "DOI": "10.1002/cjs.70037",
+      "type": "journal-article",
+      "authors": [
+        "Daniel Daly‐Grafstein",
+        "Paul Gustafson"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{dalygrafstein2026,\n  author = {Daly-Grafstein, Daniel and Gustafson, Paul},\n  title = {{Partial identification with categorical data and nonignorable missing outcomes}},\n  journal = {Canadian Journal of Statistics},\n  volume = {54},\n  number = {3},\n  pages = {e70037},\n  year = {2026},\n  doi = {10.1002/cjs.70037}\n}",
+    "locations": [
+      "sections/related_work.tex:22"
+    ]
+  },
+  "eggen2026": {
+    "claim": "Introduction and related work. Nonresponse, exponential sensitivity tilt and nonidentifiability, working model for P0 versus P1.",
+    "metadata_source": "https://api.crossref.org/works/10.1214/26-ejs2568",
+    "verified_entry": "@article{eggen2026,\n  author = {Eggen, B. and van der Pas, S. L. and van der Vaart, A. W.},\n  title = {{Bayesian sensitivity analysis for a missing data model}},\n  journal = {Electronic Journal of Statistics},\n  year = {2026},\n  volume = {20},\n  number = {2},\n  pages = {3546--3581},\n  doi = {10.1214/26-ejs2568}\n}",
+    "status": "published",
+    "local": "references_pdf/2026_Eggen_BayesianSensitivityMissingData.pdf",
+    "sha256": "d69cafcc4dd83c26df7f8049a87eb5181b9d0888a08c65af1a2a95a740db988d",
+    "pages": 37,
+    "provenance": "TU Delft, final published copy as marked on cover",
+    "version": "Published",
+    "text_length": 92077,
+    "doi_resolution": [
+      302,
+      "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-20/issue-2/Bayesian-sensitivity-analysis-for-a-missing-data-model/10.1214/26-EJS2568.full"
+    ],
+    "registry": {
+      "title": [
+        "Bayesian sensitivity analysis for a missing data model"
+      ],
+      "container-title": [
+        "Electronic Journal of Statistics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ]
+      },
+      "volume": "20",
+      "issue": "2",
+      "page": "3546-3581",
+      "article-number": null,
+      "DOI": "10.1214/26-ejs2568",
+      "type": "journal-article",
+      "authors": [
+        "B. Eggen",
+        "S.L. van der Pas",
+        "A.W. van der Vaart"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{eggen2026,\n  author = {Eggen, B. and van der Pas, S. L. and van der Vaart, A. W.},\n  title = {{Bayesian sensitivity analysis for a missing data model}},\n  journal = {Electronic Journal of Statistics},\n  year = {2026},\n  volume = {20},\n  number = {2},\n  pages = {3546--3581},\n  doi = {10.1214/26-ejs2568}\n}",
+    "locations": [
+      "main.tex:36",
+      "sections/related_work.tex:22"
+    ]
+  },
+  "jin2026": {
+    "claim": "Related work. Average divergence restrictions on unmeasured confounding, model following Definition 2.",
+    "metadata_source": "https://api.crossref.org/works/10.1287/opre.2023.0001",
+    "verified_entry": "@article{jin2026,\n  author = {Jin, Ying and Ren, Zhimei and Zhou, Zhengyuan},\n  title = {{Sensitivity analysis under the {$f$}-sensitivity model: A distributional robustness perspective}},\n  journal = {Operations Research},\n  year = {2026},\n  volume = {74},\n  number = {2},\n  pages = {860--878},\n  doi = {10.1287/opre.2023.0001}\n}",
+    "status": "published",
+    "local": "references_pdf/2026_Jin_fSensitivityDistributionalRobustness_arXiv2203.04373.pdf",
+    "sha256": "baba8c02890f36a4cbccf4cee9a7d4e4fd55610417f21490d8729f0dfb368410",
+    "pages": 37,
+    "provenance": "https://arxiv.org/abs/2203.04373v2",
+    "version": "arXiv author text",
+    "text_length": 118860,
+    "doi_resolution": [
+      302,
+      "https://pubsonline.informs.org/doi/10.1287/opre.2023.0001"
+    ],
+    "registry": {
+      "title": [
+        "Sensitivity Analysis Under the\n                    <i>f</i>\n                    -Sensitivity Model: A Distributional Robustness Perspective"
+      ],
+      "container-title": [
+        "Operations Research"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "volume": "74",
+      "issue": "2",
+      "page": "860-878",
+      "article-number": null,
+      "DOI": "10.1287/opre.2023.0001",
+      "type": "journal-article",
+      "authors": [
+        "Ying Jin",
+        "Zhimei Ren",
+        "Zhengyuan Zhou"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{jin2026,\n  author = {Jin, Ying and Ren, Zhimei and Zhou, Zhengyuan},\n  title = {{Sensitivity analysis under the {$f$}-sensitivity model: A distributional robustness perspective}},\n  journal = {Operations Research},\n  year = {2026},\n  volume = {74},\n  number = {2},\n  pages = {860--878},\n  doi = {10.1287/opre.2023.0001}\n}",
+    "locations": [
+      "sections/related_work.tex:25"
+    ]
+  },
+  "jung2026": {
+    "claim": "Related work. Propensity-dependent divergence bound, Theorem 5.",
+    "metadata_source": "https://proceedings.mlr.press/v323/jung26a.html",
+    "verified_entry": "@inproceedings{jung2026,\n  author = {Jung, Yonghan and Kang, Bogyeong},\n  title = {{Information-Theoretic Causal Bounds under Unmeasured Confounding}},\n  booktitle = {Proceedings of the Fifth Conference on Causal Learning and Reasoning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {323},\n  pages = {1656--1692},\n  year = {2026},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v323/jung26a.html}\n}",
+    "status": "published",
+    "local": "references_pdf/2026_Jung_InformationTheoreticCausalBounds.pdf",
+    "sha256": "446b4074f2302346e42b2e1a63d7e03d58ea41565140bd3834b6bdbb57618e21",
+    "pages": 37,
+    "provenance": "https://proceedings.mlr.press/v323/jung26a.html",
+    "version": "PMLR proceedings",
+    "text_length": 75036,
+    "registry": [
+      "<meta name=\"citation_publisher\" content=\"PMLR\"/>",
+      "<meta name=\"citation_title\" content=\"Information-Theoretic Causal Bounds under Unmeasured Confounding\"/>",
+      "<meta name=\"citation_language\" content=\"en\"/>",
+      "<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v323/jung26a.html\"/>",
+      "<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v323/main/assets/jung26a/jung26a.pdf\">",
+      "<meta name=\"citation_firstpage\" content=\"1656\">",
+      "<meta name=\"citation_lastpage\" content=\"1692\">",
+      "<meta name=\"citation_author\" content=\"Yonghan Jung\">",
+      "<meta name=\"citation_author\" content=\"Bogyeong Kang\">",
+      "<meta name=\"citation_publication_date\" content=\"2026/07/05\">",
+      "<meta name=\"citation_inbook_title\" content=\"Causal Learning and Reasoning\"/>",
+      "<meta name=\"citation_conference_title\" content=\"Causal Learning and Reasoning\"/>",
+      "<meta name=\"citation_issn\" content=\"2640-3498\">"
+    ],
+    "usage": "numbered",
+    "current_entry": "@inproceedings{jung2026,\n  author = {Jung, Yonghan and Kang, Bogyeong},\n  title = {{Information-Theoretic Causal Bounds under Unmeasured Confounding}},\n  booktitle = {Proceedings of the Fifth Conference on Causal Learning and Reasoning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {323},\n  pages = {1656--1692},\n  year = {2026},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v323/jung26a.html}\n}",
+    "locations": [
+      "sections/related_work.tex:25"
+    ]
+  },
+  "lindon2026": {
+    "claim": "Introduction and related work. Calendar-time cumulative reward under randomization with staggered entry and delays, estimand and Theorem 4.4.",
+    "metadata_source": "https://proceedings.mlr.press/v306/lindon26a.html",
+    "verified_entry": "@inproceedings{lindon2026,\n  author = {Lindon, Michael and Kallus, Nathan},\n  title = {{Design-Based Anytime-Valid Inference for Randomized Experiments with Delayed Outcomes and Staggered Entry}},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {75193--75210},\n  year = {2026},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v306/lindon26a.html}\n}",
+    "status": "published",
+    "local": "references_pdf/2026_Lindon_DesignBasedAnytimeValidDelayedOutcomes.pdf",
+    "sha256": "b52c7bb539068afb25412b1dcc693509abebe9bec9331c135fd692ff95d58f3d",
+    "pages": 18,
+    "provenance": "https://proceedings.mlr.press/v306/lindon26a.html",
+    "version": "PMLR proceedings",
+    "text_length": 64400,
+    "registry": [
+      "<meta name=\"citation_publisher\" content=\"PMLR\"/>",
+      "<meta name=\"citation_title\" content=\"Design-Based Anytime-Valid Inference for Randomized Experiments with Delayed Outcomes and Staggered Entry\"/>",
+      "<meta name=\"citation_language\" content=\"en\"/>",
+      "<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v306/lindon26a.html\"/>",
+      "<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v306/main/assets/lindon26a/lindon26a.pdf\">",
+      "<meta name=\"citation_firstpage\" content=\"75193\">",
+      "<meta name=\"citation_lastpage\" content=\"75210\">",
+      "<meta name=\"citation_author\" content=\"Michael Lindon\">",
+      "<meta name=\"citation_author\" content=\"Nathan Kallus\">",
+      "<meta name=\"citation_publication_date\" content=\"2026/09/29\">",
+      "<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_issn\" content=\"2640-3498\">"
+    ],
+    "usage": "numbered",
+    "current_entry": "@inproceedings{lindon2026,\n  author = {Lindon, Michael and Kallus, Nathan},\n  title = {{Design-Based Anytime-Valid Inference for Randomized Experiments with Delayed Outcomes and Staggered Entry}},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {75193--75210},\n  year = {2026},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v306/lindon26a.html}\n}",
+    "locations": [
+      "sections/related_work.tex:32"
+    ]
+  },
+  "ramdas2026": {
+    "claim": "Related work and sampling cost. Testability and rate attainment, Theorems 3.1 and 3.23, Propositions 3.24 and 3.25(b). Weak compactness statement uses a Polish space.",
+    "metadata_source": "https://api.datacite.org/dois/10.48550/arXiv.2609.05752",
+    "verified_entry": "@misc{ramdas2026,\n  author = {Ramdas, Aaditya},\n  title = {{A complete characterization of sequential testability and change detectability in i.i.d. models}},\n  year = {2026},\n  howpublished = {arXiv:2609.05752, version 2},\n  doi = {10.48550/arXiv.2609.05752}\n}",
+    "status": "preprint, text only",
+    "local": "references_pdf/2026_Ramdas_SequentialTestabilityCharacterization_arXiv2609.05752v2.pdf",
+    "sha256": "d9a26834f8ca44b101917ad9bc57574546b54518f16195ec48b6886759e6d026",
+    "pages": 47,
+    "provenance": "https://arxiv.org/abs/2609.05752v2",
+    "version": "arXiv author text",
+    "text_length": 122179,
+    "doi_resolution": [
+      302,
+      "https://arxiv.org/abs/2609.05752"
+    ],
+    "registry": {
+      "titles": [
+        {
+          "title": "A complete characterization of sequential testability and change detectability in i.i.d. models"
+        }
+      ],
+      "publicationYear": 2026,
+      "doi": "10.48550/arxiv.2609.05752",
+      "types": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "Article",
+        "resourceTypeGeneral": "Preprint"
+      },
+      "relatedIdentifiers": [],
+      "url": "https://arxiv.org/abs/2609.05752",
+      "authors": [
+        "Ramdas, Aaditya"
+      ]
+    },
+    "arxiv": [
+      "<meta name=\"citation_title\" content=\"A complete characterization of sequential testability and change detectability in i.i.d. models\" />",
+      "<meta name=\"citation_author\" content=\"Ramdas, Aaditya\" />",
+      "<meta name=\"citation_date\" content=\"2026/09/04\" />",
+      "<meta name=\"citation_online_date\" content=\"2026/11/21\" />",
+      "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2609.05752\" />",
+      "<meta name=\"citation_arxiv_id\" content=\"2609.05752\" />",
+      "[v1]</a></strong>",
+      "[v2]</strong>"
+    ],
+    "query": [
+      [
+        [
+          "On achieving complete testability of synchronous sequential circuits with synchronizing sequences"
+        ],
+        "10.1109/test.1994.528050"
+      ],
+      [
+        [
+          "Testability, failure rates, detectability, trustability and reliability"
+        ],
+        "10.1109/cmpass.1994.318456"
+      ],
+      [
+        [
+          "Sequential Synthesis for Testability"
+        ],
+        "10.1007/978-1-4615-3646-8_4"
+      ]
+    ],
+    "usage": "text only",
+    "locations": [
+      "sections/related_work.tex:34"
+    ]
+  },
+  "skiredj2026": {
+    "claim": "Related work. Product target and hidden gate, Proposition 2.2 and Theorem 3.1. Boundary ceiling there is twice the error level.",
+    "metadata_source": "https://api.datacite.org/dois/10.48550/arXiv.2611.07567",
+    "verified_entry": "@misc{skiredj2026,\n  author = {Skiredj, Abdallah and Skiredj, Abderrahman and El Fallah Seghrouchni, Amal},\n  title = {{Sequential Certification of Partially Identified Product Targets: Information Limits and Adaptive Sampling}},\n  year = {2026},\n  howpublished = {arXiv:2611.07567, version 1},\n  doi = {10.48550/arXiv.2611.07567}\n}",
+    "status": "preprint, text only",
+    "local": "references_pdf/2026_Skiredj_SequentialCertificationProductTargets_arXiv2611.07567v1.pdf",
+    "sha256": "afd369eda21c7b44147efbe0985d38187bea08d940fd187734c5ef4ae8c2662c",
+    "pages": 40,
+    "provenance": "https://arxiv.org/abs/2611.07567v1",
+    "version": "arXiv author text",
+    "text_length": 117398,
+    "doi_resolution": [
+      302,
+      "https://arxiv.org/abs/2611.07567"
+    ],
+    "registry": {
+      "titles": [
+        {
+          "title": "Sequential Certification of Partially Identified Product Targets: Information Limits and Adaptive Sampling"
+        }
+      ],
+      "publicationYear": 2026,
+      "doi": "10.48550/arxiv.2611.07567",
+      "types": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "Article",
+        "resourceTypeGeneral": "Preprint"
+      },
+      "relatedIdentifiers": [],
+      "url": "https://arxiv.org/abs/2611.07567",
+      "authors": [
+        "Skiredj, Abdallah",
+        "Skiredj, Abderrahman",
+        "Seghrouchni, Amal El Fallah"
+      ]
+    },
+    "arxiv": [
+      "<meta name=\"citation_title\" content=\"Sequential Certification of Partially Identified Product Targets: Information Limits and Adaptive Sampling\" />",
+      "<meta name=\"citation_author\" content=\"Skiredj, Abdallah\" />",
+      "<meta name=\"citation_author\" content=\"Skiredj, Abderrahman\" />",
+      "<meta name=\"citation_author\" content=\"Seghrouchni, Amal El Fallah\" />",
+      "<meta name=\"citation_date\" content=\"2026/11/05\" />",
+      "<meta name=\"citation_online_date\" content=\"2026/11/05\" />",
+      "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2611.07567\" />",
+      "<meta name=\"citation_arxiv_id\" content=\"2611.07567\" />",
+      "[v1]</strong>"
+    ],
+    "query": [
+      [
+        [
+          "Generating Adaptive Partially Ordered Sequential Rules"
+        ],
+        "10.1145/2980258.2982091"
+      ],
+      [
+        [
+          "Information Costs and Sequential Information Sampling"
+        ],
+        "10.3386/w25316"
+      ],
+      [
+        [
+          "Moving targets detection using sequential importance sampling"
+        ],
+        "10.1109/icassp.2001.941225"
+      ]
+    ],
+    "usage": "text only",
+    "locations": [
+      "sections/related_work.tex:34"
+    ]
+  },
+  "wang2026": {
+    "claim": "Related work. Logged policy non-improvement null and exponent, Definition 3.2 and Theorem 4.1.",
+    "metadata_source": "https://api.datacite.org/dois/10.48550/arXiv.2610.24345",
+    "verified_entry": "@misc{wang2026,\n  author = {Wang, Rui},\n  title = {{The Certification Exponent: Instance-Optimal Sequential Certification of Policy Improvement from History Dependent Logs}},\n  year = {2026},\n  howpublished = {arXiv:2610.24345, version 1},\n  doi = {10.48550/arXiv.2610.24345}\n}",
+    "status": "preprint, text only",
+    "local": "references_pdf/2026_Wang_CertificationExponent_arXiv2610.24345v1.pdf",
+    "sha256": "daaa5ca9dbf46e31d843d2c45148a52d9cf33ed8cb458e6a7428ec8d2986ebf8",
+    "pages": 62,
+    "provenance": "https://arxiv.org/abs/2610.24345v1",
+    "version": "arXiv author text",
+    "text_length": 155954,
+    "doi_resolution": [
+      302,
+      "https://arxiv.org/abs/2610.24345"
+    ],
+    "registry": {
+      "titles": [
+        {
+          "title": "The Certification Exponent: Instance-Optimal Sequential Certification of Policy Improvement from History Dependent Logs"
+        }
+      ],
+      "publicationYear": 2026,
+      "doi": "10.48550/arxiv.2610.24345",
+      "types": {
+        "ris": "GEN",
+        "bibtex": "misc",
+        "citeproc": "article",
+        "schemaOrg": "CreativeWork",
+        "resourceType": "Article",
+        "resourceTypeGeneral": "Preprint"
+      },
+      "relatedIdentifiers": [],
+      "url": "https://arxiv.org/abs/2610.24345",
+      "authors": [
+        "Wang, Rui"
+      ]
+    },
+    "arxiv": [
+      "<meta name=\"citation_title\" content=\"The Certification Exponent: Instance-Optimal Sequential Certification of Policy Improvement from History Dependent Logs\" />",
+      "<meta name=\"citation_author\" content=\"Wang, Rui\" />",
+      "<meta name=\"citation_date\" content=\"2026/10/17\" />",
+      "<meta name=\"citation_online_date\" content=\"2026/10/17\" />",
+      "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2610.24345\" />",
+      "<meta name=\"citation_arxiv_id\" content=\"2610.24345\" />",
+      "[v1]</strong>"
+    ],
+    "query": [
+      [
+        [
+          "Instance-Optimal Quantum State Certification with Entangled Measurements"
+        ],
+        "10.1145/3798129.3800759"
+      ],
+      [
+        [
+          "Optimal Quality Certification"
+        ],
+        "10.1257/aeri.20190387"
+      ],
+      [
+        [
+          "Optimal Certification Design"
+        ],
+        "10.2139/ssrn.2204641"
+      ]
+    ],
+    "usage": "text only",
+    "locations": [
+      "sections/related_work.tex:34"
+    ]
+  },
+  "Wakili2025": {
+    "claim": "HITL-IoT review fields and reference release, corroborated by docs/audit/HITL-IoT Provenance Audit.md. Replay statistics are from TrajCert.",
+    "metadata_source": "https://api.datacite.org/dois/10.5281/zenodo.17862334",
+    "verified_entry": "@misc{Wakili2025,\n  author = {Wakili, Abubakar},\n  title = {{HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}},\n  year = {2025},\n  howpublished = {Zenodo, data set},\n  doi = {10.5281/zenodo.17862334}\n}",
+    "status": "published dataset",
+    "provenance": "https://zenodo.org/records/17862334/export/json",
+    "version": "Latest release in structured record. Metadata only, no dataset download.",
+    "doi_resolution": [
+      302,
+      "https://zenodo.org/doi/10.5281/zenodo.17862334"
+    ],
+    "registry": {
+      "titles": [
+        {
+          "title": "HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset"
+        }
+      ],
+      "publicationYear": 2025,
+      "doi": "10.5281/zenodo.17862334",
+      "types": {
+        "ris": "DATA",
+        "bibtex": "misc",
+        "citeproc": "dataset",
+        "schemaOrg": "Dataset",
+        "resourceType": "",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relationType": "IsVersionOf",
+          "relatedIdentifier": "10.5281/zenodo.17862333",
+          "relatedIdentifierType": "DOI"
+        }
+      ],
+      "url": "https://zenodo.org/doi/10.5281/zenodo.17862334",
+      "authors": [
+        "Wakili, Abubakar"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@misc{Wakili2025,\n  author = {Wakili, Abubakar},\n  title = {{HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}},\n  year = {2025},\n  howpublished = {Zenodo, data set},\n  doi = {10.5281/zenodo.17862334}\n}",
+    "locations": [
+      "main.tex:34",
+      "sections/results.tex:73"
+    ]
+  },
+  "yang2024": {
+    "file": "references_pdf/2024_Yang_NetworkAlertsSOC.pdf",
+    "source": "https://www.usenix.org/system/files/usenixsecurity24-yang-limin.pdf",
+    "version": "USENIX proceedings",
+    "identifier": "https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin",
+    "pages": 19,
+    "sha256": "5370116654815a819ab35bff01573234087733b07b0c2d7b75c2ee35dfab797d",
+    "status": "published",
+    "local": "references_pdf/2024_Yang_NetworkAlertsSOC.pdf",
+    "verified_entry": "@inproceedings{yang2024,\n  author = {Yang, Limin and Chen, Zhi and Wang, Chenkai and Zhang, Zhenning and Booma, Sushruth and Cao, Phuong and Adam, Constantin and Withers, Alexander and Kalbarczyk, Zbigniew and Iyer, Ravishankar K. and Wang, Gang},\n  title = {{True attacks, attack attempts, or benign triggers? An empirical measurement of network alerts in a security operations center}},\n  booktitle = {33rd USENIX Security Symposium},\n  publisher = {USENIX Association},\n  year = {2024},\n  pages = {1525--1542},\n  url = {https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin}\n}",
+    "metadata_source": "https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin",
+    "claim": "USENIX p. 1530 gives a maximum of 253 days for post-attack investigation in the subset of 28 attacks with timing data after 2016. The evidence concerns incidents at one centre. It cannot determine the missingness mechanism in a separate review cohort.",
+    "text_length": 100745,
+    "registry": [
+      "<meta name=\"citation_title\" content=\"True Attacks, Attack Attempts, or Benign Triggers? An Empirical Measurement of Network Alerts in a Security Operations Center\" />",
+      "<meta name=\"citation_author\" content=\"Limin Yang\" />",
+      "<meta name=\"citation_author\" content=\"Zhi Chen\" />",
+      "<meta name=\"citation_author\" content=\"Chenkai Wang\" />",
+      "<meta name=\"citation_author\" content=\"Zhenning Zhang\" />",
+      "<meta name=\"citation_author\" content=\"Sushruth Booma\" />",
+      "<meta name=\"citation_author\" content=\"Phuong Cao\" />",
+      "<meta name=\"citation_author\" content=\"Constantin Adam\" />",
+      "<meta name=\"citation_author\" content=\"Alexander Withers\" />",
+      "<meta name=\"citation_author\" content=\"Zbigniew Kalbarczyk\" />",
+      "<meta name=\"citation_author\" content=\"Ravishankar K. Iyer\" />",
+      "<meta name=\"citation_author\" content=\"Gang Wang\" />",
+      "<meta name=\"citation_publication_date\" content=\"2024\" />",
+      "<meta name=\"citation_conference_title\" content=\"33rd USENIX Security Symposium (USENIX Security 24)\" />",
+      "<meta name=\"citation_firstpage\" content=\"1525\" />",
+      "<meta name=\"citation_lastpage\" content=\"1542\" />",
+      "<meta name=\"citation_isbn\" content=\"978-1-939133-44-1\" />",
+      "<meta name=\"citation_pdf_url\" content=\"https://www.usenix.org/system/files/usenixsecurity24-yang-limin.pdf\" />"
+    ],
+    "usage": "numbered",
+    "current_entry": "@inproceedings{yang2024,\n  author = {Yang, Limin and Chen, Zhi and Wang, Chenkai and Zhang, Zhenning and Booma, Sushruth and Cao, Phuong and Adam, Constantin and Withers, Alexander and Kalbarczyk, Zbigniew and Iyer, Ravishankar K. and Wang, Gang},\n  title = {{True attacks, attack attempts, or benign triggers? An empirical measurement of network alerts in a security operations center}},\n  booktitle = {33rd USENIX Security Symposium},\n  publisher = {USENIX Association},\n  year = {2024},\n  pages = {1525--1542},\n  url = {https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin}\n}",
+    "locations": [
+      "main.tex:32"
+    ]
+  },
+  "botacin2025": {
+    "file": "references_pdf/2025_Botacin_MalwareLabelDelays.pdf",
+    "source": "https://marcusbotacin.github.io/files/label-delays.pdf",
+    "version": "Author copy, manuscript pagination",
+    "identifier": "10.1016/j.cose.2024.104122",
+    "pages": 26,
+    "sha256": "09b2c9d5949ec7067c7a2a1d5e4f1b7b816ab7f11ad4d44187ef4e3b87129106",
+    "status": "published",
+    "local": "references_pdf/2025_Botacin_MalwareLabelDelays.pdf",
+    "verified_entry": "@article{botacin2025,\n  author = {Botacin, Marcus and Gomes, Heitor},\n  title = {{Towards more realistic evaluations: The impact of label delays in malware detection pipelines}},\n  journal = {Computers \\& Security},\n  year = {2025},\n  volume = {148},\n  pages = {104122},\n  doi = {10.1016/j.cose.2024.104122}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.1016/j.cose.2024.104122",
+    "claim": "Section 5.5 and Figure 12 of the author copy compare label availability for drift detection in malware pipelines. The volume is January 2025 despite the 2024 DOI string.",
+    "text_length": 95748,
+    "doi_resolution": [
+      302,
+      "https://linkinghub.elsevier.com/retrieve/pii/S0167404824004279"
+    ],
+    "registry": {
+      "title": [
+        "Towards more realistic evaluations: The impact of label delays in malware detection pipelines"
+      ],
+      "container-title": [
+        "Computers &amp; Security"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "volume": "148",
+      "issue": null,
+      "page": "104122",
+      "article-number": "104122",
+      "DOI": "10.1016/j.cose.2024.104122",
+      "type": "journal-article",
+      "authors": [
+        "Marcus Botacin",
+        "Heitor Gomes"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{botacin2025,\n  author = {Botacin, Marcus and Gomes, Heitor},\n  title = {{Towards more realistic evaluations: The impact of label delays in malware detection pipelines}},\n  journal = {Computers \\& Security},\n  year = {2025},\n  volume = {148},\n  pages = {104122},\n  doi = {10.1016/j.cose.2024.104122}\n}",
+    "locations": [
+      "sections/related_work.tex:13"
+    ]
+  },
+  "holubenko2025": {
+    "file": "references_pdf/2025_Holubenko_AutonomousIoTDetection.pdf",
+    "source": "https://link.springer.com/content/pdf/10.1007/s10207-024-00926-9.pdf",
+    "version": "Publisher",
+    "identifier": "10.1007/s10207-024-00926-9",
+    "pages": 11,
+    "sha256": "dcdfecd898bc9500cf55287c9d4e97165de26843de835c04cb22094071a7762b",
+    "status": "published",
+    "local": "references_pdf/2025_Holubenko_AutonomousIoTDetection.pdf",
+    "verified_entry": "@article{holubenko2025,\n  author = {Holubenko, Vitalina and Gaspar, Diogo and Leal, R{\\'u}ben and Silva, Paulo},\n  title = {{Autonomous intrusion detection for IoT: a decentralized and privacy preserving approach}},\n  journal = {International Journal of Information Security},\n  year = {2025},\n  volume = {24},\n  number = {1},\n  pages = {7},\n  doi = {10.1007/s10207-024-00926-9}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.1007/s10207-024-00926-9",
+    "claim": "Sections 3.4.3 and 4.2, Table 9, describe combining local models and evaluating on Linux host data. Online 30 October 2024, assigned to 2025 volume 24, issue 1.",
+    "text_length": 48092,
+    "doi_resolution": [
+      302,
+      "https://link.springer.com/10.1007/s10207-024-00926-9"
+    ],
+    "registry": {
+      "title": [
+        "Autonomous intrusion detection for IoT: a decentralized and privacy preserving approach"
+      ],
+      "container-title": [
+        "International Journal of Information Security"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            30
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            2
+          ]
+        ]
+      },
+      "volume": "24",
+      "issue": "1",
+      "page": null,
+      "article-number": "7",
+      "DOI": "10.1007/s10207-024-00926-9",
+      "type": "journal-article",
+      "authors": [
+        "Vitalina Holubenko",
+        "Diogo Gaspar",
+        "Rúben Leal",
+        "Paulo Silva"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{holubenko2025,\n  author = {Holubenko, Vitalina and Gaspar, Diogo and Leal, R{\\'u}ben and Silva, Paulo},\n  title = {{Autonomous intrusion detection for IoT: a decentralized and privacy preserving approach}},\n  journal = {International Journal of Information Security},\n  year = {2025},\n  volume = {24},\n  number = {1},\n  pages = {7},\n  doi = {10.1007/s10207-024-00926-9}\n}",
+    "locations": [
+      "main.tex:32",
+      "sections/related_work.tex:10"
+    ]
+  },
+  "ciaramella2026": {
+    "file": "references_pdf/2026_Ciaramella_FederatedMobileMalware.pdf",
+    "source": "https://link.springer.com/content/pdf/10.1007/s10207-026-01268-4.pdf",
+    "version": "Publisher",
+    "identifier": "10.1007/s10207-026-01268-4",
+    "pages": 21,
+    "sha256": "6b5a3db87a72f58374d3859517033e5c04450c3961ead894673159c9a3a4df3e",
+    "status": "published",
+    "local": "references_pdf/2026_Ciaramella_FederatedMobileMalware.pdf",
+    "verified_entry": "@article{ciaramella2026,\n  author = {Ciaramella, Giovanni and Martinelli, Fabio and Santone, Antonella and Mercaldo, Francesco},\n  title = {{An explainable privacy-preserving method for mobile malware detection through federated machine learning}},\n  journal = {International Journal of Information Security},\n  year = {2026},\n  volume = {25},\n  number = {3},\n  pages = {102},\n  doi = {10.1007/s10207-026-01268-4}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.1007/s10207-026-01268-4",
+    "claim": "Figure 4 and the adjacent experimental setup show simulated heterogeneous partitions of Android applications among 20 clients. Published 28 May 2026.",
+    "text_length": 82262,
+    "doi_resolution": [
+      302,
+      "https://link.springer.com/10.1007/s10207-026-01268-4"
+    ],
+    "registry": {
+      "title": [
+        "An explainable privacy-preserving method for mobile malware detection through federated machine learning"
+      ],
+      "container-title": [
+        "International Journal of Information Security"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            28
+          ]
+        ]
+      },
+      "published-print": null,
+      "volume": "25",
+      "issue": "3",
+      "page": null,
+      "article-number": "102",
+      "DOI": "10.1007/s10207-026-01268-4",
+      "type": "journal-article",
+      "authors": [
+        "Giovanni Ciaramella",
+        "Fabio Martinelli",
+        "Antonella Santone",
+        "Francesco Mercaldo"
+      ]
+    },
+    "usage": "inactive",
+    "locations": []
+  },
+  "zhang2026": {
+    "file": "references_pdf/2026_Zhang_PredictionPoweredRiskMonitoring.pdf",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26g/zhang26g.pdf",
+    "version": "PMLR proceedings",
+    "identifier": "https://proceedings.mlr.press/v306/zhang26g.html",
+    "pages": 22,
+    "sha256": "6db8b9e17b46d89557bca1c0b8427766968ddc7fe8b9edbf426de48fcf730afa",
+    "status": "published",
+    "local": "references_pdf/2026_Zhang_PredictionPoweredRiskMonitoring.pdf",
+    "verified_entry": "@inproceedings{zhang2026,\n  author = {Zhang, Guangyi and Cai, Yunlong and Yu, Guanding and Simeone, Osvaldo},\n  title = {{Prediction-powered risk monitoring of deployed models for detecting harmful distribution shifts}},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {154241--154262},\n  year = {2026},\n  url = {https://proceedings.mlr.press/v306/zhang26g.html}\n}",
+    "metadata_source": "https://proceedings.mlr.press/v306/zhang26g.html",
+    "claim": "Equations 3–7 and the prediction-powered monitoring procedure define an excess-risk alarm relative to a source risk using labeled data and predictions on unlabeled examples. PMLR volume 306 gives the proceedings date as 29 September 2026.",
+    "text_length": 83286,
+    "registry": [
+      "<meta name=\"citation_publisher\" content=\"PMLR\"/>",
+      "<meta name=\"citation_title\" content=\"Prediction-Powered Risk Monitoring of Deployed Models for Detecting Harmful Distribution Shifts\"/>",
+      "<meta name=\"citation_language\" content=\"en\"/>",
+      "<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v306/zhang26g.html\"/>",
+      "<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26g/zhang26g.pdf\">",
+      "<meta name=\"citation_firstpage\" content=\"154241\">",
+      "<meta name=\"citation_lastpage\" content=\"154262\">",
+      "<meta name=\"citation_author\" content=\"Guangyi Zhang\">",
+      "<meta name=\"citation_author\" content=\"Yunlong Cai\">",
+      "<meta name=\"citation_author\" content=\"Guanding Yu\">",
+      "<meta name=\"citation_author\" content=\"Osvaldo Simeone\">",
+      "<meta name=\"citation_publication_date\" content=\"2026/09/29\">",
+      "<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_issn\" content=\"2640-3498\">"
+    ],
+    "usage": "numbered",
+    "current_entry": "@inproceedings{zhang2026,\n  author = {Zhang, Guangyi and Cai, Yunlong and Yu, Guanding and Simeone, Osvaldo},\n  title = {{Prediction-powered risk monitoring of deployed models for detecting harmful distribution shifts}},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {154241--154262},\n  year = {2026},\n  url = {https://proceedings.mlr.press/v306/zhang26g.html}\n}",
+    "locations": [
+      "sections/related_work.tex:15"
+    ]
+  },
+  "li2022": {
+    "file": "references_pdf/2022_Li_TrustCollaborativeDetection.pdf",
+    "source": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/266752604/hkkr_Surveying_Trust_based_Collaborative_Intrusion_Detection_State_of_the_Art_Challenges_and_Future_Directions.pdf",
+    "version": "DTU peer-reviewed manuscript",
+    "identifier": "10.1109/COMST.2021.3139052",
+    "pages": 27,
+    "sha256": "12f036268bde66720ab0bec8efb1643403b5ea32e4a0a521f9fae547ffd8e2cc",
+    "status": "published",
+    "local": "references_pdf/2022_Li_TrustCollaborativeDetection.pdf",
+    "verified_entry": "@article{li2022,\n  author = {Li, Wenjuan and Meng, Weizhi and Kwok, Lam For},\n  title = {{Surveying trust-based collaborative intrusion detection: State-of-the-art, challenges and future directions}},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  year = {2022},\n  volume = {24},\n  number = {1},\n  pages = {280--305},\n  doi = {10.1109/COMST.2021.3139052}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.1109/COMST.2021.3139052",
+    "claim": "The trust-management module, feedback aggregation and trust-model descriptions explain peer trust and use of reports. The IEEE volume is 2022 despite the 2021 DOI string.",
+    "text_length": 195787,
+    "doi_resolution": [
+      302,
+      "https://ieeexplore.ieee.org/document/9663537/"
+    ],
+    "registry": {
+      "title": [
+        "Surveying Trust-Based Collaborative Intrusion Detection: State-of-the-Art, Challenges and Future Directions"
+      ],
+      "container-title": [
+        "IEEE Communications Surveys &amp; Tutorials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "volume": "24",
+      "issue": "1",
+      "page": "280-305",
+      "article-number": null,
+      "DOI": "10.1109/comst.2021.3139052",
+      "type": "journal-article",
+      "authors": [
+        "Wenjuan Li",
+        "Weizhi Meng",
+        "Lam For Kwok"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{li2022,\n  author = {Li, Wenjuan and Meng, Weizhi and Kwok, Lam For},\n  title = {{Surveying trust-based collaborative intrusion detection: State-of-the-art, challenges and future directions}},\n  journal = {IEEE Communications Surveys \\& Tutorials},\n  year = {2022},\n  volume = {24},\n  number = {1},\n  pages = {280--305},\n  doi = {10.1109/COMST.2021.3139052}\n}",
+    "locations": [
+      "sections/related_work.tex:8"
+    ]
+  },
+  "ahmed2026": {
+    "file": "references_pdf/2026_Ahmed_LabelFreeMonitoring.pdf",
+    "source": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1928858/pdf",
+    "version": "Publisher",
+    "identifier": "10.3389/frai.2026.1928858",
+    "pages": 17,
+    "sha256": "96aba117c6c4fdae8e4b47d1e0c6839b24b80499a9cf21d31e645b0abaffbd47",
+    "status": "published",
+    "local": "references_pdf/2026_Ahmed_LabelFreeMonitoring.pdf",
+    "verified_entry": "@article{ahmed2026,\n  author = {Ahmed, Wali and Rahaman, Md Azizul and Roy, Pappu and Alam, Parves},\n  title = {{The dashboard says ``perfect:'' a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection}},\n  journal = {Frontiers in Artificial Intelligence},\n  year = {2026},\n  volume = {9},\n  pages = {1928858},\n  doi = {10.3389/frai.2026.1928858}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.3389/frai.2026.1928858",
+    "claim": "Page 9 reports predicted perfect target accuracy for a model with zero recall on all six tested attack families in a cross-year benchmark. Published 8 October 2026.",
+    "text_length": 73965,
+    "doi_resolution": [
+      302,
+      "https://www.frontiersin.org/articles/10.3389/frai.2026.1928858/full"
+    ],
+    "registry": {
+      "title": [
+        "The dashboard says “perfect:” a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection"
+      ],
+      "container-title": [
+        "Frontiers in Artificial Intelligence"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            8
+          ]
+        ]
+      },
+      "published-print": null,
+      "volume": "9",
+      "issue": null,
+      "page": null,
+      "article-number": "1928858",
+      "DOI": "10.3389/frai.2026.1928858",
+      "type": "journal-article",
+      "authors": [
+        "Wali Ahmed",
+        "Md Azizul Rahaman",
+        "Pappu Roy",
+        "Parves Alam"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{ahmed2026,\n  author = {Ahmed, Wali and Rahaman, Md Azizul and Roy, Pappu and Alam, Parves},\n  title = {{The dashboard says ``perfect:'' a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection}},\n  journal = {Frontiers in Artificial Intelligence},\n  year = {2026},\n  volume = {9},\n  pages = {1928858},\n  doi = {10.3389/frai.2026.1928858}\n}",
+    "locations": [
+      "sections/related_work.tex:15"
+    ]
+  },
+  "alotaibi2025": {
+    "file": "references_pdf/2025_Alotaibi_ImperfectMalwareLabels.pdf",
+    "source": "https://www.doc.ic.ac.uk/~maffeis/papers/ccs25.pdf",
+    "version": "Imperial author-hosted copy",
+    "identifier": "10.1145/3719027.3765197",
+    "pages": 15,
+    "sha256": "4ec93753cc0b0073b9d5f26d21be017742f847a40d48f6e868b310869ee07f7b",
+    "status": "published",
+    "local": "references_pdf/2025_Alotaibi_ImperfectMalwareLabels.pdf",
+    "verified_entry": "@inproceedings{alotaibi2025,\n  author = {Alotaibi, Fahad and Goodbrand, Euan and Maffeis, Sergio},\n  title = {{Deep learning from imperfectly labeled malware data}},\n  booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},\n  year = {2025},\n  publisher = {ACM},\n  pages = {3990--4004},\n  doi = {10.1145/3719027.3765197}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.1145/3719027.3765197",
+    "claim": "Sections 2 and 4, Figures 4 and 5 address training with noisy labels including those based on antivirus reports. The paper supplies no correction for errors in the IoT reference labels. ACM proceedings dated 19 November 2025.",
+    "text_length": 99061,
+    "doi_resolution": [
+      302,
+      "https://dl.acm.org/doi/10.1145/3719027.3765197"
+    ],
+    "registry": {
+      "title": [
+        "Deep Learning from Imperfectly Labeled Malware Data"
+      ],
+      "container-title": [
+        "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "volume": null,
+      "issue": null,
+      "page": "3990-4004",
+      "article-number": null,
+      "DOI": "10.1145/3719027.3765197",
+      "type": "proceedings-article",
+      "authors": [
+        "Fahad Alotaibi",
+        "Euan Goodbrand",
+        "Sergio Maffeis"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@inproceedings{alotaibi2025,\n  author = {Alotaibi, Fahad and Goodbrand, Euan and Maffeis, Sergio},\n  title = {{Deep learning from imperfectly labeled malware data}},\n  booktitle = {Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security},\n  year = {2025},\n  publisher = {ACM},\n  pages = {3990--4004},\n  doi = {10.1145/3719027.3765197}\n}",
+    "locations": [
+      "sections/related_work.tex:13"
+    ]
+  },
+  "oladele2026": {
+    "file": "references_pdf/2026_Oladele_PersonalizedFederatedIoT.pdf",
+    "source": "https://mdpi-res.com/IoT/IoT-07-00013/article_deploy/IoT-07-00013.pdf",
+    "version": "Publisher",
+    "identifier": "10.3390/iot7010013",
+    "pages": 32,
+    "sha256": "87cf1707444aa8346e18f0221aa1f4246a49ff449b6a1cf3df44d76be15fece4",
+    "status": "published",
+    "local": "references_pdf/2026_Oladele_PersonalizedFederatedIoT.pdf",
+    "verified_entry": "@article{oladele2026,\n  author = {Oladele, Daniel Ayo and Ige, Ayokunle and Agbo-Ajala, Olatunbosun and Ekundayo, Olufisayo and Thottempudi, Sree Ganesh and Sibiya, Malusi and Mnkandla, Ernest},\n  title = {{G-PFL-ID: Graph-driven personalized federated learning for unsupervised intrusion detection in non-IID IoT systems}},\n  journal = {IoT},\n  volume = {7},\n  number = {1},\n  pages = {13},\n  year = {2026},\n  doi = {10.3390/iot7010013}\n}",
+    "metadata_source": "https://api.crossref.org/works/10.3390/iot7010013",
+    "claim": "The two-stage model in Section 3 and personalization objective specify local fine-tuning on benign data. Official open PDF was available on the publisher asset host. Published 29 January 2026.",
+    "text_length": 117810,
+    "doi_resolution": [
+      302,
+      "https://www.mdpi.com/2624-831X/7/1/13"
+    ],
+    "registry": {
+      "title": [
+        "G-PFL-ID: Graph-Driven Personalized Federated Learning for Unsupervised Intrusion Detection in Non-IID IoT Systems"
+      ],
+      "container-title": [
+        "IoT"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            29
+          ]
+        ]
+      },
+      "published-print": null,
+      "volume": "7",
+      "issue": "1",
+      "page": "13",
+      "article-number": null,
+      "DOI": "10.3390/iot7010013",
+      "type": "journal-article",
+      "authors": [
+        "Daniel Ayo Oladele",
+        "Ayokunle Ige",
+        "Olatunbosun Agbo-Ajala",
+        "Olufisayo Ekundayo",
+        "Sree Ganesh Thottempudi",
+        "Malusi Sibiya",
+        "Ernest Mnkandla"
+      ]
+    },
+    "usage": "numbered",
+    "current_entry": "@article{oladele2026,\n  author = {Oladele, Daniel Ayo and Ige, Ayokunle and Agbo-Ajala, Olatunbosun and Ekundayo, Olufisayo and Thottempudi, Sree Ganesh and Sibiya, Malusi and Mnkandla, Ernest},\n  title = {{G-PFL-ID: Graph-driven personalized federated learning for unsupervised intrusion detection in non-IID IoT systems}},\n  journal = {IoT},\n  volume = {7},\n  number = {1},\n  pages = {13},\n  year = {2026},\n  doi = {10.3390/iot7010013}\n}",
+    "locations": [
+      "sections/related_work.tex:10"
+    ]
+  },
+  "bai2026": {
+    "status": "published",
+    "local": "references_pdf/2026_Bai_SelectiveObservation.pdf",
+    "verified_entry": "@article{bai2026,author={Bai, Siyang and Fang, Zheng and Chen, Jie},title={{Risk-Controlling Predictive Sets for Time-Series Events Under Selective Observation with Finite-Sample Guarantees}},journal={Axioms},year={2026},volume={15},number={9},pages={706},doi={10.3390/axioms15090706}}",
+    "metadata_source": "https://api.crossref.org/works/10.3390/axioms15090706",
+    "claim": "Assumptions 1 and 2, Theorem 1 and weighted estimator. Randomized audits give silent periods support. Weighting uses conditional ignorability and positivity.",
+    "version": "publisher PDF",
+    "source": "https://mdpi-res.com/d_attachment/axioms/axioms-15-00706/article_deploy/axioms-15-00706.pdf",
+    "sha256": "a626eb359ce700b797f17e2b6f3b58e5863e1a91fc0b5c520da3849a424be984",
+    "pages": 29,
+    "text_length": 82563,
+    "doi_resolution": [
+      302,
+      "https://www.mdpi.com/2075-1680/15/9/706"
+    ],
+    "registry": {
+      "title": [
+        "Risk-Controlling Predictive Sets for Time-Series Events Under Selective Observation with Finite-Sample Guarantees"
+      ],
+      "container-title": [
+        "Axioms"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            21
+          ]
+        ]
+      },
+      "published-print": null,
+      "volume": "15",
+      "issue": "9",
+      "page": "706",
+      "article-number": null,
+      "DOI": "10.3390/axioms15090706",
+      "type": "journal-article",
+      "authors": [
+        "Siyang Bai",
+        "Zheng Fang",
+        "Jie Chen"
+      ]
+    },
+    "usage": "numbered",
+    "locations": [
+      "sections/related_work.tex:18"
+    ],
+    "current_entry": "@article{bai2026,\n author={Bai, Siyang and Fang, Zheng and Chen, Jie},\n title={{Risk-Controlling Predictive Sets for Time-Series Events Under Selective Observation with Finite-Sample Guarantees}},\n journal={Axioms}, year={2026}, volume={15}, number={9}, pages={706}, doi={10.3390/axioms15090706}\n}"
+  },
+  "chen2025": {
+    "status": "published",
+    "local": "references_pdf/2025_Chen_SelectiveLabels.pdf",
+    "verified_entry": "@inproceedings{chen2025,author={Chen, Jian and Li, Zhehao and Mao, Xiaojie},title={{Learning with Selectively Labeled Data from Multiple Decision-makers}},booktitle={Proceedings of the 42nd International Conference on Machine Learning},series={Proceedings of Machine Learning Research},volume={267},pages={8480--8519},year={2025},publisher={PMLR},url={https://proceedings.mlr.press/v267/chen25al.html}}",
+    "metadata_source": "https://proceedings.mlr.press/v267/chen25al.html",
+    "claim": "Assumption 3.2, Section 5 and Theorem 5.2. Decision-maker assignment as instrument to bound label probabilities under selection, with implications for classification risk.",
+    "version": "publisher PDF",
+    "source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25al/chen25al.pdf",
+    "sha256": "3b351df51c23f40f0bfc8695b013637bbc0128242d67b9c34fd4dfc0e3b99e1b",
+    "pages": 40,
+    "text_length": 125117,
+    "registry": [
+      "<meta name=\"citation_publisher\" content=\"PMLR\"/>",
+      "<meta name=\"citation_title\" content=\"Learning with Selectively Labeled Data from Multiple Decision-makers\"/>",
+      "<meta name=\"citation_language\" content=\"en\"/>",
+      "<meta name=\"citation_abstract_html_url\" content=\"https://proceedings.mlr.press/v267/chen25al.html\"/>",
+      "<meta name=\"citation_pdf_url\" content=\"https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25al/chen25al.pdf\">",
+      "<meta name=\"citation_firstpage\" content=\"8480\">",
+      "<meta name=\"citation_lastpage\" content=\"8519\">",
+      "<meta name=\"citation_author\" content=\"Jian Chen\">",
+      "<meta name=\"citation_author\" content=\"Zhehao Li\">",
+      "<meta name=\"citation_author\" content=\"Xiaojie Mao\">",
+      "<meta name=\"citation_publication_date\" content=\"2025/10/06\">",
+      "<meta name=\"citation_inbook_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_conference_title\" content=\"International Conference on Machine Learning\"/>",
+      "<meta name=\"citation_issn\" content=\"2640-3498\">"
+    ],
+    "usage": "numbered",
+    "locations": [
+      "sections/related_work.tex:18"
+    ],
+    "current_entry": "@inproceedings{chen2025,\n author={Chen, Jian and Li, Zhehao and Mao, Xiaojie},\n title={{Learning with Selectively Labeled Data from Multiple Decision-makers}},\n booktitle={Proceedings of the 42nd International Conference on Machine Learning},\n series={Proceedings of Machine Learning Research}, volume={267}, pages={8480--8519}, year={2025}, publisher={PMLR},\n url={https://proceedings.mlr.press/v267/chen25al.html}\n}"
+  }
+}

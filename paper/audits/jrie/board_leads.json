@@ -1,0 +1,661 @@
+{
+  "Juan Carlos Augusto": [
+    [
+      [
+        2026,
+        11,
+        24
+      ],
+      [
+        "Engineering Context-Awareness for\u00a0Intelligent Environments"
+      ],
+      "10.1007/978-3-032-45236-8_16",
+      [
+        "Lecture Notes in Computer Science",
+        "Artificial Intelligence XLIII"
+      ]
+    ],
+    [
+      [
+        2024,
+        6,
+        14
+      ],
+      [
+        "Towards engineering higher quality intelligent environments: a multi case study approach"
+      ],
+      "10.1007/s11219-024-09678-0",
+      [
+        "Software Quality Journal"
+      ]
+    ],
+    [
+      [
+        2024,
+        6,
+        12
+      ],
+      [
+        "Generating Data in an Intelligent Environment and Systematically Predicting User Activity via Bluetooth Low Energy Beacons and Machine Learning"
+      ],
+      "10.3233/aise240030",
+      [
+        "Ambient Intelligence and Smart Environments",
+        "Intelligent Environments 2024: Combined Proceedings of Workshops and Demos &amp; Videos Session"
+      ]
+    ]
+  ],
+  "Antonio Coronato": [
+    [
+      [
+        2026,
+        9,
+        19
+      ],
+      [
+        "6G-Enabled FANET\u2013IoT Framework for Intelligent Watershed Monitoring Using Multi-Agent Deep Reinforcement Learning"
+      ],
+      "10.3390/s26185922",
+      [
+        "Sensors"
+      ]
+    ],
+    [
+      [
+        2026,
+        7,
+        10
+      ],
+      [
+        "A Hybrid Cognitive Radio and Multi-Agent Reinforcement Learning Framework for Jamming Resilience in Integrated FANET\u2013IoT\u2013IoV Systems"
+      ],
+      "10.3390/automation7040108",
+      [
+        "Automation"
+      ]
+    ],
+    [
+      [
+        2026,
+        2,
+        18
+      ],
+      [
+        "A Comprehensive Survey of Blockchain Applications in Communication Networks"
+      ],
+      "10.21203/rs.3.rs-8622215/v1",
+      null
+    ],
+    [
+      [
+        2025,
+        5,
+        8
+      ],
+      [
+        "Enhancing Autonomous Vehicle Navigation at Complex Junctions Using LIDAR and YOLOv5-Based Detection"
+      ],
+      "10.20944/preprints202505.0619.v1",
+      null
+    ],
+    [
+      [
+        2025
+      ],
+      [
+        "From the Monitor Background to the Virtual Therapeutic Field: Giving Voice to Images"
+      ],
+      "10.1007/978-3-031-92225-1_11",
+      [
+        "European Family Therapy Association Series",
+        "Handbook of Online Systemic Therapy, Supervision, and Training"
+      ]
+    ],
+    [
+      [
+        2024,
+        9
+      ],
+      [
+        "Preface to the 10th Anniversary Issue: Journal of Reliable Intelligent Environments"
+      ],
+      "10.1007/s40860-024-00237-9",
+      [
+        "Journal of Reliable Intelligent Environments"
+      ]
+    ],
+    [
+      [
+        2024,
+        8,
+        27
+      ],
+      [
+        "Enhancing Diagnostic Accuracy for Skin Cancer and COVID-19 Detection: A Comparative Study Using a Stacked Ensemble Method"
+      ],
+      "10.3390/technologies12090142",
+      [
+        "Technologies"
+      ]
+    ],
+    [
+      [
+        2024,
+        4,
+        28
+      ],
+      [
+        "A Hybrid Multi-Agent Reinforcement Learning Approach for Spectrum Sharing in Vehicular Networks"
+      ],
+      "10.3390/fi16050152",
+      [
+        "Future Internet"
+      ]
+    ]
+  ],
+  "Mai Abdelhakim": [
+    [
+      [
+        2026,
+        10
+      ],
+      [
+        "Trust-Based Localization of Compromised Meters in EV-Integrated Smart Grids Under Energy Theft Attacks"
+      ],
+      "10.1109/smartgridcomm69338.2026.11801176",
+      [
+        "2026 IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)"
+      ]
+    ],
+    [
+      [
+        2025,
+        11,
+        12
+      ],
+      [
+        "Detection of Blacktopped Counterfeit ICs Using Surface Texture Analysis"
+      ],
+      "10.1109/tps-isa67132.2025.00048",
+      [
+        "2025 IEEE 7th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)"
+      ]
+    ],
+    [
+      [
+        2025,
+        2
+      ],
+      [
+        "BLE-based sensors for privacy-enabled contagious disease monitoring with zero trust architecture"
+      ],
+      "10.1016/j.adhoc.2024.103693",
+      [
+        "Ad Hoc Networks"
+      ]
+    ],
+    [
+      [
+        2025
+      ],
+      [
+        "TAU: Trust via\u00a0Asynchronous Updates for\u00a0Satellite Network Resiliency"
+      ],
+      "10.1007/978-3-031-95761-1_15",
+      [
+        "Lecture Notes in Computer Science",
+        "Applied Cryptography and Network Security"
+      ]
+    ],
+    [
+      [
+        2024,
+        10,
+        28
+      ],
+      [
+        "Unsupervised Approach for Electricity Theft Detection Combining Recurrent Neural Networks and Rule-Based Policy"
+      ],
+      "10.1109/tps-isa62245.2024.00018",
+      [
+        "2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)"
+      ]
+    ],
+    [
+      [
+        2024,
+        6,
+        9
+      ],
+      [
+        "Is Machine Learning the Best Option for Network Routing?"
+      ],
+      "10.1109/icc51166.2024.10622335",
+      [
+        "ICC 2024 - IEEE International Conference on Communications"
+      ]
+    ]
+  ],
+  "Domenico Cotroneo": [
+    [
+      [
+        2027,
+        4
+      ],
+      [
+        "CWE-aware calibration and fusion of open source static analysis tools for vulnerability detection"
+      ],
+      "10.1016/j.jss.2026.113202",
+      [
+        "Journal of Systems and Software"
+      ]
+    ],
+    [
+      [
+        2026,
+        11
+      ],
+      [
+        "SereBench: Adversarial robustness benchmarking for security and reliability event classification in networked railway cyber\u2013physical systems"
+      ],
+      "10.1016/j.comnet.2026.112775",
+      [
+        "Computer Networks"
+      ]
+    ],
+    [
+      [
+        2026,
+        4
+      ],
+      [
+        "Machine learning for software aging detection: A systematic mapping study"
+      ],
+      "10.1016/j.jss.2025.112715",
+      [
+        "Journal of Systems and Software"
+      ]
+    ],
+    [
+      [
+        2026,
+        2,
+        18
+      ],
+      [
+        "SereWay: Toward SEcurity and REliability Benchmarking for the RailWAY IIoT"
+      ],
+      "10.1007/s10922-025-10026-1",
+      [
+        "Journal of Network and Systems Management"
+      ]
+    ],
+    [
+      [
+        2026,
+        2
+      ],
+      [
+        "Elevating Cyber Threat Intelligence against disinformation campaigns with LLM-based concept extraction and the FakeCTI dataset"
+      ],
+      "10.1016/j.jss.2025.112660",
+      [
+        "Journal of Systems and Software"
+      ]
+    ],
+    [
+      [
+        2026
+      ],
+      [
+        "CWE-Aware Calibration and Fusion of Open Source Static Analysis Tools for Vulnerability Detection"
+      ],
+      "10.2139/ssrn.7113580",
+      null
+    ],
+    [
+      [
+        2025,
+        11
+      ],
+      [
+        "COSMOS: A Fault Injection Framework to Assess Hardware-Assisted Hypervisors"
+      ],
+      "10.1109/tdsc.2025.3597103",
+      [
+        "IEEE Transactions on Dependable and Secure Computing"
+      ]
+    ],
+    [
+      [
+        2025,
+        6,
+        23
+      ],
+      [
+        "Generative AI in Cybersecurity: Generating Offensive Code from Natural Language"
+      ],
+      "10.1109/dsn-s65789.2025.00059",
+      [
+        "2025 55th Annual IEEE/IFIP International Conference on Dependable Systems and Networks - Supplemental Volume (DSN-S)"
+      ]
+    ]
+  ],
+  "Fumio Machida": [
+    [
+      [
+        2027,
+        1
+      ],
+      [
+        "Dynamic adaptive task offloading for UAV-based road traffic monitoring"
+      ],
+      "10.1016/j.future.2026.108750",
+      [
+        "Future Generation Computer Systems"
+      ]
+    ],
+    [
+      [
+        2027
+      ],
+      [
+        "Improving Dependability of VM-Based Multi-Domain Service Function Chain: A Semi-Markov Modeling Approach"
+      ],
+      "10.1109/tnsm.2026.3752685",
+      [
+        "IEEE Transactions on Network and Service Management"
+      ]
+    ],
+    [
+      [
+        2026,
+        6,
+        22
+      ],
+      [
+        "AdROD: Adaptive Redundancy for Object Detection in Autonomous Driving"
+      ],
+      "10.1109/dsn-w70714.2026.00043",
+      [
+        "2026 56th Annual IEEE International Conference on Dependable Systems and Networks Workshops (DSN-W)"
+      ]
+    ],
+    [
+      [
+        2026,
+        4
+      ],
+      [
+        "On Metaverse Application Dependability Analysis"
+      ],
+      "10.1109/tcc.2026.3672194",
+      [
+        "IEEE Transactions on Cloud Computing"
+      ]
+    ],
+    [
+      [
+        2026,
+        4
+      ],
+      [
+        "Machine learning for software aging detection: A systematic mapping study"
+      ],
+      "10.1016/j.jss.2025.112715",
+      [
+        "Journal of Systems and Software"
+      ]
+    ],
+    [
+      [
+        2026,
+        3,
+        15
+      ],
+      [
+        "Performance Analysis of Energy-Efficient Reliable AIoT System Architectures"
+      ],
+      "10.62762/jss.2025.386670",
+      [
+        "Journal of Systems Scalability"
+      ]
+    ],
+    [
+      [
+        2026,
+        1
+      ],
+      [
+        "SPADE: Simulator-assisted Performability Design for UAV-based monitoring systems"
+      ],
+      "10.1016/j.future.2025.107967",
+      [
+        "Future Generation Computer Systems"
+      ]
+    ],
+    [
+      [
+        2026
+      ],
+      [
+        "Distributed Performability Optimization for Multi-UAV Road Traffic Monitoring"
+      ],
+      "10.5220/0014467700004052",
+      [
+        "Proceedings of the 18th International Conference on Agents and Artificial Intelligence"
+      ]
+    ]
+  ],
+  "Paulo Maciel": [],
+  "Elena Troubitsyna": [
+    [
+      [
+        2026,
+        8,
+        3
+      ],
+      [
+        "Integrating Graphical and Formal Modelling to Analyse the Impact of Cyberattacks on Safety of Networked Control Systems"
+      ],
+      "10.3390/systems14080936",
+      [
+        "Systems"
+      ]
+    ],
+    [
+      [
+        2025,
+        11,
+        11
+      ],
+      [
+        "Formal Modelling of Fault Tolerant Robotic Missions"
+      ],
+      "10.1007/978-981-95-4213-0_21",
+      [
+        "Lecture Notes in Computer Science",
+        "Formal Methods and Software Engineering"
+      ]
+    ],
+    [
+      [
+        2025,
+        9,
+        29
+      ],
+      [
+        "Modelling Collaborative Resilient Behavior of Multi-Agent Systems"
+      ],
+      "10.1109/acsos-c66519.2025.00044",
+      [
+        "2025 IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C)"
+      ]
+    ],
+    [
+      [
+        2025,
+        7,
+        8
+      ],
+      [
+        "Towards Supporting Modelling of Fault Tolerant Behaviour Using Behaviour Trees"
+      ],
+      "10.1109/compsac65507.2025.00196",
+      [
+        "2025 IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)"
+      ]
+    ],
+    [
+      [
+        2024,
+        7,
+        2
+      ],
+      [
+        "Goal-Oriented Modeling in Fault Tolerant Service-Oriented Multi-Agent Systems"
+      ],
+      "10.1109/compsac61105.2024.00242",
+      [
+        "2024 IEEE 48th Annual Computers, Software, and Applications Conference (COMPSAC)"
+      ]
+    ],
+    [
+      [
+        2024
+      ],
+      [
+        "Formal Analysis of\u00a0Interactions Between Safety and\u00a0Security Requirements"
+      ],
+      "10.1007/978-3-031-66673-5_8",
+      [
+        "Lecture Notes in Computer Science",
+        "The Practice of Formal Methods"
+      ]
+    ],
+    [
+      [
+        2024
+      ],
+      [
+        "Automating an\u00a0Integrated Model-Driven Approach to\u00a0Analysing the\u00a0Impact of\u00a0Cyberattacks on\u00a0Safety"
+      ],
+      "10.1007/978-3-031-68738-9_5",
+      [
+        "Lecture Notes in Computer Science",
+        "Computer Safety, Reliability, and Security. SAFECOMP 2024 Workshops"
+      ]
+    ]
+  ],
+  "Carlo Vallati": [
+    [
+      [
+        2026,
+        9
+      ],
+      [
+        "FLOREA: Energy-Efficient NFV-enabled IoT Deployments Placement"
+      ],
+      "10.1109/swc69865.2026.11763846",
+      [
+        "2026 IEEE Smart World Congress (SWC)"
+      ]
+    ],
+    [
+      [
+        2026,
+        6,
+        15
+      ],
+      [
+        "Pirates of the GNSS: Antipiracy and Antispoofing Security for Augmented GNSS Services"
+      ],
+      "10.1109/jiot.2026.3678187",
+      [
+        "IEEE Internet of Things Journal"
+      ]
+    ],
+    [
+      [
+        2026,
+        6
+      ],
+      [
+        "Enabling the Cloud-to-Autonomous-Vehicles continuum for future Industrial IoT Applications: the CAVIA approach"
+      ],
+      "10.1109/smartcomp-companion70724.2026.00056",
+      [
+        "2026 IEEE International Conference on Smart Computing Workshops and Other Affiliated events (SmartComp Companion)"
+      ]
+    ],
+    [
+      [
+        2026,
+        6
+      ],
+      [
+        "Edge-Based PPE Detection for Urban Construction Under Realistic Visual Conditions"
+      ],
+      "10.1109/smartcomp-companion70724.2026.00064",
+      [
+        "2026 IEEE International Conference on Smart Computing Workshops and Other Affiliated events (SmartComp Companion)"
+      ]
+    ],
+    [
+      [
+        2026,
+        3,
+        16
+      ],
+      [
+        "Using Foundation Models to Forecast the Workload of Edge Network Functions for Green Computing"
+      ],
+      "10.1109/percomworkshops68308.2026.11585396",
+      [
+        "2026 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)"
+      ]
+    ],
+    [
+      [
+        2025,
+        12,
+        15
+      ],
+      [
+        "The Smart Mattress Cover System: A Compact Textile-Based System for Daily Monitoring of Sleep-Related Parameters"
+      ],
+      "10.1109/jsen.2025.3625284",
+      [
+        "IEEE Sensors Journal"
+      ]
+    ],
+    [
+      [
+        2025,
+        12,
+        11
+      ],
+      [
+        "Improving Accuracy in Industrial Safety Monitoring: Combine UWB Localization and AI-Based Image Analysis"
+      ],
+      "10.3390/jsan14060118",
+      [
+        "Journal of Sensor and Actuator Networks"
+      ]
+    ],
+    [
+      [
+        2025,
+        12
+      ],
+      [
+        "Video-Based Human-Posture Monitoring From RGB-D Cameras"
+      ],
+      "10.1109/tai.2025.3566926",
+      [
+        "IEEE Transactions on Artificial Intelligence"
+      ]
+    ]
+  ],
+  "Liudong Xing": []
+}

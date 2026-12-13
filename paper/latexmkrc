@@ -1,5 +1,5 @@
 # Build from this directory with: latexmk main.tex
-# Springer SVJour3, its global options and spmpsci live in template/.
+# Official Springer Nature class and numerical basic bibliography style.
 $pdf_mode = 1;
 ensure_path('TEXINPUTS', './template//');
 ensure_path('BSTINPUTS', './template//');

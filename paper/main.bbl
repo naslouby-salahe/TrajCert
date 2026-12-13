@@ -1,206 +1,211 @@
-\begin{thebibliography}{10}
+\begin{thebibliography}{35}
+\providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{{#1}}
 \providecommand{\urlprefix}{URL }
-\expandafter\ifx\csname urlstyle\endcsname\relax
-  \providecommand{\doi}[1]{DOI~\discretionary{}{}{}#1}\else
-  \providecommand{\doi}{DOI~\discretionary{}{}{}\begingroup
-  \urlstyle{rm}\Url}\fi
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
 
-\bibitem{ahmed2026}
-Ahmed, W., Rahaman, M.A., Roy, P., Alam, P.: {The dashboard says ``perfect:'' a
+\bibitem[{Ahmed et~al.(2026)Ahmed, Rahaman, Roy, and Alam}]{ahmed2026}
+Ahmed W, Rahaman MA, Roy P, et~al (2026) {The dashboard says ``perfect:'' a
   systematic audit of label-free model monitoring and test-time adaptation
-  under temporal distribution shift in network intrusion detection}.
-\newblock Frontiers in Artificial Intelligence \textbf{9}, 1928858 (2026).
-\newblock \doi{10.3389/frai.2026.1928858}
+  under temporal distribution shift in network intrusion detection}. Frontiers
+  in Artificial Intelligence 9:1928858. \doi{10.3389/frai.2026.1928858}
 
-\bibitem{alotaibi2025}
-Alotaibi, F., Goodbrand, E., Maffeis, S.: {Deep learning from imperfectly
-  labeled malware data}.
-\newblock In: Proceedings of the 2025 ACM SIGSAC Conference on Computer and
-  Communications Security, pp. 3990--4004. ACM (2025).
-\newblock \doi{10.1145/3719027.3765197}
+\bibitem[{Alotaibi et~al.(2025)Alotaibi, Goodbrand, and Maffeis}]{alotaibi2025}
+Alotaibi F, Goodbrand E, Maffeis S (2025) {Deep learning from imperfectly
+  labeled malware data}. In: Proceedings of the 2025 ACM SIGSAC Conference on
+  Computer and Communications Security. ACM, pp 3990--4004,
+  \doi{10.1145/3719027.3765197}
 
-\bibitem{botacin2025}
-Botacin, M., Gomes, H.: {Towards more realistic evaluations: The impact of
-  label delays in malware detection pipelines}.
-\newblock Computers \& Security \textbf{148}, 104122 (2025).
-\newblock \doi{10.1016/j.cose.2024.104122}
+\bibitem[{Bai et~al.(2026)Bai, Fang, and Chen}]{bai2026}
+Bai S, Fang Z, Chen J (2026) {Risk-Controlling Predictive Sets for Time-Series
+  Events Under Selective Observation with Finite-Sample Guarantees}. Axioms
+  15(9):706. \doi{10.3390/axioms15090706}
 
-\bibitem{ciaramella2026}
-Ciaramella, G., Martinelli, F., Santone, A., Mercaldo, F.: {An explainable
-  privacy-preserving method for mobile malware detection through federated
-  machine learning}.
-\newblock International Journal of Information Security \textbf{25}(3), 102
-  (2026).
-\newblock \doi{10.1007/s10207-026-01268-4}
+\bibitem[{Botacin and Gomes(2025)}]{botacin2025}
+Botacin M, Gomes H (2025) {Towards more realistic evaluations: The impact of
+  label delays in malware detection pipelines}. Computers \& Security
+  148:104122. \doi{10.1016/j.cose.2024.104122}
 
-\bibitem{clopper1934}
-Clopper, C.J., Pearson, E.S.: {The use of confidence or fiducial limits
-  illustrated in the case of the binomial}.
-\newblock Biometrika \textbf{26}(4), 404--413 (1934).
-\newblock \doi{10.1093/biomet/26.4.404}
+\bibitem[{Cevallos-Moreno et~al.(2026)Cevallos-Moreno, Rizzardi, Sicari, and
+  Coen-Porisini}]{acid}
+Cevallos-Moreno JF, Rizzardi A, Sicari S, et~al (2026) {ACID: beta-testing
+  active inference for active cyber-defence}. Journal of Reliable Intelligent
+  Environments 12(4):14. \doi{10.1007/s40860-026-00278-2}
 
-\bibitem{cortinovis2026}
-Cortinovis, S., Kilian, V., Caron, F.: {Confidence sequences with informative,
-  bounded-influence priors}.
-\newblock Electronic Journal of Statistics \textbf{20}(2), 4727--4762 (2026).
-\newblock \doi{10.1214/26-ejs2575}
+\bibitem[{Chen et~al.(2025)Chen, Li, and Mao}]{chen2025}
+Chen J, Li Z, Mao X (2025) {Learning with Selectively Labeled Data from
+  Multiple Decision-makers}. In: Proceedings of the 42nd International
+  Conference on Machine Learning, Proceedings of Machine Learning Research, vol
+  267. PMLR, pp 8480--8519,
+  \urlprefix\url{https://proceedings.mlr.press/v267/chen25al.html}
 
-\bibitem{dalygrafstein2026}
-Daly-Grafstein, D., Gustafson, P.: {Partial identification with categorical
-  data and nonignorable missing outcomes}.
-\newblock Canadian Journal of Statistics \textbf{54}(3), e70037 (2026).
-\newblock \doi{10.1002/cjs.70037}
+\bibitem[{Clopper and Pearson(1934)}]{clopper1934}
+Clopper CJ, Pearson ES (1934) {The use of confidence or fiducial limits
+  illustrated in the case of the binomial}. Biometrika 26(4):404--413.
+  \doi{10.1093/biomet/26.4.404}
 
-\bibitem{eggen2026}
-Eggen, B., van~der Pas, S.L., van~der Vaart, A.W.: {Bayesian sensitivity
-  analysis for a missing data model}.
-\newblock Electronic Journal of Statistics \textbf{20}(2), 3546--3581 (2026).
-\newblock \doi{10.1214/26-ejs2568}
+\bibitem[{Cortinovis et~al.(2026)Cortinovis, Kilian, and
+  Caron}]{cortinovis2026}
+Cortinovis S, Kilian V, Caron F (2026) {Confidence sequences with informative,
+  bounded-influence priors}. Electronic Journal of Statistics 20(2):4727--4762.
+  \doi{10.1214/26-ejs2575}
 
-\bibitem{safe2024}
-Gr{\"u}nwald, P., de~Heide, R., Koolen, W.: {Safe testing}.
-\newblock Journal of the Royal Statistical Society Series B: Statistical
-  Methodology \textbf{86}(5), 1091--1128 (2024).
-\newblock \doi{10.1093/jrsssb/qkae011}
+\bibitem[{Daly-Grafstein and Gustafson(2026)}]{dalygrafstein2026}
+Daly-Grafstein D, Gustafson P (2026) {Partial identification with categorical
+  data and nonignorable missing outcomes}. Canadian Journal of Statistics
+  54(3):e70037. \doi{10.1002/cjs.70037}
 
-\bibitem{holubenko2025}
-Holubenko, V., Gaspar, D., Leal, R., Silva, P.: {Autonomous intrusion detection
-  for IoT: a decentralized and privacy preserving approach}.
-\newblock International Journal of Information Security \textbf{24}(1), 7
-  (2025).
-\newblock \doi{10.1007/s10207-024-00926-9}
+\bibitem[{Eggen et~al.(2026)Eggen, van~der Pas, and van~der Vaart}]{eggen2026}
+Eggen B, van~der Pas SL, van~der Vaart AW (2026) {Bayesian sensitivity analysis
+  for a missing data model}. Electronic Journal of Statistics 20(2):3546--3581.
+  \doi{10.1214/26-ejs2568}
 
-\bibitem{howard2021}
-Howard, S.R., Ramdas, A., McAuliffe, J., Sekhon, J.: {Time-uniform,
-  nonparametric, nonasymptotic confidence sequences}.
-\newblock The Annals of Statistics \textbf{49}(2), 1055--1080 (2021).
-\newblock \doi{10.1214/20-aos1991}
+\bibitem[{Gr{\"u}nwald et~al.(2024)Gr{\"u}nwald, de~Heide, and
+  Koolen}]{safe2024}
+Gr{\"u}nwald P, de~Heide R, Koolen W (2024) {Safe testing}. Journal of the
+  Royal Statistical Society Series B: Statistical Methodology 86(5):1091--1128.
+  \doi{10.1093/jrsssb/qkae011}
 
-\bibitem{jiang2018}
-Jiang, Z., Ding, P.: {Using missing types to improve partial identification
-  with application to a study of HIV prevalence in Malawi}.
-\newblock The Annals of Applied Statistics \textbf{12}(3), 1831--1852 (2018).
-\newblock \doi{10.1214/17-aoas1133}
+\bibitem[{Holubenko et~al.(2025)Holubenko, Gaspar, Leal, and
+  Silva}]{holubenko2025}
+Holubenko V, Gaspar D, Leal R, et~al (2025) {Autonomous intrusion detection for
+  IoT: a decentralized and privacy preserving approach}. International Journal
+  of Information Security 24(1):7. \doi{10.1007/s10207-024-00926-9}
 
-\bibitem{jiang2023}
-Jiang, Z., Wei, L., Kocaoglu, M.: {Approximate Causal Effect Identification
-  under Weak Confounding}.
-\newblock In: Proceedings of the 40th International Conference on Machine
-  Learning, \emph{Proceedings of Machine Learning Research}, vol. 202, pp.
-  15125--15143. PMLR (2023).
-\newblock \urlprefix\url{https://proceedings.mlr.press/v202/jiang23h.html}
+\bibitem[{Howard et~al.(2021)Howard, Ramdas, McAuliffe, and
+  Sekhon}]{howard2021}
+Howard SR, Ramdas A, McAuliffe J, et~al (2021) {Time-uniform, nonparametric,
+  nonasymptotic confidence sequences}. The Annals of Statistics
+  49(2):1055--1080. \doi{10.1214/20-aos1991}
 
-\bibitem{jin2026}
-Jin, Y., Ren, Z., Zhou, Z.: {Sensitivity analysis under the {$f$}-sensitivity
-  model: A distributional robustness perspective}.
-\newblock Operations Research \textbf{74}(2), 860--878 (2026).
-\newblock \doi{10.1287/opre.2023.0001}
+\bibitem[{Islam et~al.(2025)Islam, Basheer, Papastergiou, Ciampi, and
+  Silvestri}]{islam}
+Islam S, Basheer N, Papastergiou S, et~al (2025) {Intelligent dynamic
+  cybersecurity risk management framework with explainability and
+  interpretability of AI models for enhancing security and resilience of
+  digital infrastructure}. Journal of Reliable Intelligent Environments
+  11(3):12. \doi{10.1007/s40860-025-00253-3}
 
-\bibitem{johansson2017}
-Johansson, F.: {Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval
-  Arithmetic}.
-\newblock IEEE Transactions on Computers \textbf{66}(8), 1281--1292 (2017).
-\newblock \doi{10.1109/TC.2017.2690633}
+\bibitem[{Jiang and Ding(2018)}]{jiang2018}
+Jiang Z, Ding P (2018) {Using missing types to improve partial identification
+  with application to a study of HIV prevalence in Malawi}. The Annals of
+  Applied Statistics 12(3):1831--1852. \doi{10.1214/17-aoas1133}
 
-\bibitem{jung2026}
-Jung, Y., Kang, B.: {Information-Theoretic Causal Bounds under Unmeasured
-  Confounding}.
-\newblock In: Proceedings of the Fifth Conference on Causal Learning and
-  Reasoning, \emph{Proceedings of Machine Learning Research}, vol. 323, pp.
-  1656--1692. PMLR (2026).
-\newblock \urlprefix\url{https://proceedings.mlr.press/v323/jung26a.html}
+\bibitem[{Jiang et~al.(2023)Jiang, Wei, and Kocaoglu}]{jiang2023}
+Jiang Z, Wei L, Kocaoglu M (2023) {Approximate Causal Effect Identification
+  under Weak Confounding}. In: Proceedings of the 40th International Conference
+  on Machine Learning, Proceedings of Machine Learning Research, vol 202. PMLR,
+  pp 15125--15143,
+  \urlprefix\url{https://proceedings.mlr.press/v202/jiang23h.html}
 
-\bibitem{li2022}
-Li, W., Meng, W., Kwok, L.F.: {Surveying trust-based collaborative intrusion
-  detection: State-of-the-art, challenges and future directions}.
-\newblock IEEE Communications Surveys \& Tutorials \textbf{24}(1), 280--305
-  (2022).
-\newblock \doi{10.1109/COMST.2021.3139052}
+\bibitem[{Jin et~al.(2026)Jin, Ren, and Zhou}]{jin2026}
+Jin Y, Ren Z, Zhou Z (2026) {Sensitivity analysis under the {$f$}-sensitivity
+  model: A distributional robustness perspective}. Operations Research
+  74(2):860--878. \doi{10.1287/opre.2023.0001}
 
-\bibitem{lindon2026}
-Lindon, M., Kallus, N.: {Design-Based Anytime-Valid Inference for Randomized
-  Experiments with Delayed Outcomes and Staggered Entry}.
-\newblock In: Proceedings of the 43rd International Conference on Machine
-  Learning, \emph{Proceedings of Machine Learning Research}, vol. 306, pp.
-  75193--75210. PMLR (2026).
-\newblock \urlprefix\url{https://proceedings.mlr.press/v306/lindon26a.html}
+\bibitem[{Johansson(2017)}]{johansson2017}
+Johansson F (2017) {Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval
+  Arithmetic}. IEEE Transactions on Computers 66(8):1281--1292.
+  \doi{10.1109/TC.2017.2690633}
 
-\bibitem{lindon2022}
-Lindon, M., Malek, A.: {Anytime-Valid Inference for Multinomial Count Data}.
-\newblock In: Advances in Neural Information Processing Systems, vol.~35, pp.
-  2817--2831 (2022).
-\newblock \doi{10.52202/068431-0204}
+\bibitem[{Jung and Kang(2026)}]{jung2026}
+Jung Y, Kang B (2026) {Information-Theoretic Causal Bounds under Unmeasured
+  Confounding}. In: Proceedings of the Fifth Conference on Causal Learning and
+  Reasoning, Proceedings of Machine Learning Research, vol 323. PMLR, pp
+  1656--1692, \urlprefix\url{https://proceedings.mlr.press/v323/jung26a.html}
 
-\bibitem{miao2025}
-Miao, W., Li, X., Zhang, P., Sun, B.: {A stableness of resistance model for
-  nonresponse adjustment with callback data}.
-\newblock Journal of the Royal Statistical Society Series B: Statistical
-  Methodology \textbf{87}(2), 433--456 (2025).
-\newblock \doi{10.1093/jrsssb/qkae097}
+\bibitem[{Li et~al.(2022)Li, Meng, and Kwok}]{li2022}
+Li W, Meng W, Kwok LF (2022) {Surveying trust-based collaborative intrusion
+  detection: State-of-the-art, challenges and future directions}. IEEE
+  Communications Surveys \& Tutorials 24(1):280--305.
+  \doi{10.1109/COMST.2021.3139052}
 
-\bibitem{oladele2026}
-Oladele, D.A., Ige, A., Agbo-Ajala, O., Ekundayo, O., Thottempudi, S.G.,
-  Sibiya, M., Mnkandla, E.: {G-PFL-ID: Graph-driven personalized federated
-  learning for unsupervised intrusion detection in non-IID IoT systems}.
-\newblock IoT \textbf{7}(1), 13 (2026).
-\newblock \doi{10.3390/iot7010013}
+\bibitem[{Lindon and Kallus(2026)}]{lindon2026}
+Lindon M, Kallus N (2026) {Design-Based Anytime-Valid Inference for Randomized
+  Experiments with Delayed Outcomes and Staggered Entry}. In: Proceedings of
+  the 43rd International Conference on Machine Learning, Proceedings of Machine
+  Learning Research, vol 306. PMLR, pp 75193--75210,
+  \urlprefix\url{https://proceedings.mlr.press/v306/lindon26a.html}
 
-\bibitem{ramdas2023}
-Ramdas, A., Grünwald, P., Vovk, V., Shafer, G.: {Game-Theoretic Statistics and
-  Safe Anytime-Valid Inference}.
-\newblock Statistical Science \textbf{38}(4), 576--601 (2023).
-\newblock \doi{10.1214/23-sts894}
+\bibitem[{Lindon and Malek(2022)}]{lindon2022}
+Lindon M, Malek A (2022) {Anytime-Valid Inference for Multinomial Count Data}.
+  In: Advances in Neural Information Processing Systems, pp 2817--2831,
+  \doi{10.52202/068431-0204}
 
-\bibitem{shardell}
-Shardell, M., El-Kamary, S.S.: {Sensitivity Analysis of Informatively Coarsened
-  Data Using Pattern Mixture Models}.
-\newblock Journal of Biopharmaceutical Statistics \textbf{19}(6), 1018--1038
-  (2009).
-\newblock \doi{10.1080/10543400903242779}
+\bibitem[{Miao et~al.(2025)Miao, Li, Zhang, and Sun}]{miao2025}
+Miao W, Li X, Zhang P, et~al (2025) {A stableness of resistance model for
+  nonresponse adjustment with callback data}. Journal of the Royal Statistical
+  Society Series B: Statistical Methodology 87(2):433--456.
+  \doi{10.1093/jrsssb/qkae097}
 
-\bibitem{smith2024}
-Smith, B.B., Gao, Y., Yang, S., Varadhan, R., Apter, A.J., Scharfstein, D.O.:
-  {Semi-parametric sensitivity analysis for trials with irregular and
-  informative assessment times}.
-\newblock Biometrics \textbf{80}(4), ujae154 (2024).
-\newblock \doi{10.1093/biomtc/ujae154}
+\bibitem[{Oladele et~al.(2026)Oladele, Ige, Agbo-Ajala, Ekundayo, Thottempudi,
+  Sibiya, and Mnkandla}]{oladele2026}
+Oladele DA, Ige A, Agbo-Ajala O, et~al (2026) {G-PFL-ID: Graph-driven
+  personalized federated learning for unsupervised intrusion detection in
+  non-IID IoT systems}. IoT 7(1):13. \doi{10.3390/iot7010013}
 
-\bibitem{Wakili2025}
-Wakili, A.: {HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}.
-\newblock Zenodo, data set (2025).
-\newblock \doi{10.5281/zenodo.17862334}
+\bibitem[{Osei-Wusu et~al.(2026)Osei-Wusu, Appiah, Mensah, Nimbe, and
+  Donkoh}]{osei}
+Osei-Wusu F, Appiah O, Mensah PK, et~al (2026) {A graph-based Bayesian
+  intrusion detection framework with Gibbs sampling for uncertainty-aware IoT
+  security}. Journal of Reliable Intelligent Environments 12(2):9.
+  \doi{10.1007/s40860-026-00272-8}
 
-\bibitem{waudby2024}
-Waudby-Smith, I., Ramdas, A.: {Estimating means of bounded random variables by
-  betting}.
-\newblock Journal of the Royal Statistical Society Series B: Statistical
-  Methodology \textbf{86}(1), 1--27 (2024).
-\newblock \doi{10.1093/jrsssb/qkad009}
+\bibitem[{Ramdas et~al.(2023)Ramdas, Grünwald, Vovk, and Shafer}]{ramdas2023}
+Ramdas A, Grünwald P, Vovk V, et~al (2023) {Game-Theoretic Statistics and Safe
+  Anytime-Valid Inference}. Statistical Science 38(4):576--601.
+  \doi{10.1214/23-sts894}
 
-\bibitem{yang2024}
-Yang, L., Chen, Z., Wang, C., Zhang, Z., Booma, S., Cao, P., Adam, C., Withers,
-  A., Kalbarczyk, Z., Iyer, R.K., Wang, G.: {True attacks, attack attempts, or
-  benign triggers? An empirical measurement of network alerts in a security
-  operations center}.
-\newblock In: 33rd USENIX Security Symposium, pp. 1525--1542. USENIX
-  Association (2024).
-\newblock
+\bibitem[{Shardell and El-Kamary(2009)}]{shardell}
+Shardell M, El-Kamary SS (2009) {Sensitivity Analysis of Informatively
+  Coarsened Data Using Pattern Mixture Models}. Journal of Biopharmaceutical
+  Statistics 19(6):1018--1038. \doi{10.1080/10543400903242779}
+
+\bibitem[{Smith et~al.(2024)Smith, Gao, Yang, Varadhan, Apter, and
+  Scharfstein}]{smith2024}
+Smith BB, Gao Y, Yang S, et~al (2024) {Semi-parametric sensitivity analysis for
+  trials with irregular and informative assessment times}. Biometrics
+  80(4):ujae154. \doi{10.1093/biomtc/ujae154}
+
+\bibitem[{Talpini et~al.(2024)Talpini, Sartori, and Savi}]{talpini}
+Talpini J, Sartori F, Savi M (2024) {Enhancing trustworthiness in ML-based
+  network intrusion detection with uncertainty quantification}. Journal of
+  Reliable Intelligent Environments 10(4):501--520.
+  \doi{10.1007/s40860-024-00238-8}
+
+\bibitem[{Wakili(2025)}]{Wakili2025}
+Wakili A (2025) {HITL-IoT: Human-in-the-Loop Intrusion Detection Dataset}.
+  Zenodo, data set, \doi{10.5281/zenodo.17862334}
+
+\bibitem[{Waudby-Smith and Ramdas(2024)}]{waudby2024}
+Waudby-Smith I, Ramdas A (2024) {Estimating means of bounded random variables
+  by betting}. Journal of the Royal Statistical Society Series B: Statistical
+  Methodology 86(1):1--27. \doi{10.1093/jrsssb/qkad009}
+
+\bibitem[{Yamashita et~al.(2025)Yamashita, Taya, Wada, and Tobe}]{yamashita}
+Yamashita Y, Taya A, Wada T, et~al (2025) {Decision-tree-based distributed
+  learning for IoT devices}. Journal of Reliable Intelligent Environments
+  11(2):9. \doi{10.1007/s40860-025-00249-z}
+
+\bibitem[{Yang et~al.(2024)Yang, Chen, Wang, Zhang, Booma, Cao, Adam, Withers,
+  Kalbarczyk, Iyer, and Wang}]{yang2024}
+Yang L, Chen Z, Wang C, et~al (2024) {True attacks, attack attempts, or benign
+  triggers? An empirical measurement of network alerts in a security operations
+  center}. In: 33rd USENIX Security Symposium. USENIX Association, pp
+  1525--1542,
   \urlprefix\url{https://www.usenix.org/conference/usenixsecurity24/presentation/yang-limin}
 
-\bibitem{zhang2026}
-Zhang, G., Cai, Y., Yu, G., Simeone, O.: {Prediction-powered risk monitoring of
-  deployed models for detecting harmful distribution shifts}.
-\newblock In: Proceedings of the 43rd International Conference on Machine
-  Learning, \emph{Proceedings of Machine Learning Research}, vol. 306, pp.
-  154241--154262 (2026).
-\newblock \urlprefix\url{https://proceedings.mlr.press/v306/zhang26g.html}
+\bibitem[{Zhang et~al.(2026)Zhang, Cai, Yu, and Simeone}]{zhang2026}
+Zhang G, Cai Y, Yu G, et~al (2026) {Prediction-powered risk monitoring of
+  deployed models for detecting harmful distribution shifts}. In: Proceedings
+  of the 43rd International Conference on Machine Learning, pp 154241--154262,
+  \urlprefix\url{https://proceedings.mlr.press/v306/zhang26g.html}
 
-\bibitem{zhao2022}
-Zhao, J., Ma, Y.: {A Versatile Estimation Procedure Without Estimating the
-  Nonignorable Missingness Mechanism}.
-\newblock Journal of the American Statistical Association \textbf{117}(540),
-  1916--1930 (2022).
-\newblock \doi{10.1080/01621459.2021.1893176}
+\bibitem[{Zhao and Ma(2022)}]{zhao2022}
+Zhao J, Ma Y (2022) {A Versatile Estimation Procedure Without Estimating the
+  Nonignorable Missingness Mechanism}. Journal of the American Statistical
+  Association 117(540):1916--1930. \doi{10.1080/01621459.2021.1893176}
 
 \end{thebibliography}

@@ -1,17 +1,17 @@
-# TrajCert manuscript
+# TrajCert manuscript for the Journal of Reliable Intelligent Environments
 
-Run from this directory under Linux or WSL with TeX Live, latexmk, pdfLaTeX and BibTeX. The validated installation is TeX Live 2023 (Debian). Use the supplied latexmkrc so that TeX and BibTeX find the unmodified Springer files in template/.
+The canonical files are main.tex and main.pdf. Run the following from paper/ using TeX Live with pdfLaTeX, BibTeX and latexmk. The local latexmkrc locates the two unchanged Springer Nature files in template/.
 
-```sh
-latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-```
+~~~sh
+latexmk -pdf -g -interaction=nonstopmode -halt-on-error main.tex
+~~~
 
-The entry point is main.tex. The build creates main.pdf and refreshes main.bbl. To force a rebuild use the same command with -g. Dependencies include fix-cm, fontenc, Latin Modern, microtype, graphicx, booktabs, amsmath, amssymb, TikZ (arrows.meta, positioning and fit), cite, xurl and hyperref. On systems that disable rc files, export TEXINPUTS=./template//: and BSTINPUTS=./template//: before compiling. No research script, dataset, network connection or shell escape is needed.
+For installations that ignore rc files, set TEXINPUTS=./template//: and BSTINPUTS=./template//: in the shell. The build needs the class dependencies, graphicx, booktabs, amsmath, amssymb, amsthm, microtype, TikZ with arrows.meta, positioning and fit, orcidlink, xurl and flushend. It requires no research execution, data access, network or shell escape. A rebuild updates main.pdf and main.bbl and requires renewed verification. Never use the research scripts to build the paper.
 
-## Before submission
+## Submission materials
 
-Read audits/final_report.md and confirm all declarations. Supply the PDF and editable sources, including main.tex, sections, the two figures, references.bib, main.bbl and template assets. Preserve paths, or place the three template files beside main.tex in the upload if the service ignores rc files. Check the submission preview. The plot sources are protected Matplotlib 3.10.3 PDFs. Figures 1 and 2 are embedded TikZ. If separate numbered files are required, map information_profile.pdf to Fig3.pdf and certification_power.pdf to Fig4.pdf in upload packaging and adjust the upload paths accordingly. No supplementary manuscript is required for this build. Exclude the private reading library, audits, scripts and transient build files.
+Read audits/jrie/final_report.md first. Supply the PDF and editable main.tex, sections/, figures/, references.bib, main.bbl, latexmkrc and both files in template/. If the submission service ignores latexmkrc, place the class and style beside main.tex in the submission copy. Figures 1 and 2 use embedded TikZ. The two vector PDFs are Figures 3 and 4. Check the service preview. Exclude audits, scripts, reading copies and transient build files. No submission is authorized.
 
 ## Recovery
 
-Read audits/CAMPAIGN_STATE.md and progress.json. Compare hashes before acting. Baseline content is recoverable by Git object, with additional pre-migration changes in the audit patch. From paper/, python3 -B audits/verify.py pdf checks against the original local checkout including ignored research outputs and reading copies. These checks are independent of LaTeX compilation.
+Read audits/jrie/CAMPAIGN_STATE.md and progress.json. Check the hashes and the Git worktree before making changes. The parent audit files record an earlier journal campaign. The current checks and recovery instructions are in audits/jrie/. Never overwrite the historical baselines.

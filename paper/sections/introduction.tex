@@ -13,6 +13,7 @@ Figure~\ref{fig:framework} shows how TrajCert turns this population argument int
 
 \begin{figure*}[t]
 \centering
+\resizebox{0.86\textwidth}{!}{%
 \begin{tikzpicture}[node distance=9mm and 7mm,stage/.append style={text width=30mm},
  grp/.style={draw=ink!40,dashed,rounded corners=3pt,inner sep=4pt},
  gl/.style={font=\footnotesize\itshape,text=ink}]
@@ -26,7 +27,7 @@ Figure~\ref{fig:framework} shows how TrajCert turns this population argument int
 \node[grp,fit=(d)(e),label={[gl]below:Sequential inference}] {};
 \draw[flow](a)--(b);\draw[flow](b)--(c);\draw[flow](a)--(d);
 \draw[flow](d)--(e);\draw[flow](e)--(f);\draw[flow](c.south)--++(0,-4.5mm)-|(e.north);
-\end{tikzpicture}
+\end{tikzpicture}}
 \caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. A single upper bound covers their union at each monitoring time}\label{fig:framework}
 \end{figure*}
 

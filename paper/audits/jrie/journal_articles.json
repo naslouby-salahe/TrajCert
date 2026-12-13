@@ -1,0 +1,864 @@
+[
+  {
+    "title": [
+      "A Robust Federated Learning System Against Data Poisoning Attacks in IoT Networks"
+    ],
+    "DOI": "10.1007/s40860-025-00263-1",
+    "author": [
+      {
+        "given": "Ly",
+        "family": "Vu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tuan Phong",
+        "family": "Tran",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "11",
+    "issue": "4",
+    "article-number": "22",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "status": 200,
+    "source": "https://link.springer.com/article/10.1007/s40860-025-00263-1",
+    "publication": "published",
+    "usage": "screened",
+    "access": "publisher abstract"
+  },
+  {
+    "title": [
+      "Intelligent dynamic cybersecurity risk management framework with explainability and interpretability of AI models for enhancing security and resilience of digital infrastructure"
+    ],
+    "DOI": "10.1007/s40860-025-00253-3",
+    "author": [
+      {
+        "given": "Shareeful",
+        "family": "Islam",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nihala",
+        "family": "Basheer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Spyridon",
+        "family": "Papastergiou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mario",
+        "family": "Ciampi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefano",
+        "family": "Silvestri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "11",
+    "issue": "3",
+    "article-number": "12",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          9
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-025-00253-3.pdf",
+    "sha256": "45b4baa1130786189d99ece72db47ed5b3953128efc99a3bcc0501c8ac375d75",
+    "source": "https://link.springer.com/article/10.1007/s40860-025-00253-3",
+    "publication": "published",
+    "usage": "numbered",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-025-00253-3.pdf",
+    "key": "islam",
+    "claim": "Vulnerability prioritization with model explanations. Abstract and prioritization method.",
+    "pages_or_article": "12",
+    "locations": [
+      "sections/related_work.tex:5"
+    ]
+  },
+  {
+    "title": [
+      "Making distributed edge machine learning for resource-constrained communities and environments smarter: contexts and challenges"
+    ],
+    "DOI": "10.1007/s40860-022-00176-3",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1465-9722",
+        "authenticated-orcid": false,
+        "given": "Hong-Linh",
+        "family": "Truong",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tram",
+        "family": "Truong-Huu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tien-Dung",
+        "family": "Cao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "9",
+    "issue": "2",
+    "page": "119-134",
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          6
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-022-00176-3.pdf",
+    "sha256": "a88e44f2a256eab685c834db09f9bf670131c8d72dd6b8584e60ce04532719d2",
+    "source": "https://link.springer.com/article/10.1007/s40860-022-00176-3",
+    "publication": "published",
+    "usage": "screened",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-022-00176-3.pdf"
+  },
+  {
+    "title": [
+      "Enhancing trustworthiness in ML-based network intrusion detection with uncertainty quantification"
+    ],
+    "DOI": "10.1007/s40860-024-00238-8",
+    "author": [
+      {
+        "given": "Jacopo",
+        "family": "Talpini",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fabio",
+        "family": "Sartori",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marco",
+        "family": "Savi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "10",
+    "issue": "4",
+    "page": "501-520",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          4
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-024-00238-8.pdf",
+    "sha256": "e0c56cbcdd44935de65d924d60a824ea0b302ed8f9f2edc429c9cd0b682a9d4f",
+    "source": "https://link.springer.com/article/10.1007/s40860-024-00238-8",
+    "publication": "published",
+    "usage": "numbered",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-024-00238-8.pdf",
+    "key": "talpini",
+    "claim": "Uncertainty and expert labelling. See active learning analysis and unknown classes.",
+    "pages_or_article": "501--520",
+    "locations": [
+      "sections/related_work.tex:3"
+    ]
+  },
+  {
+    "title": [
+      "Edge-cognitive Internet of vehicles for heart disease monitoring: self-supervised pretraining, federated personalization, and uncertainty-aware alerts"
+    ],
+    "DOI": "10.1007/s40860-026-00282-6",
+    "author": [
+      {
+        "given": "Saeed",
+        "family": "Javanmardi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zahra",
+        "family": "Ziran",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zahra",
+        "family": "Asghari Varzaneh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Bahareh",
+        "family": "Pahlevanzadeh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "volume": "12",
+    "issue": "4",
+    "article-number": "17",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          8
+        ]
+      ]
+    },
+    "status": 200,
+    "source": "https://link.springer.com/article/10.1007/s40860-026-00282-6",
+    "publication": "published",
+    "usage": "screened",
+    "access": "publisher abstract"
+  },
+  {
+    "title": [
+      "Decision-tree-based distributed learning for IoT devices"
+    ],
+    "DOI": "10.1007/s40860-025-00249-z",
+    "author": [
+      {
+        "given": "Yui",
+        "family": "Yamashita",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Akihito",
+        "family": "Taya",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Takumi",
+        "family": "Wada",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yoshito",
+        "family": "Tobe",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "11",
+    "issue": "2",
+    "article-number": "9",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          21
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-025-00249-z.pdf",
+    "sha256": "4a5d81d4bb459ae804e9a37bc467e405e2c514735cda5dad06983956a1c8054f",
+    "source": "https://link.springer.com/article/10.1007/s40860-025-00249-z",
+    "publication": "published",
+    "usage": "numbered",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-025-00249-z.pdf",
+    "key": "yamashita",
+    "claim": "Distributed training of tree ensembles for IoT devices. Abstract and method.",
+    "pages_or_article": "9",
+    "locations": [
+      "sections/related_work.tex:10"
+    ]
+  },
+  {
+    "title": [
+      "Towards dependable IoT in remote environments: a stochastic Petri net model for energy-harvesting LoRaMesh router nodes"
+    ],
+    "DOI": "10.1007/s40860-026-00270-w",
+    "author": [
+      {
+        "given": "Carlos",
+        "family": "Melo",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lucas",
+        "family": "Barros",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jo\u00e3o",
+        "family": "Rezende",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jean",
+        "family": "Araujo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "12",
+    "issue": "2",
+    "article-number": "8",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-026-00270-w.pdf",
+    "sha256": "2db50a55673eb98f7cef2e3d7686bae0971d688607b624414f2adcc46dd1326c",
+    "source": "https://link.springer.com/article/10.1007/s40860-026-00270-w",
+    "publication": "published",
+    "usage": "screened",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-026-00270-w.pdf"
+  },
+  {
+    "title": [
+      "A graph-based Bayesian intrusion detection framework with Gibbs sampling for uncertainty-aware IoT security"
+    ],
+    "DOI": "10.1007/s40860-026-00272-8",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8997-7077",
+        "authenticated-orcid": false,
+        "given": "Franco",
+        "family": "Osei-Wusu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Obed",
+        "family": "Appiah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Patrick K.",
+        "family": "Mensah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter",
+        "family": "Nimbe",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elvis K.",
+        "family": "Donkoh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "12",
+    "issue": "2",
+    "article-number": "9",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "status": 200,
+    "source": "https://link.springer.com/article/10.1007/s40860-026-00272-8",
+    "publication": "published",
+    "usage": "numbered",
+    "access": "publisher abstract",
+    "key": "osei",
+    "claim": "Graph-based Bayesian intrusion uncertainty. Publisher abstract only. No performance claim.",
+    "pages_or_article": "9",
+    "locations": [
+      "sections/related_work.tex:3"
+    ]
+  },
+  {
+    "title": [
+      "Privacy-aware adversarial defense with explainable AI for adversarial robustness in AI model"
+    ],
+    "DOI": "10.1007/s40860-026-00273-7",
+    "author": [
+      {
+        "given": "Bilal",
+        "family": "Sardar",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0885-1881",
+        "authenticated-orcid": false,
+        "given": "Shareeful",
+        "family": "Islam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Stefano",
+        "family": "Silvestri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Spyridon",
+        "family": "Papastergiou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "volume": "12",
+    "issue": "4",
+    "article-number": "13",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          15
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-026-00273-7.pdf",
+    "sha256": "ce8d6393d78ec9b41d2929563db04cdde52c6226acd582a0429dc8d0a4acbd40",
+    "source": "https://link.springer.com/article/10.1007/s40860-026-00273-7",
+    "publication": "published",
+    "usage": "screened",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-026-00273-7.pdf"
+  },
+  {
+    "title": [
+      "ACID: beta-testing active inference for active cyber-defence"
+    ],
+    "DOI": "10.1007/s40860-026-00278-2",
+    "author": [
+      {
+        "given": "Jes\u00fas F.",
+        "family": "Cevallos-Moreno",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Alessandra",
+        "family": "Rizzardi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6824-8075",
+        "authenticated-orcid": false,
+        "given": "Sabrina",
+        "family": "Sicari",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Alberto",
+        "family": "Coen-Porisini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "volume": "12",
+    "issue": "4",
+    "article-number": "14",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          30
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-026-00278-2.pdf",
+    "sha256": "330ea4453016ff28854166be0d33c79970026e3ee8a45ba16b6a9f1c87237ab0",
+    "source": "https://link.springer.com/article/10.1007/s40860-026-00278-2",
+    "publication": "published",
+    "usage": "numbered",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-026-00278-2.pdf",
+    "key": "acid",
+    "claim": "Trade-off in updating cyber-threat intelligence. Abstract and problem formulation.",
+    "pages_or_article": "14",
+    "locations": [
+      "sections/related_work.tex:5"
+    ]
+  },
+  {
+    "title": [
+      "Surveying neuro-symbolic approaches for reliable artificial intelligence of things"
+    ],
+    "DOI": "10.1007/s40860-024-00231-1",
+    "author": [
+      {
+        "given": "Zhen",
+        "family": "Lu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Imran",
+        "family": "Afridi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hong Jin",
+        "family": "Kang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ivan",
+        "family": "Ruchkin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xi",
+        "family": "Zheng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "volume": "10",
+    "issue": "3",
+    "page": "257-279",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          26
+        ]
+      ]
+    },
+    "status": 200,
+    "path": "references_pdf/JRIE-024-00231-1.pdf",
+    "sha256": "a4df005f3c5b67a2fd8b675d2fcef07dc4b691b559c8f702e56de1bdaeccf99f",
+    "source": "https://link.springer.com/article/10.1007/s40860-024-00231-1",
+    "publication": "published",
+    "usage": "screened",
+    "access": "publisher PDF",
+    "download": "https://link.springer.com/content/pdf/10.1007/s40860-024-00231-1.pdf"
+  }
+]

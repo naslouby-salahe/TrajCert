@@ -1,0 +1,1018 @@
+Aims and scope | Journal of Reliable Intelligent Environments | Springer Nature Link 
+
+        
+
+         
+
+        
+    
+        
+    
+    
+    
+
+    
+
+
+         
+ 
+ 
+ 
+ 
+
+ 
+
+
+        
+
+
+
+
+
+
+
+
+
+
+     
+
+    
+        
+             
+ 
+
+        
+    
+    
+
+
+        
+
+        
+        
+
+
+        
+    
+
+        
+    
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+
+        
+
+
+
+
+        
+            
+
+
+
+
+        
+        
+        
+        
+
+        
+            
+                
+    
+
+            
+            
+            
+            
+        
+
+        
+
+
+        
+    
+         
+    
+
+        
+     
+     
+
+        
+        
+    
+     
+     
+     
+     
+     
+     
+    
+
+        
+    
+     
+     
+     
+     
+     
+    
+
+        
+        
+        
+     
+
+     
+         
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+ 
+
+
+        
+
+        
+        
+     Skip to main content 
+
+
+    
+
+         
+     
+         
+            
+                
+                     
+                         
+                     
+                
+            
+         
+
+        
+            
+                
+    
+          Log in  
+    
+
+
+            
+        
+     
+
+    
+         
+             
+                 
+                    
+                         
+                              
+                          Menu 
+                     
+                 
+
+                 
+                    
+                         
+                            Find a journal
+                         
+                    
+                         
+                            Publish with us
+                         
+                    
+                         
+                            Track your research
+                         
+                    
+                 
+
+                 
+                    
+                         
+                             
+                                 
+                                      
+                                  Search 
+                             
+                         
+                    
+                     
+                         
+                             
+                                 
+                                      
+                                 
+                                 Saved research 
+                             
+                         
+                        
+                             
+  
+   
+     
+   
+   Cart   
+  
+ 
+ 
+                        
+                     
+                 
+             
+         
+    
+ 
+
+
+    
+     
+         
+     
+        
+             
+                 
+    
+         
+             
+                
+                     
+                          Home   
+                             
+                                 
+                             
+                     
+                
+                     
+                          Journal of Reliable Intelligent Environments   
+                             
+                                 
+                             
+                     
+                
+                     
+                         Aims and scope  
+                     
+                
+             
+         
+    
+ 
+                 
+    
+             
+                 
+             
+        
+ 
+                 
+                    
+     
+         
+             
+                 
+                
+                     
+                
+             
+                 
+                      
+                 
+                 Journal of Reliable Intelligent Environments 
+         
+     
+
+                      
+                 
+                 
+         
+             
+                 Journal of Reliable Intelligent Environments 
+             
+            
+            
+            
+                 
+                     
+                         Publishing model :  
+                         Hybrid 
+                     
+                 
+            
+            
+         
+    
+         
+             
+                
+     
+         Submit your manuscript     
+     
+
+
+                 
+     
+         
+         
+         
+
+        
+             
+                 
+                      
+                  Save journal 
+             
+        
+     
+     
+         
+             View saved research  
+              
+         
+         
+     
+ 
+             
+         
+    
+ 
+             
+        
+     
+ 
+        
+            
+                 
+                     
+                         
+     
+         
+            
+             
+                
+                
+                     
+                         
+                              Explore open access funding  
+                             
+                                
+                                     Select institution 
+                                
+                             
+                         
+                     
+                
+             
+         
+     
+    
+ 
+
+                     
+                 
+            
+        
+     
+     
+        
+     
+         
+              
+         
+         Journal menu 
+     
+     
+         
+	 
+		
+			 
+                 
+                    About this journal
+                    
+                         
+                              
+                         
+                    
+                 
+			 
+		
+			 
+                 
+                    Articles
+                    
+                         
+                              
+                         
+                    
+                 
+			 
+		
+			 
+                 
+                    For authors
+                    
+                         
+                              
+                         
+                    
+                 
+			 
+		
+			 
+                 
+                    Journal updates
+                    
+                 
+			 
+		
+	 
+     
+        
+             
+                
+                    
+                         
+     
+         
+             
+                 About this journal 
+                 
+                      
+                 
+             
+         
+          
+     
+        Aims and scope    Editorial board    Editorial policies    Ethics and disclosures    Rights and permissions    Contact the journal    
+ 
+                    
+                
+             
+        
+             
+                
+                    
+                         
+     
+         
+             
+                 Articles 
+                 
+                      
+                 
+             
+         
+          
+     
+        Articles    Collections    Volumes and issues    Sign up for alerts    
+ 
+                    
+                
+             
+        
+             
+                
+                    
+                         
+     
+         
+             
+                 For authors 
+                 
+                      
+                 
+             
+         
+          
+     
+        Pre-submission checklist    Submission guidelines    How to publish with us    Fees and funding    Calls for papers    Language editing    Submit your manuscript    
+ 
+                    
+                
+             
+        
+             
+                
+                      
+                     
+                        Journal updates
+                     
+                
+             
+        
+     
+ 
+     
+
+     
+     
+             
+             
+            
+             
+                
+                    
+                         Aims and scope 
+                    
+                
+                 
+                    
+    
+         
+              “Intelligent Environments (IEs)” is growing fast as a multi-disciplinary field allowing many areas of research to have a real beneficial influence in our society. The basic idea behind these systems is that by enriching an environment with technology (sensors, processors, actuators, information terminals, and other devices interconnected through a network), a system can be built such that based on the real-time information gathered and the historical data accumulated, decisions can be taken to benefit the users of that environment. 
+Expected benefits of this technology can be: (a) increasing safety (e.g., by monitoring lifestyle patterns or the latest activities and providing assistance when a possibly harmful situation is developing), (b) comfort (e.g., by adjusting temperature automatically), and (c) economy (e.g., controlling the use of lights). 
+The  Journal on Reliable Intelligent Environments  focuses on theoretical developments and lessons learnt on the deployment of IEs.  The broad areas represented in the journal reflect the fact that reliability of software systems is the result of a number of approaches combined so an overarching principle of our publication will be to be open and flexible to embrace all type of techniques which can increase confidence in Intelligent Environments systems: 
+
+ 
+	  selection, installation and calibration of equipment  
+	  deployment and maintenance problems  
+	  requirements  
+	  modeling  
+	  simulation  
+	  testing  
+	  validation  
+	  formal verification  
+	  people-centred computing  
+	  tools  
+	  pilots design  
+	  software development process  
+	  security  
+	  privacy  
+	  usability  
+	  safety  
+	  performance  
+	  quality of service  
+	  large-scale integration  
+	  scalability  
+	  adaptiveness and autonomicity  
+ 
+
+  As of 2023 we only consider articles on Machine Learning which have a level of explainability and its quality will be an important element of assessment in deciding on whether to publish the submission.  
+  
+ 
+         
+    
+
+                 
+             
+             
+         
+         
+             Journal navigation 
+            
+     
+     
+        
+             
+                 About this journal 
+                
+                     
+                         
+                            
+                                
+                                     
+                                         
+                                            Aims and scope
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Editorial board
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Editorial policies
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Ethics and disclosures
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Rights and permissions
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Contact the journal
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                            
+                         
+                     
+                
+             
+        
+             
+                 Articles 
+                
+                     
+                         
+                            
+                                
+                                     
+                                         
+                                            Articles
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Collections
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Volumes and issues
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Sign up for alerts
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                            
+                         
+                     
+                
+             
+        
+             
+                 For authors 
+                
+                     
+                         
+                            
+                                
+                                     
+                                         
+                                            Pre-submission checklist
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Submission guidelines
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            How to publish with us
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Fees and funding
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Calls for papers
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Language editing
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                                     
+                                         
+                                            Submit your manuscript
+                                             
+                                                  
+                                             
+                                         
+                                     
+                                
+                            
+                         
+                     
+                
+             
+        
+             
+                 Journal updates 
+                
+                     
+                         
+                            
+                                 
+                                     Journal updates 
+                                 
+                            
+                         
+                     
+                
+             
+        
+     
+ 
+
+
+
+
+
+
+         
+     
+     
+     
+
+
+
+    
+         
+             Search 
+             
+                 
+                     
+                         Search by keyword or author 
+                         
+                             
+                             
+                                 
+                                      
+                                 
+                                 Search 
+                             
+                         
+                     
+                 
+             
+         
+    
+
+
+ 
+    
+         Navigation 
+         
+            
+                 
+                    
+                        Find a journal
+                     
+                 
+            
+                 
+                    
+                        Publish with us
+                     
+                 
+            
+                 
+                    
+                        Track your research
+                     
+                 
+            
+         
+    
+ 
+ 
+     
+	 
+		 Footer Navigation 
+		 
+			
+				 
+	 
+		
+		 
+			 Discover content 
+			 
+				
+					  Journals A-Z  
+				
+					  Books A-Z  
+				
+					  Subjects A-Z  
+				
+			 
+		 
+		
+		 
+			 Publish with us 
+			 
+				
+					  Journal finder  
+				
+					  Publish your research  
+				
+					  Language editing  
+				
+					  Open access publishing  
+				
+			 
+		 
+		
+		 
+			 Products and services 
+			 
+				
+					  Our products  
+				
+					  Librarians  
+				
+					  Societies  
+				
+					  Partners and advertisers  
+				
+			 
+		 
+		
+		 
+			 Our brands 
+			 
+				
+					  Springer  
+				
+					  Nature Portfolio  
+				
+					  BMC  
+				
+					  Palgrave Macmillan  
+				
+					  Apress  
+				
+					  Discover  
+				
+			 
+		 
+		
+	 
+ 
+
+			
+			 
+	
+		 Corporate Navigation 
+		 
+			
+				 
+					
+					
+						  Your privacy choices/Manage cookies  
+					
+				 
+			
+				 
+					
+						 Your US state privacy rights 
+					
+					
+				 
+			
+				 
+					
+						 Accessibility statement 
+					
+					
+				 
+			
+				 
+					
+						 Terms and conditions 
+					
+					
+				 
+			
+				 
+					
+						 Privacy policy 
+					
+					
+				 
+			
+				 
+					
+						 Help and support 
+					
+					
+				 
+			
+				 
+					
+						 Legal notice 
+					
+					
+				 
+			
+				 
+					
+						 Cancel contracts here 
+					
+					
+				 
+			
+		 
+	
+ 
+
+		 
+		 
+			
+				
+					 
+						 
+							
+							 160.179.196.184 
+						 
+						 Not affiliated 
+					 
+				
+			
+			
+				 
+					 
+				 
+			
+			 © 2026 Springer Nature

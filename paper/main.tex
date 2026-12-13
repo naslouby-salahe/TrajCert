@@ -1,14 +1,12 @@
-\RequirePackage{fix-cm}
-\documentclass[twocolumn,envcountsect,envcountsame]{svjour3}
-\smartqed
-\raggedbottom
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,graphicx,booktabs,amsmath,amssymb,tikz}
+\documentclass[pdflatex,iicol,sn-basic,Numbered]{sn-jnl}
+\usepackage{graphicx,booktabs,amsmath,amssymb,amsthm,microtype,tikz,orcidlink,xurl,flushend}
 \usetikzlibrary{arrows.meta,positioning,fit}
-\usepackage{cite,xurl}
-\usepackage[hidelinks]{hyperref}
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\hypersetup{pdfkeywords={IoT intrusion detection, Reliability assurance, Risk certification, Delayed verification, Informative missingness, Sequential inference},hidelinks,pdftitle={TrajCert: Sequential Risk Certification for IoT Intrusion Detection under Informative Missingness},pdfauthor={Salaheddine Naslouby, Mohamed Lachgar, Hamid Hrimech}}
 \urlstyle{same}
-\newcommand{\doi}[1]{\url{https://doi.org/#1}}
 \hyphenation{Traj-Cert}
 \emergencystretch=1em
 \clubpenalty=10000
@@ -16,34 +14,22 @@
 \definecolor{ink}{RGB}{22,58,89}
 \definecolor{sea}{RGB}{0,103,99}
 \tikzset{stage/.style={draw=ink,fill=ink!4,rounded corners=2pt,align=center,font=\small,inner sep=4pt},terminal/.style={stage,draw=sea,fill=sea!6},flow/.style={-Stealth,thick,ink}}
-\journalname{International Journal of Information Security}
+\raggedbottom
 \begin{document}
-\title{TrajCert: Sequential Risk Certification for IoT Intrusion Detection under Informative Missingness}
-\titlerunning{Risk Certification for IoT Intrusion Detection}
-\author{Salaheddine Naslouby \and Mohamed Lachgar \and Hamid Hrimech}
-\authorrunning{S. Naslouby et al.}
-\institute{S. Naslouby (corresponding author) \at
-LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\\
-\email{naslouby.salahe@gmail.com}\\
-\url{https://orcid.org/0009-0002-7295-7816}
-\and M. Lachgar \at
-L2IS Laboratory, Higher Normal School, Cadi Ayyad University, Marrakech, Morocco\\
-\email{m.lachgar@uca.ac.ma}\\
-\url{https://orcid.org/0000-0002-6155-3309}
-\and H. Hrimech \at
-LAMSAD Laboratory, National School of Applied Sciences, Hassan First University, Berrechid, Morocco\\
-\email{hamid.hrimech@uhp.ac.ma}\\
-\url{https://orcid.org/0000-0002-3980-1214}}
-\date{}
+\title[Risk Certification for IoT Intrusion Detection]{TrajCert: Sequential Risk Certification for IoT Intrusion Detection under Informative Missingness}
+\author*[1]{\fnm{Salaheddine} \sur{Naslouby}\,\orcidlink{0009-0002-7295-7816}}\email{naslouby.salahe@gmail.com}
+\author[2]{\fnm{Mohamed} \sur{Lachgar}\,\orcidlink{0000-0002-6155-3309}}\email{m.lachgar@uca.ac.ma}
+\author[1]{\fnm{Hamid} \sur{Hrimech}\,\orcidlink{0000-0002-3980-1214}}\email{hamid.hrimech@uhp.ac.ma}
+\affil[1]{\orgdiv{LAMSAD Laboratory, National School of Applied Sciences}, \orgname{Hassan First University}, \orgaddress{\city{Berrechid}, \country{Morocco}}}
+\affil[2]{\orgdiv{L2IS Laboratory, Higher Normal School}, \orgname{Cadi Ayyad University}, \orgaddress{\city{Marrakech}, \country{Morocco}}}
+\abstract{An intrusion detector can meet an error limit among completed reviews while exceeding it across all decisions. When verification is incomplete, can recording when cases close change whether the limit can ever be certified? TrajCert addresses this question for deployed Internet of Things (IoT) detectors. Each case contributes a verification time band and outcome or remains unresolved at a fixed deadline. Under a common, externally justified cap on mutual information between the outcome and the timing record, differences in error rates across bands restrict the possible risk among open cases. The resulting sharp interval identifies exactly when timing makes eventual certification possible with probability one even though unlimited observations of resolution status and completed outcomes would be insufficient. Under stable independent sampling, a sequential rule controls the probability of ever issuing a false certificate. In a synthetic population, two bands lowered the sharp upper risk from 7.96\% to 5.91\%. At a 7\% limit, all 100 two-band streams certified by 50,000 observations, compared with none using endpoint records. Extra bands slowed certification in a matched control. A retrospective analysis of 10,227 reviewed IoT records uses deliberation times as delay proxies to show how assumptions about unresolved outcomes affect bounds on classifier disagreement.}
+\keywords{IoT intrusion detection, Reliability assurance, Risk certification, Delayed verification, Informative missingness, Sequential inference}
 \maketitle
-\begin{abstract}
-When intrusion detection errors take longer to verify, completed reviews can understate the risk across an Internet of Things (IoT) network. TrajCert records each case's resolution time band or its unresolved status at a fixed deadline. Under an externally justified cap on mutual information between this record and a binary outcome, observed differences across bands constrain the possible error rate among open cases. The resulting sharp risk interval determines when sequential certification can succeed with probability one under stable sampling while controlling the probability of ever issuing a false certificate. The analysis gives the optimal first-order sample cost and linear-time checks for a fixed threshold. In a synthetic population, two bands reduced the sharp upper risk from 7.96\% to 5.91\%. At a 7\% threshold, all 100 two-band streams certified by 50,000 observations, compared with none using resolution status alone. Extra bands slowed certification in a matched control. A retrospective replay using deliberation times as delay proxies in 10,227 reviewed IoT records illustrates how assumptions about unresolved cases affect bounds on classifier disagreement.
-\keywords{IoT intrusion detection \and Risk certification \and Delayed verification \and Informative missingness \and Partial identification \and Sequential inference}
-\end{abstract}
+
 \section{Introduction}
 Consider two sites that use the same intrusion detector on Internet of Things (IoT) traffic. Each audits a sample of decisions, including decisions that raised no alert. At a fixed deadline the sites have verified the same fraction of their cases and found the same error rate among them. At one site, errors occur disproportionately among the last cases to close. At the other, the error rate is constant across review times. Under what assumptions could the first site use closure times to rule out risks that the second site cannot exclude?
 
-This question arises after a detector and its operating threshold have been chosen. Federated training can give sites a common model~\cite{holubenko2025}, while each site retains its own process for investigating suspected errors. A decision may require evidence from a device owner or a second analyst. In one security operations centre, the longest recorded investigation among 28 attacks with timing data lasted 253 days~\cite{yang2024}. Such delays make the reporting deadline consequential. The further possibility that errors themselves affect the chance of timely verification makes the risk among completed cases an unreliable guide to the risk across all cases.
+Offline accuracy describes performance on a labelled test set. After deployment, the operator must decide whether the fixed detector still meets a specified risk limit in the population served by each site. Federated training can give sites a common model~\cite{holubenko2025}, while each site retains its own process for investigating suspected errors. A decision may require evidence from a device owner or a second analyst. In one security operations centre, the longest recorded investigation among 28 attacks with timing data lasted 253 days~\cite{yang2024}. Such delays make the reporting deadline consequential. The further possibility that errors themselves affect the chance of timely verification makes the risk among completed cases an unreliable guide to the risk across all cases.
 
 A concrete example comes from the HITL-IoT intrusion detection dataset~\cite{Wakili2025}. The classifier disagrees with the supplied reference label in 279 of the 10,227 reviewed records. Section~\ref{sec:replay} asks what an auditor could infer about that cohort if each reference outcome became available only after the recorded deliberation time. The replay separates two questions that a deployment would face together. How much can an incomplete record reveal about error risk? How much sampling uncertainty remains when a team checks that risk repeatedly?
 
@@ -60,8 +46,14 @@ The security team sets a maximum acceptable risk $\beta$ and a tolerance $\delta
 \input{sections/inference}
 \input{sections/results}
 \input{sections/discussion}
-\appendix
+\begin{appendices}
+\renewcommand{\theHtable}{appendix.\arabic{table}}
 \input{sections/appendix}
-\bibliographystyle{spmpsci}
+\end{appendices}
+\begingroup
+\setlength{\bibsep}{0.7em}
+\useOriginalUrlSetting
+\interlinepenalty=10000
 \bibliography{references}
+\endgroup
 \end{document}

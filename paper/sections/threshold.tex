@@ -1,5 +1,5 @@
 \subsection{A direct certificate at a chosen threshold}\label{sec:direct}
-An auditor testing a fixed limit $\beta$ can often avoid a search over risks. Suppose its rectangle has bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\pm,b_k^\pm$ for individual cell limits. If $1-b^-\le\beta$, the support bound suffices. Otherwise consider the common case
+An auditor testing a fixed limit $\beta$ can often avoid a search over risks. Suppose the confidence rectangle supplies bounds $a^-,a^+,b^-,b^+$ on the two resolved masses. Write $a_k^\pm,b_k^\pm$ for individual cell limits. If $1-b^-\le\beta$, the support bound suffices. Otherwise consider the common case
 \begin{equation}\label{eq:rate}
  (1-\beta)a^+<\beta b^- .
 \end{equation}
@@ -14,24 +14,24 @@ Suppose~\eqref{eq:rate} holds and $1-b^->\beta$. Define
 \[
  G_0=h(\beta)-\sum_k m(a_k^+,b_k^+)-m(\beta-a^-,1-\beta-b^-).
 \]
- Pick arbitrary $z,w_1,\ldots,w_K\in(0,1)$ and define $\allowbreak\ell_{[s,t]}(v)=\allowbreak\min\{sv,tv\}$, so that
+ Pick arbitrary $z,\omega_1,\ldots,\omega_K\in(0,1)$ and define $\allowbreak\ell_{[s,t]}(v)=\allowbreak\min\{sv,tv\}$, so that
 \begin{align*}
  G_1={}&\beta\log\frac z\beta+(1-\beta)\log\frac{1-z}{1-\beta}\\
  &+\sum_k\left[\begin{aligned}&
- \ell_{[a_k^-,a_k^+]}\left(\log\frac{w_k}{z}\right)
- \\ &+\ell_{[b_k^-,b_k^+]}\left(\log\frac{1-w_k}{1-z}\right)
+ \ell_{[a_k^-,a_k^+]}\left(\log\frac{\omega_k}{z}\right)
+ \\ &+\ell_{[b_k^-,b_k^+]}\left(\log\frac{1-\omega_k}{1-z}\right)
  \end{aligned}\right].
 \end{align*}
  Then if $\max(G_0,G_1)\ge\rho$ every compatible completion in this region has risk no more than $\beta$. Each of these tests requires $O(K)$ calculations, assuming fixed weights.
 \end{proposition}
 \begin{proof}
-A risk above $\beta$ requires $a+c>\beta$, and from~\eqref{eq:rate} we have $q<\beta$, so $S_p(\beta-a)<\rho$ since $S_p$ increases strictly once past its minimum. Otherwise if $a+c\le\beta$ there is nothing to show. Since $m$ is increasing in both arguments, $G_0\le S_p(\beta-a)$. For all $0<w<1$,
+A risk above $\beta$ requires $a+c>\beta$, and from~\eqref{eq:rate} it follows that $q<\beta$, so $S_p(\beta-a)<\rho$ since $S_p$ increases strictly once past its minimum. Since $m$ is increasing in both arguments, $G_0\le S_p(\beta-a)$. For all $0<w<1$,
 \[
  m(s,t)\le -s\log w-t\log(1-w)
 \]
- as the relative entropy of a Bernoulli variable is non-negative. Applying this with $w_k$ to the pairs which are resolved and $z$ to the last one (at risk level $\beta$), collecting terms and minimizing the resulting linear functions on their respective intervals, yields $G_1\le S_p(\beta-a)$. So if either $G_0$ or $G_1$ is at least $\rho$, the claimed excess cannot occur.
-\qed\end{proof}
+ as the relative entropy of a Bernoulli variable is non-negative. Applying this with $\omega_k$ to the pairs which are resolved and $z$ to the last one (at risk level $\beta$), collecting terms and minimizing the resulting linear functions on their respective intervals, yields $G_1\le S_p(\beta-a)$. So if either $G_0$ or $G_1$ is at least $\rho$, the claimed excess cannot occur.
+\end{proof}
 
-The weights may depend on the observed counts. The inequality will be satisfied for all possible selections, provided we are on the coverage event. In particular, selecting the weights to predict the resolved rates within each band and an appropriate unresolved rate so that the overall rate is $\beta$, and taking the most favourable result over all such selections plus the result of searching, does not increase the error probability. If~\eqref{eq:rate} does not hold, then the argument using the full projection works.
+The weights may depend on the observed counts. The lower bound on the information cost holds for every choice of weights whenever the threshold is reachable. Whether $G_1$ clears the cap depends on that choice. For example, the band weights can estimate resolved rates and $z$ can represent the open-case rate needed to reach $\beta$. Taking the strongest valid bound across weights and search preserves the same coverage guarantee. If~\eqref{eq:rate} does not hold, then the argument using the full projection works.
 
-Assume unbounded monitoring with a fixed $K$ and exact arithmetic. Then on the coverage event, the running region stays nonempty. One may form aggregate limits as the sum over coordinates, possibly making use of the simplex. If $U<\beta$, the combined rule almost surely certifies on this event by either the support bound or $G_0$. All the coordinate intervals converge a.s. to their true probabilities. The value of the Jeffreys' density at an observed proportion $y=s/n$ is at least $2/\pi$; the integral of the likelihood against a uniform prior is $1/[(n+1)\binom ns]$. As $\binom ns y^s(1-y)^{n-s}\le1$, the ratio of mixtures is therefore no less than $2\exp\{n\,\mathrm{KL}(\mathrm{Bern}(y)\Vert\mathrm{Bern}(x))\}/[\pi(n+1)]$, so admitted probabilities approach $y$ (by compactness) and the SLLN applies. Provided $1-b<\beta$, the support check eventually succeeds. In the remaining case $U<\beta$ gives $q<\beta$ and $S_p(\beta-a)>\rho$, for example when $\beta=1-b$. Hence~\eqref{eq:rate} will hold eventually, and $G_0$ will tend to its corresponding value if the support bound has not already passed.
+Assume $0<\beta<1$, fixed $K$, exact arithmetic and unbounded looks with count gates eventually met. Then on the coverage event, the running region stays nonempty. One may form aggregate limits as the sum over coordinates, possibly making use of the simplex. If $U<\beta$, the combined rule almost surely certifies on this event by either the support bound or $G_0$. To see convergence, let $y=s/n$. The Jeffreys density $1/(\pi\sqrt{t(1-t)})$ is at least $2/\pi$ throughout $0<t<1$. The integral of the likelihood against a uniform prior is $1/[(n+1)\binom ns]$. As $\binom ns y^s(1-y)^{n-s}\le1$, the mixture likelihood ratio is therefore no less than $2\exp\{n\,\mathrm{KL}(\mathrm{Bern}(y)\Vert\mathrm{Bern}(x))\}/[\pi(n+1)]$, so admitted probabilities approach $y$ by compactness and the strong law applies. On coverage, running intersections and their aggregate sums therefore shrink to the corresponding true masses. Provided $1-b<\beta$, the support check eventually succeeds. In the remaining case $U<\beta$ gives $q<\beta$ and $S_p(\beta-a)>\rho$, for example when $\beta=1-b$. Hence~\eqref{eq:rate} will hold eventually, and $G_0$ will tend to its corresponding value if the support bound has not already passed.
