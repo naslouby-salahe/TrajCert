@@ -1,3 +1,0 @@
-*Optimal sampling cost and refinement* (Section~[ref:sec:limits]). The optimal first-order cost is $\log(1/\delta)$ divided by a Kullback--Leibler information rate. Finer records never reduce this rate, and an equality criterion identifies when they leave it unchanged.
-
-*Conservative sequential certification* (Section~[ref:sec:seq]). A time-uniform confidence region for the observed law is projected through all compatible completions, and two linear-time checks can establish certification at a fixed threshold without a search.

@@ -1,1 +1,0 @@
-It is important that they differ only at equality. If the true population has an upper bound of $\beta$, the requirement is satisfied. However, it may be impossible to tell whether a given sample comes from such a population or one for which the requirement is violated.

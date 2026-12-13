@@ -1,9 +1,0 @@
-An alternative is to determine the maximum frequency of harm one would expect over all outstanding cases in an equivalent set subject to complete audit.
-
-With a suggested hidden rate $v$ and a reference law $0<c<1$, the associated cost is [EQ1]. So over any range of acceptable values of $v$, the upper limit gives an upper bound to cost over the whole range (by convexity).
-
-To impose a similar upper limit on another set of cases, one would need to apply analogous procedures to selection and adjudication. Any set of cases actually audited will be subject to sampling variation.
-
-It is sensible to start from what decision needs to be made. Specify the relevant population, time available, maximum acceptable level of risk $\beta$ of harm, and maximum acceptable level $\delta$ of probability of any false certificates. Then choose the most detailed form of recording justifiable on reasonable assumptions about dependence.
-
-A longer period to complete the process may well lower the rate of non-response but pushes back the decision; adding further bands within the given time leaves the same population but alters the data available. So these represent very different courses of action.

@@ -1,3 +1,0 @@
-If the threshold is greater than the refined upper risk but no more than the endpoint upper risk, then no matter how many endpoints we observe we will never be able to achieve as good a result as timing. So changing only the statistic may leave some difference between schemes.
-
-Figure~[ref: fig:framework] illustrates a simple form of check on the population based on this. Uncertainty over the set of observed frequencies, allowing for all consistent completions, is propagated forward. For any particular choice of decision there are 2 straightforward ways around this optimisation.

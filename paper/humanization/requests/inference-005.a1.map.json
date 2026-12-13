@@ -1,1 +1,0 @@
-[{"eq": ["\\begin{equation}\\label{eq:mix}\n M_n(x)=\n \\frac{\\mathrm B(s+1/2,n-s+1/2)}\n {\\mathrm B(1/2,1/2)x^s(1-x)^{n-s}} .\n\\end{equation}", "\\[\n \\mathcal T_n(\\rho)=\\bigcup_{p'\\in\\mathcal C_n}\\Theta(p',\\rho),\\qquad\n V_n(\\rho)=\\sup\\mathcal T_n(\\rho).\n\\]"], "cite": ["~\\cite{howard2021}"], "ref": [], "emph": [], "tt": []}]

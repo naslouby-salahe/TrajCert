@@ -1,1 +1,0 @@
-The answer to the opening question depends on how errors are distributed among closures. The fraction resolved and the error rate among resolved cases determine the shape of the information profile. Timing determines its vertical displacement. This separation yields a sharp risk interval and a simple test for the value of recording an extra band.

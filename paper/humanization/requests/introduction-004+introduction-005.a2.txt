@@ -1,3 +1,0 @@
-The risks compatible with an information cap on the resolution record form an explicit interval whose endpoints are attained by compatible completions. Refining the record shifts the entire information profile by an observable constant, which yields the exact interval of budgets in which a finer record certifies a threshold that a coarser one cannot.
-
-If the sharp upper risk reaches the threshold, every uniformly valid rule has probability at most $\delta$ of ever certifying, however many cases accumulate. Below the threshold, a valid rule certifies with probability one. Timing can therefore move a problem from infeasible to feasible.

@@ -1,3 +1,0 @@
-The best possible first-order rate of convergence is $\log(1/\delta)$ over some KL information rate. No finer record can give a higher rate, and there is a simple criterion for equality.
-
-All completions compatible with the data so far define a time-uniform confidence set. It can be checked, in time linear in the data, whether a given level is certified.

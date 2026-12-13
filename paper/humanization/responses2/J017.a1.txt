@@ -1,7 +1,0 @@
-Suppose after observing a large number of cases, the service is still unable to certify. Can some better method of analysis achieve this, or does the information recorded need to be changed? One way to distinguish between these alternatives is to assume that all the cases observed are mutually independent, subject only to some unspecified joint distribution with $\theta \leq \beta$.
-
-The rule observes only the sequence of mature categories. So $T_{\rm cert}$ is a stopping time with respect to the mature prefix sequences and an arbitrary law-independent source of randomness; it takes the value $\infty$ if no certificate is ever produced. A rule is said to be valid if
-[EQ1] 
-for all possible joint laws. We wish to know under what conditions a valid rule may achieve power 1 (that is, certify with probability 1).
-
-$\mathcal N$ denotes all $p$ which have some completion $q$ such that $\theta \geq \beta$ and $I(Y;Z) \leq \rho$. Equality is allowed, since the condition on false certificates is strict. Clearly $\mathcal N$ is a closed subset of the set of all probability vectors, so is compact. Also $p \in \mathcal N$ iff $U(p,\rho) \geq \beta$ for any admissible $p$.

@@ -1,1 +1,0 @@
-Using a Bernoulli confidence sequence on the resolved labels (assuming that resolution is ignorable) the reference procedure certified 98 streams at $\beta=.09$ by 20,000 (the same number as the endpoint). At $\beta=.04$, under late harm, it erroneously certified 7. So assuming ignorable resolution may lead to over-optimism.

@@ -1,1 +1,0 @@
-The benchmark~[eqref: eq:benchmark] distinguishes between what information can be obtained from a record and how well any given algorithm performs. A change-of-measure is at the heart of most results on power-one tests~[cite:agrawal2025,ramdas2026]. It is the structure of the resolution problem that dictates under what circumstances refinement increases the information rate.

@@ -1,3 +1,0 @@
-The set of risks compatible with an information cap is an interval, with minimum and maximum values corresponding to particular compatible completions. Changing to a more refined record merely adds an observable constant to all elements of the information profile; this gives precisely the range of budgets over which the more refined record will certify a level un-certifiable under the coarser record.
-
-So if the upper bound to compatible risks equals the threshold, no valid rule will certify with positive probability, no matter how large the sample. If the upper bound is less than the threshold, some valid rule will certify with probability 1. Hence timing may convert an otherwise infeasible problem to a feasible one.

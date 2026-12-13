@@ -1,5 +1,0 @@
-For events taking some time to resolve, is there value in also recording time to resolution towards achieving a certifiable risk level? TrajCert posits a maximum possible amount of mutual information between the outcome and the category in which it resolves (or does not resolve).
-
-Changing the time scale simply adds an obvious constant to all the quantities involved. A 'sharp' upper end point for risk is obtained, and conditions are given under which changing this time scale affects the performance of any sequence.
-
-At or above the sharp end point, no uniformly valid procedure can certify with probability greater than the specified error rate. At values lower than this, certainty of eventual certification is possible.

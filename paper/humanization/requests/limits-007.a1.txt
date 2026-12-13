@@ -1,1 +1,0 @@
-The distinction at equality matters. A known population with upper endpoint $\beta$ meets the safety requirement. A sample from this population can be arbitrarily hard to distinguish from a population that violates it.

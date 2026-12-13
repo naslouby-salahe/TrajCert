@@ -1,5 +1,0 @@
-A service may be able to decide whether to provide a service at $\beta$ without searching all risks. Assume it has ranges $a^-,a^+,b^-,b^+$ for each of the two masses, and let $a_k^\pm,b_k^\pm$ denote the corresponding bounds of cells. If $1-b^-\le\beta$, then there is no need to search further.
-
-In most cases we can assume [EQ1], so all rates of plausible harms fall short of $\beta$. Then for any applicable law with $a<\beta<a+c$, the cost of providing information sufficient to reach this is [EQ2]. So we wish to find the maximum value of the (concave) sum of the masses' entropies subject to $a\le\beta$, $b\le 1-\beta$, and $(a,b)$ in the rectangle and simplex.
-
-The function is clearly concave as $m$ is the perspective of $h$. An upper bound on the maximum would be enough to determine if a service should be provided at $\beta$.
