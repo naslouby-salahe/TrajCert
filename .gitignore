@@ -231,3 +231,6 @@ mutants/
 # Machine-local data links and editor settings
 /data/
 .vscode/
+
+# Humanization campaign workspace
+paper/humanization/

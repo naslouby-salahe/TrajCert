@@ -1,63 +1,63 @@
 \section{Implications for reliable IoT security monitoring}\label{sec:end}
-At sites with different review practices, the same detector can call for different verification records. What an auditor can certify depends on which timing differences the record preserves and which information cap the site can justify.
+Review practices differ between sites, so the same detector can call for different verification records. The certificate an auditor can obtain depends on which timing differences the record preserves and which information cap the site can justify.
 
 \begin{table*}[t]
-\caption{Quantities needed to interpret a certificate for one monitoring population}\label{tab:audit}
+\caption{Quantities required to interpret a certificate for one monitoring population}\label{tab:audit}
 \centering
 \begin{tabular}{@{}lp{0.74\textwidth}@{}}
 \toprule
 Quantity & Operational meaning\\
 \midrule
-$Y,\theta$ & A specified error on one decision and its probability across all eligible cases.\\
-$T,H$ & Time from enrollment to verification and the fixed horizon after which the enrolled case enters the mature sequence.\\
-$Z,K$ & One of $K$ closing bands or an unresolved case, retained in the denominator.\\
-$\rho,\tau$ & The assumed information cap and the minimum compatible with the observable law.\\
-$U$ & The largest population risk still possible if that law were known exactly.\\
-$\overline V_n$ & A conservative upper bound accounting for sampling and numerical uncertainty.\\
-$\beta,\delta$ & The risk limit and the tolerated probability of ever issuing a false certificate under the stated assumptions.\\
+$Y,\theta$ & A specified error on a single decision, and its probability over all eligible cases.\\
+$T,H$ & Time from enrollment to verification, and the fixed horizon after which an enrolled case enters the mature sequence.\\
+$Z,K$ & One of $K$ closing bands, or an unresolved case, which stays in the denominator.\\
+$\rho,\tau$ & The assumed information cap, and the minimum value compatible with the observable law.\\
+$U$ & The largest population risk that remains possible if that law were known exactly.\\
+$\overline V_n$ & A conservative upper bound that accounts for sampling and numerical uncertainty.\\
+$\beta,\delta$ & The risk limit, and the tolerated probability of ever issuing a false certificate under the stated assumptions.\\
 \bottomrule
 \end{tabular}
 \end{table*}
 
 \subsection{What an auditor can decide}
-Table~\ref{tab:audit} links the audit design to the decision. Before monitoring begins, specify the population, detector version, operating threshold, reference protocol and deadline. The risk limit $\beta$ applies to the resulting decisions. It is distinct from the score threshold that triggers an alert. Choose $\delta$ to limit the probability of ever issuing a false certificate for this audit.
+Table~\ref{tab:audit} relates the audit design to the decision. The population, detector version, operating threshold, reference protocol and deadline should be fixed before monitoring begins. The risk limit $\beta$ applies to the resulting decisions and should not be confused with the score threshold that triggers an alert. Choose $\delta$ to limit the total probability of ever issuing a false certificate during this audit.
 
-For each monitoring decision, report the observed errors and open cases, the compatibility diagnostic and the upper enclosure alongside the risk limit. A reviewer can then trace a certificate to an explicit comparison and distinguish a failed assumption from insufficient evidence. This explains the population decision. Explaining which features triggered an individual alert requires a separate analysis of the detector.
+For each monitoring decision, the number of observed errors and open cases should be reported, together with the compatibility diagnostic and the upper enclosure alongside the risk limit. A reviewer can then trace any certificate to an explicit comparison, and can distinguish a failed assumption from insufficient evidence. This is enough to explain the population decision. Explaining which features triggered an individual alert requires a separate analysis of the detector.
 
-Run the support and direct checks before an expensive search. If the upper enclosure still exceeds the limit, withhold certification. The fixed inputs in Section~\ref{sec:fixed} establish complementary decisions, with no general ordering of runtime or sequential power.
+The support and direct checks should be run before an expensive search. If the upper enclosure still exceeds the limit, certification is withheld. The fixed inputs in Section~\ref{sec:fixed} establish complementary decisions, with no general ordering of runtime or sequential power between them.
 
-Extending the deadline postpones each observation and may reveal more outcomes. Recording finer times at the same deadline leaves exactly the same cases open. Its value comes from differences among the cases already closed. If the upper risk exceeds the limit even with the population law known, collecting more of the same records cannot overcome that ambiguity. An inconclusive finite audit alone cannot establish that diagnosis.
+Extending the deadline postpones each observation and may reveal more outcomes. Recording finer times at the same deadline leaves exactly the same cases open, so its value comes only from differences among the cases already closed. If the upper risk exceeds the limit even with the population law known, collecting more of the same records cannot overcome that ambiguity. A finite audit that is inconclusive cannot, on its own, establish that diagnosis.
 
 \subsection{Choosing a defensible range}
-Consider a separate historical audit in which follow-up eventually established outcomes even for cases still open at $H$. Reconstruct the finest proposed record at that deadline. Let $\tau_{\rm ref},r_{\rm ref},q_{\rm ref},c_{\rm ref}$ describe that cohort, with $0<c_{\rm ref}<1$. For a plausible harm rate $v$ among its open cases, the corresponding information cost is
+Consider a separate, past audit in which follow-up eventually established outcomes even for cases still open at $H$. Reconstruct the finest proposed record for that audit at the deadline. Let $\tau_{\rm ref},r_{\rm ref},q_{\rm ref},c_{\rm ref}$ denote the corresponding quantities for that cohort, with $0<c_{\rm ref}<1$. If a plausible harm rate $v$ is assumed among its open cases, the corresponding information cost is
 \[
 \begin{aligned}
  &\tau_{\rm ref}+h(r_{\rm ref}q_{\rm ref}+c_{\rm ref}v)\\
  &\qquad{}-r_{\rm ref}h(q_{\rm ref})-c_{\rm ref}h(v).
 \end{aligned}
 \]
-Convexity bounds this cost over a range of $v$ by the larger endpoint value. The resulting cap may also admit rates on the other side of $q_{\rm ref}$. Allow for historical sampling uncertainty and justify transfer across populations, recording resolutions and review protocols before applying a common cap to new cases. Recomputing the budget from each live partition's floor plus the same residual would erase the gain in Section~\ref{sec:value}.
+By convexity, this cost over a range of $v$ is bounded by the larger of its values at the endpoints. The resulting cap may therefore also admit rates on either side of $q_{\rm ref}$. Allow for historical sampling uncertainty, justify transfer across populations, and record resolutions and review protocols before applying a common cap to new cases. Recomputing the budget from each live partition's floor plus the same residual would erase the gain in Section~\ref{sec:value}.
 
-In the two-band example the auditor can reject $0.05$ at the population level. The timing contrast alone cannot justify $0.08$, even though that value permits certification at $0.18$. In the absence of supporting evidence the appropriate report is a sensitivity curve.
+In the two-band example, the auditor can reject $0.05$ at the population level. The timing contrast alone cannot justify $0.08$, even though that value would permit certification at $0.18$. Without supporting evidence, the appropriate report is a sensitivity curve.
 
-Compare the proposed range with the compatibility floor and safety frontier. A range entirely below the population floor contradicts the observable law. With finite data, use the lower confidence bound on the floor for this comparison. A range crossing the frontier leaves the decision sensitive to unobserved selection. The cap $\log 2$ always admits the unrestricted interval because a binary outcome has at most that much entropy. At the other extreme, choosing the floor when both groups have positive mass assumes equal risk among resolved and unresolved cases. The 15-second replay illustrates how a residual of just $0.00031$ nats can matter near a risk limit. The $0.08$ nats in the strong contrast instead bound total information, including timing differences. Neither value supplies a transferable default.
+Compare the proposed range with the compatibility floor and the safety frontier. A range lying entirely below the population floor contradicts the observable law. With finite data, the lower confidence bound on the floor should be used for this comparison. A range crossing the frontier leaves the decision sensitive to unobserved selection. The cap $\log 2$ always admits the unrestricted interval, because a binary outcome has at most that much entropy. At the other extreme, choosing the floor when both groups have positive mass amounts to assuming equal risk among resolved and unresolved cases. As the 15-second replay illustrates, a residual of just $0.00031$ nats can matter near a risk limit. On the other hand, the $0.08$ nats in the strong contrast bound total information, including timing differences. It would therefore be inappropriate to adopt either value as a transferable default.
 
 \subsection{Recording and analysing review times}
-Keeping the finest available time stamp preserves the option to merge bands. For a common cap valid at that resolution, Theorem~\ref{thm:cost} shows that free recording cannot increase the optimal first-order sample cost. In the matched control, estimating more cell probabilities reduced the power of the coordinatewise procedure without changing the population bound. Historical reviews can guide a choice of bands by showing where resolved error rates differ and whether the proposed budgets intersect the decision window. Reserve fresh cases for monitoring or account for selection across partitions.
+Keeping the finest available time stamp preserves the option of merging bands. For a common cap valid at that resolution, Theorem~\ref{thm:cost} shows that free recording cannot increase the optimal first-order sample cost. In the matched control, estimating additional cell probabilities reduced the power of the coordinatewise procedure without changing the population bound. Historical reviews can therefore guide the choice of bands, by showing where resolved error rates differ and whether the proposed budgets intersect the decision window. Fresh cases should be reserved for monitoring, or selection across partitions accounted for.
 
 \subsection{Local assurance after collaborative training}
-A participant in a federated malware detection system could audit a fixed deployment during a stable monitoring epoch. Other participants might share the classifier yet differ in access to device logs, referral practices or the cases selected for review. The substitution control preserves local endpoint probabilities and still introduces errors. Agreement on those probabilities alone therefore gives a poor basis for borrowing a timing profile. The failures of local bounds under inadequate budgets also show why retaining local data cannot substitute for justifying the cap.
+A participant in a federated malware detection system could audit its current deployment over a fixed period, during a stable monitoring epoch. Other participants might use the same classifier yet differ in access to device logs, referral practices or the cases selected for review. The substitution control preserves local endpoint probabilities and still introduces errors. Agreement on those probabilities alone is therefore a poor basis for borrowing a timing profile. The failures of local bounds under inadequate budgets also show that retaining local data cannot substitute for justifying the cap.
 
-A certificate for one participant concerns its specified population. A claim about a weighted mixture would require a defined target and evidence appropriate to that mixture. Simultaneous claims for all participants require joint error control. The single-stream guarantee does not cover arbitrary client dependence, adaptive client selection or repeated unadjusted decisions across model updates. The evidence here consists of synthetic population contrasts and retrospective reviews. Live federated monitoring remains untested.
+A certificate for one participant applies only to its specified population. A claim about a weighted mixture would depend on a defined target and on evidence appropriate to that mixture. Simultaneous claims for all participants would require joint error control. The single-stream guarantee gives no control over errors from dependence between clients, adaptive client selection or repeated unadjusted decisions across model updates. The evidence here consists of synthetic population contrasts and retrospective reviews, and no results from live federated monitoring are available.
 
-Drift can break the guarantee in two ways. If observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Even with stable observed frequencies, a change in the hidden harm rate can move the true risk outside the assumed interval. A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. These data would give direct guidance as to the relevant range of sensitivities.
+Drift can violate the guarantee in two ways. First, if the observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Second, even with stable observed frequencies, a change in the hidden harm rate can move the true risk outside the assumed interval. A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. Such data would give direct guidance on the relevant range of sensitivities.
 
-Trustworthy ascertainment remains essential because manipulated times, poisoned records and incorrect verdicts can invalidate the premises.
+Reliable ascertainment is essential, because manipulated times, poisoned records and incorrect verdicts can invalidate the premises.
 
 \section{Conclusion}\label{sec:conclusion}
-For an intrusion detector under audit, the timing of verified errors can determine whether a risk limit is certifiable. Under a common valid information cap, an observable shift in the information profile locates the thresholds for which finer records make eventual certification attainable. Equality at the risk limit suffices for a known population, whereas sequential certification with power one requires a strict margin. The least favourable observable law determines when refinement also reduces the optimal first-order sampling cost.
+For an intrusion detector under audit, the timing of verified errors can determine whether a risk limit can be certified. Under a common valid information cap, an observable shift in the information profile locates the thresholds for which finer records make eventual certification attainable. For a known population, equality at the risk limit suffices, whereas sequential certification with power one requires a strict margin. The least favourable observable law determines when refinement also reduces the optimal first-order sampling cost.
 
-Two bands crossed the sequential boundary in the strong-contrast simulation. The matched control shows the finite-sample cost of estimating extra categories without a timing contrast. In HITL-IoT, restoring the masked labels exposed the sensitivity of the reviewed cohort's risk to a small change in the cap. Operational certification requires a stable observation process, a justified information cap, correctly ascertained outcomes for resolved cases and conservative numerical enclosures. Sites sharing detection models have a reason to retain review times and seek independent follow-up of open cases in the population for which assurance is needed.
+In the strong-contrast simulation, two bands crossed the sequential boundary. The matched control shows the finite-sample cost of estimating additional categories when there is no timing contrast. In HITL-IoT, restoring the masked labels revealed the sensitivity of the reviewed cohort's risk to a small change in the cap. Operational certification would require a stable observation process, a justified information cap, correctly ascertained outcomes for resolved cases and conservative numerical enclosures. Sites sharing detection models therefore have reason to retain review times and to seek independent follow-up of open cases in the population for which assurance is needed.
 
 \section*{Statements and Declarations}
 \subsection*{Funding}

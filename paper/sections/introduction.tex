@@ -1,4 +1,4 @@
-For the two sites, the fraction resolved and the error rate among resolved cases determine the same curve relating hidden error mass to information. Timing shifts the first site's curve upward by an observable amount. This shift can exclude high risks compatible with the second site's record. If it exceeds the cap even at the minimum, the first site's data contradict the assumption.
+For the two sites, the fraction resolved and error rate when resolved will give rise to the same curve of hidden error mass versus information. Timing translates this curve upwards for the first site, ruling out some of the higher risks consistent with observations at the second site. If it exceeds the cap even at the minimum, the first site's data contradict the assumption.
 
 \begin{figure*}[t]
 \centering
@@ -17,24 +17,24 @@ For the two sites, the fraction resolved and the error rate among resolved cases
 \draw[flow](a)--(b);\draw[flow](b)--(c);\draw[flow](a)--(d);
 \draw[flow](d)--(e);\draw[flow](e)--(f);\draw[flow](c.south)--++(0,-4.5mm)-|(e.north);
 \end{tikzpicture}}
-\caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. A single upper bound covers their union at each monitoring time}\label{fig:framework}
+\caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. The union of all corresponding intervals is bounded by a single upper bound at each monitoring time}\label{fig:framework}
 \end{figure*}
 
-\noindent\textbf{RQ1.} Which population risks are compatible with incomplete verification under a cap on mutual information?
+\noindent\textbf{RQ1.} What are the possible population risks given incomplete verification subject to a cap on mutual information?
 
-\noindent\textbf{RQ2.} When does finer timing narrow this interval enough to make certification attainable?
+\noindent\textbf{RQ2.} How much improvement in this interval may be expected from finer timing, and in particular, when will it be small enough to permit certification?
 
-\noindent\textbf{RQ3.} How can a confidence sequence for the observed record yield conservative risk certificates valid at every monitoring time?
+\noindent\textbf{RQ3.} Given observations up to some time, how can a confidence sequence for the observed record yield conservative risk certificates valid at every monitoring time?
 
-TrajCert makes four contributions.
+There are four main contributions of TrajCert.
 \begin{enumerate}
-\item \emph{Sharp identification and the exact value of timing} (Sections~\ref{sec:model} and~\ref{sec:value}). The set of risks compatible with an information cap is an interval, with minimum and maximum values corresponding to particular compatible completions. Refining the record adds an observable constant to the entire information profile. This identifies exactly which budgets allow a population certificate only at the finer resolution.
-\item \emph{Limits of certification} (Section~\ref{sec:limits}). If the sharp upper risk reaches or exceeds the threshold, every valid rule has probability at most $\delta$ of ever certifying, no matter how large the sample. If the upper bound is less than the threshold, a single valid rule can eventually certify with probability one. Hence timing may convert an otherwise infeasible problem to a feasible one.
-\item \emph{Optimal sampling cost and refinement} (Section~\ref{sec:limits}). For a fixed law strictly below the boundary, the optimal first-order cost as the error tolerance vanishes is $\log(1/\delta)$ divided by a Kullback--Leibler information rate. Finer records never reduce this rate, and an equality criterion identifies when they leave it unchanged.
-\item \emph{Conservative sequential certification} (Section~\ref{sec:seq}). A time-uniform confidence region for the observed law is projected through all compatible completions, and two linear-time checks can establish certification at a fixed threshold without a search.
+\item \emph{Sharp identification and the exact value of timing} (Sections~\ref{sec:model} and~\ref{sec:value}). The set of all risks consistent with a given information cap is an interval. The extremes of this interval correspond to particular ways of completing the observations. Finer timing simply increases all points of the information curve by an observable constant. Hence one can determine precisely for what information caps a population certificate can be given using the finer but not the coarser timing.
+\item \emph{Limits of certification} (Section~\ref{sec:limits}). If the sharp upper risk is greater than or equal to the threshold, then no valid rule will ever certify with probability greater than $\delta$, regardless of the amount of data. On the other hand, if the sharp upper risk is less than the threshold, some valid rule will almost surely certify after a finite time. Thus, allowing timing may make an otherwise infeasible certification possible.
+\item \emph{Optimal sampling cost and refinement} (Section~\ref{sec:limits}). Suppose the true law lies strictly below the boundary. Then, as the error tolerance vanishes, the optimal first-order sampling cost is asymptotically $\log(1/\delta)$ divided by a Kullback--Leibler information rate. Finer records never reduce this rate, and an equality criterion identifies when they leave it unchanged.
+\item \emph{Conservative sequential certification} (Section~\ref{sec:seq}). Given the data so far, a time-uniform confidence region for the observed law is projected through all compatible completions, and two tests, each taking linear time, can establish certification at a fixed threshold without a search.
 \end{enumerate}
-The most consequential case occurs when the threshold lies strictly above the refined upper risk and at or below the endpoint upper risk. Even an unlimited supply of endpoint observations then cannot match what timing makes attainable. This explains why differences between recording schemes can persist even if one replaces the statistical algorithm.
+The interesting situation is that of a threshold no greater than the endpoint upper risk, but greater than the refined upper risk. In this case no amount of data recorded at endpoints is sufficient to guarantee certification. It follows that changing only the statistical procedure will not remove any advantage of one method of recording data over another.
 
-Figure~\ref{fig:framework} shows how TrajCert turns this population argument into a monitoring rule. It projects uncertainty about the observed frequencies through all compatible completions.
+TrajCert applies these ideas to the problem of monitoring, as illustrated in Figure~\ref{fig:framework}, by extending the confidence set for the observed law over all compatible completions.
 
-Section~\ref{sec:related} reviews the evidence on verification and inference with missing outcomes. Sections~\ref{sec:model} and~\ref{sec:value} derive the sharp risk interval and the effect of timing. Sections~\ref{sec:limits} and~\ref{sec:seq} establish the limits and sampling cost of sequential certification and give a conservative monitoring rule. Section~\ref{sec:experiments} separates gains in population information from the cost of estimating more categories. It covers simulations, fixed-count checks, the HITL-IoT replay and a synthetic control for borrowing timing information across populations. Section~\ref{sec:end} discusses IoT monitoring practice and Section~\ref{sec:conclusion} concludes. Appendix~\ref{sec:diagnostics} details the designs and numerical checks.
+Section~\ref{sec:related} summarizes related work on verification and inference with missing outcomes. Section~\ref{sec:model} derives the sharp risk interval and Section~\ref{sec:value} quantifies the benefit of timing. Sections~\ref{sec:limits} and~\ref{sec:seq} establish the limits and sampling cost of sequential certification and give a conservative monitoring rule. Section~\ref{sec:experiments} considers the additional benefit of timing relative to the penalty of having more categories to estimate. It includes simulation studies, fixed-count checks, the HITL-IoT replay and a synthetic control for borrowing timing information across populations. Section~\ref{sec:end} discusses IoT monitoring practice and Section~\ref{sec:conclusion} concludes. Appendix~\ref{sec:diagnostics} gives further details of the designs and numerical checks.

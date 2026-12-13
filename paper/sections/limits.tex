@@ -1,35 +1,35 @@
 \section{What any monitoring rule can achieve}\label{sec:limits}
-If an audit keeps ending without a certificate, would more cases help, or must the team change what it records? To distinguish between these alternatives, consider independent cases from any common joint law satisfying the cap. The rule observes only the sequence of successively matured categories. Let $T_{\rm cert}$, the time of first certificate, be a stopping time relative to these sequences, augmented by an arbitrary (distribution-free) randomization. Set $T_{\rm cert}=\infty$ if no certificate ever occurs. A rule is valid for given $0<\beta<1$ and $0<\delta<1$ if
+Suppose the procedure fails to produce a certificate. Is further sampling likely to be useful, or is it necessary to alter the quantities recorded? To decide between these possibilities, take a sequence of independent cases from any common joint law satisfying the cap. The rule observes only the sequence of successively matured categories. Let $T_{\rm cert}$, the time of first certificate, be a stopping time relative to these sequences, augmented by an arbitrary (distribution-free) randomization. Set $T_{\rm cert}=\infty$ if no certificate ever occurs. A rule is valid for given $0<\beta<1$ and $0<\delta<1$ if
 \[
  \sup_{\theta>\beta,\ I(Y;Z)\le\rho}
  P(T_{\rm cert}<\infty)\le\delta ,
 \]
-the supremum being over all possible laws. The question is when a valid rule can have power one, meaning eventual certification with probability one.
+where the supremum is taken over all possible laws. The question is when a valid rule can have power one, meaning eventual certification with probability one.
 
 \subsection{The boundary between information and sample size}
-Denote by $\mathcal N$ all distributions on the observable variables which can be completed to satisfy $\theta\ge\beta$ and $I(Y;Z)\le\rho$. Equality is allowed here, even though the false-certificate criterion uses strict inequality. It is compact as the continuous image of a closed subset of the finite joint probability simplex. For a compatible $p$, $p\in\mathcal N$ iff $U(p,\rho)\ge\beta$.
+Let $\mathcal N$ be the set of all distributions on the observable variables which admit some completion with $\theta\ge\beta$ and $I(Y;Z)\le\rho$. Equality is allowed here, even though the false-certificate criterion uses strict inequality. It is compact as the continuous image of a closed subset of the finite joint probability simplex. Also, if $p$ is compatible then $p\in\mathcal N$ if and only if $U(p,\rho)\ge\beta$.
 
 \begin{theorem}[Certification boundary]\label{thm:limit}
 For all compatible $p$ with $U(p,\rho)\ge\beta$, any valid rule has total power at most $\delta$ over all time. A single valid rule has power one at every compatible $p$ with $U(p,\rho)<\beta$.
 \end{theorem}
 \begin{proof}
-For a completion with risk above $\beta$, validity gives the assertion because every completion induces the same observation sequence in distribution. At equality, independently change each zero label to one with probability $\epsilon$. Since $Z$ is unchanged, this defines a stochastic mapping from $Y$. Data processing preserves the information cap. Risk becomes $\beta+\epsilon(1-\beta)$. Coupling the two sequences gives probability at most $n\epsilon$ of any change through time $n$. Thus $P_p(T_{\rm cert}\le n)\le\delta+n\epsilon$. Send $\epsilon$ to zero and then $n$ to infinity. For the converse, put $d=2K+1$, write $\widehat p_n$ for the empirical category frequencies and define
+If the risk of the completion exceeds $\beta$, this is immediate from the definition of validity, since all completions lead to the same distribution of observations. If the risk is equal to $\beta$, flip each 0 to 1 independently with probability $\epsilon$. This is a channel with input $Y$ and output $Y'$, leaving $Z$ fixed. Hence $I(Y';Z)\le I(Y;Z)$, while the risk is increased to $\beta+\epsilon(1-\beta)$. Coupling the corresponding observation sequences, the probability of a difference in the first $n$ observations is no greater than $n\epsilon$. Hence $P_p(T_{\rm cert}\le n)\le\delta+n\epsilon$, and the result follows as $\epsilon\downarrow0$ and $n\to\infty$. Conversely, take $d=2K+1$, let $\widehat p_n$ be the vector of relative frequencies of the $d$ categories up to time $n$, and set
 \[
 \begin{gathered} \mathcal I(p)=\min_{w\in\mathcal N}\mathrm{KL}(p\Vert w),\\
  \mathrm{KL}(p\Vert w)=\sum_{i:p_i>0}p_i\log(p_i/w_i),\end{gathered}
 \]
-using infinity at a positive mass divided by zero. A full-support independent law with harm probability $\beta$ gives a finite objective. Compactness and lower semicontinuity give a minimum and make $\mathcal I$ lower semicontinuous. It vanishes precisely on $\mathcal N$. Stop at the first $n\ge1$ satisfying
+with the convention that a strictly positive numerator over zero is infinite. Taking an i.i.d. distribution with all symbols possible and with $\theta=\beta$, the quantity to be minimized is finite. Since the domain is compact and the objective function is lower semicontinuous, there is a minimizer, and $\mathcal I$ is lower semicontinuous. Its zero set is $\mathcal N$. Now stop at the smallest $n\ge1$ such that
 \begin{equation}\label{eq:benchmark}
  n\mathcal I(\widehat p_n)\ge
  \log\{(n+1)^d n(n+1)/\delta\}.
 \end{equation}
-Under $w\in\mathcal N$, each empirical vector $v$ has probability at most $\exp\{-n\mathrm{KL}(v\Vert w)\}$, by comparing its likelihood with that under $v$. There are at most $(n+1)^d$ such vectors. Summing over them and then over $n$ gives the error bound $\sum_{n\ge1}\delta/[n(n+1)]=\delta$. Off $\mathcal N$, the strong law and lower semicontinuity give $\liminf_n\mathcal I(\widehat p_n)\ge\mathcal I(p)>0$ almost surely. The threshold grows logarithmically.
+If $w\in\mathcal N$, any particular vector $v$ occurs with probability at most $\exp\{-n\,\mathrm{KL}(v\Vert w)\}$, since the probability of the observations under $w$ is no larger than that under $v$. There are no more than $(n+1)^d$ possible values of $v$, so summing first over these and then over $n$ gives total probability of stopping no greater than $\sum_{n\ge1}\delta/[n(n+1)]=\delta$. If $p$ is not in $\mathcal N$, the strong law of large numbers and lower semicontinuity imply that, with probability one, $\liminf_n\mathcal I(\widehat p_n)\ge\mathcal I(p)>0$, while the cut-off increases only as $\log n$.
 \end{proof}
 
-The distinction at equality matters. A known population with upper endpoint $\beta$ meets the safety requirement. A sample from this population can be arbitrarily hard to distinguish from a population that violates it.
+The distinction at equality is important. A known population with upper endpoint $\beta$ meets the safety requirement. Samples from this population can be arbitrarily hard to tell apart from a population that violates it.
 
 \begin{corollary}[When timing makes power one possible]\label{cor:switch}
-For nested records and a cap valid at the finer resolution, timing moves the problem from power at most $\delta$ to attainable power one exactly when
+For nested records and a cap valid at the finer resolution, timing changes the problem from power at most $\delta$ to attainable power one exactly when
 \[
  U_F<\beta\le U_C .
 \] For $0<c<1$ and $q<\beta\le a+c$, this is equivalent to
@@ -37,41 +37,41 @@ For nested records and a cap valid at the finer resolution, timing moves the pro
 \begin{gathered} \rho\in[\max\{\tau_F,\bar\rho_C(\beta)\},\bar\rho_F(\beta)),
  \\ \bar\rho_j(a+c)=S_j(c),\quad j=C,F.\end{gathered}
 \end{equation}
-Outside this threshold range there is no switch.
+There will be no such change of power outside these limits.
 \end{corollary}
 \begin{proof}
-The equal-proportion lift in Section~\ref{sec:value} makes every adverse coarse completion possible under the fine cap when timing is hidden. Apply Theorem~\ref{thm:limit} at each resolution. On the strictly increasing branch, $U_j<\beta$ holds exactly below $S_j(\beta-a)$ for a compatible budget, including at the support limit $\beta=a+c$. Both intervals contain $q$ and end at or below $a+c$.
+With an equal proportion at all resolutions (Section~\ref{sec:value}), all completions to coarser records would be admissible against the finer cap if timing were unknown. So applying Theorem~\ref{thm:limit} at each resolution, on the strictly increasing branch, $U_j<\beta$ holds exactly below $S_j(\beta-a)$ for a compatible budget, including at the support limit $\beta=a+c$. Each of these ranges includes $q$ and extends no further than $a+c$.
 \end{proof}
 
-The open and closed ends in~\eqref{eq:window} correspond to the opposite endpoint types in Theorem~\ref{thm:frontier}. For the two bands in Section~\ref{sec:model} at $\beta=0.18$, the cap $0.08$ exceeds both the fine floor and the endpoint frontier but lies below the fine frontier. Under the sampling assumptions a valid two-band rule can certify with probability one, whereas any valid endpoint rule certifies with probability at most $\delta$. At $0.05$ the fine floor already exceeds the cap, so the model is incompatible.
+The open and closed intervals in~\eqref{eq:window} reflect the two cases of open and closed endpoints in Theorem~\ref{thm:frontier}. With two bands as in Section~\ref{sec:model}, taking $\beta=0.18$, the cap $0.08$ is greater than the minimum value for the finer record and greater than the frontier for endpoints, but less than the frontier for finer records. Hence some valid rules using two bands would have power one, while all valid rules using only endpoints would have power no greater than $\delta$. If the cap were $0.05$, it would be less than the minimum for the finer record, so the model would be incompatible.
 
 \subsection{The statistical value of finer records}
-The benchmark~\eqref{eq:benchmark} distinguishes between what information can be obtained from a record and how well any given algorithm performs. The underlying change-of-measure argument is standard in the theory of power-one tests, as in the preprints by Agrawal et al.\ and Ramdas discussed in Section~\ref{sec:related}. It is the structure of the resolution problem that dictates when refinement changes its information rate.
+As defined in~\eqref{eq:benchmark}, this quantity relates only to the amount of information available, not to the quality of any particular procedure. The underlying change-of-measure argument is standard in the theory of power-one tests, as in the preprints by Agrawal et al.\ and Ramdas discussed in Section~\ref{sec:related}. It is the structure of the resolution problem that dictates when refinement changes its information rate.
 
 \begin{theorem}[Sampling cost and equality under refinement]\label{thm:cost}
-Suppose $p\notin\mathcal N$. Any valid rule of power one at $p$ satisfies
+Let $p\notin\mathcal N$. Then all valid rules with power one against $p$ must satisfy
 \[
  E_p T_{\rm cert}\ \ge\ \frac{\log(1/\delta)}{\mathcal I(p)}.
 \]
-For~\eqref{eq:benchmark}, the ratio of the two sides tends to one as $\delta\downarrow0$ at fixed $p$ and partition. For nested partitions, $\mathcal I_F(p_F)\ge\mathcal I_C(p_C)$. If $p_F$ has full support, equality holds exactly when some minimizing coarse law lifts to $\mathcal N_F$ by preserving the conditional fine-band proportions of $p_F$ within each observed coarse category, separately for each label.
+Applying $\delta\downarrow0$ with $p$ and the partition fixed, the left- and right-hand sides of~\eqref{eq:benchmark} have limiting ratio $1$. For nested partitions, $\mathcal I_F(p_F)\ge\mathcal I_C(p_C)$. If $p_F$ assigns positive mass to all bands, there will be equality if and only if at least one minimizing law under the coarse partition can be extended to $\mathcal N_F$, keeping the proportions of the fine bands, conditional on each observed coarse category and on the label.
 \end{theorem}
 \begin{proof}
-If $E_pT_{\rm cert}=\infty$, the lower bound is immediate. Otherwise fix $w\in\mathcal N$ with finite divergence. Write $A_n=\{T_{\rm cert}\le n\}$ and let $\mathrm{kl}$ denote binary relative entropy. The stopped record includes the rule's randomization, whose law is common to both experiments. Inclusion of increment $i\le n$ depends only on the past and this randomization. Conditional on inclusion, its expected log likelihood ratio under $p$ is the categorical divergence $\mathrm{KL}(p\Vert w)$. Summing and mapping the stopped record to the indicator of $A_n$ gives, by data processing,
+There is nothing to prove if $E_p T_{\rm cert}=\infty$. So assume $w\in\mathcal N$ such that $\mathrm{KL}(p\Vert w)<\infty$. Let $A_n$ be the event $T_{\rm cert}\le n$, and $\mathrm{kl}$ the binary relative entropy. The stopped record includes the rule's randomization, whose law is common to both experiments. Whether sample $i$ is included for $i\le n$ is determined by earlier observations and these additional random draws. Conditional on inclusion, its expected log likelihood ratio under $p$ is the categorical divergence $\mathrm{KL}(p\Vert w)$. Summing and then applying the map sending the truncated history to $1\{A_n\}$, data processing gives,
 \[
 \begin{aligned}
  E_p(T_{\rm cert}\wedge n)\,\mathrm{KL}(p\Vert w)
  &\ge \mathrm{kl}\big(P_p(A_n)\Vert P_w(A_n)\big).
 \end{aligned}
 \]
-The two probabilities increase to one and to some $\alpha\le\delta$, respectively, by power one and Theorem~\ref{thm:limit}. Monotone convergence on the left and lower semicontinuity on the right give a product at least $\log(1/\alpha)\ge\log(1/\delta)$. Choosing a minimizing null law gives the stated bound.
+As $n\to\infty$, these approach $1$ and $\alpha\le\delta$ respectively, by power one and Theorem~\ref{thm:limit}. Taking limits using monotone convergence and lower semicontinuity, respectively, the left side is thus at least $\log(1/\alpha)$, and so at least $\log(1/\delta)$. Finally take the minimum over $w\in\mathcal N$.
 
-For $0<\eta<\mathcal I(p)$, some neighborhood of $p$ has $\mathcal I>\mathcal I(p)-\eta$. Outside that neighborhood the probability of the empirical frequencies is at most $(n+1)^d e^{-n b}$ for some $b>0$. This follows from the same likelihood argument and the positive minimum of $\mathrm{KL}(\cdot\Vert p)$ on the closed complement (take any finite positive lower bound if the minimum is infinite). Fix $\gamma>0$. For all sufficiently small $\delta$ the threshold in~\eqref{eq:benchmark}, divided by $n$, is below $\mathcal I(p)-\eta$ for all
+Now let $0<\eta<\mathcal I(p)$. Then for $q$ in some neighborhood of $p$, $\mathcal I(q)>\mathcal I(p)-\eta$. Elsewhere, the probability of observing empirical frequencies $q$ is no greater than $(n+1)^d e^{-nb}$ for some $b>0$. This follows by considering the log-likelihood ratio, noting that $\mathrm{KL}(q\Vert p)$ is bounded away from $0$ over the closed set complementary to this neighborhood (or bounded below by any positive constant). Fix $\gamma>0$. For all sufficiently small $\delta$ the threshold in~\eqref{eq:benchmark}, divided by $n$, is below $\mathcal I(p)-\eta$ for all
 \[
  n\ge n_0=\left\lceil\frac{(1+\gamma)\log(1/\delta)}{\mathcal I(p)-\eta}\right\rceil,
 \]
-since $\log(n+1)/n$ decreases. Failure to stop by $n$ therefore requires leaving that neighborhood at $n$. Summing the tail gives $E_p T_{\rm cert}\le n_0+o(1)$. Let $\gamma,\eta$ decrease to zero.
+as $\log(n+1)/n$ is decreasing. Hence $T_{\rm cert}>n$ implies the empirical frequencies at time $n$ lie outside this neighborhood. Summing over $n>n_0$ gives $E_p T_{\rm cert}\le n_0+o(1)$. Let $\gamma$ and then $\eta$ tend to $0$.
 
-Each fine null law maps to a coarse null law. By the chain rule, its divergence from the data law, in the order $\mathrm{KL}(p_F\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The minimum is attained. With full support, equality requires a coarse minimizer and zero divergence in every conditional distribution. Conversely the specified lift has exactly the coarse divergence.
+Map each $w_F\in\mathcal N_F$ to its induced element of $\mathcal N_C$. By the chain rule, its divergence from the data law, in the order $\mathrm{KL}(p_F\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The infimum is achieved. If $p_F$ has full support, to achieve equality it must be the case that $w_C$ achieves the minimum and all the conditional distributions coincide with those of $p_F$. Conversely the specified lift has exactly the coarse divergence.
 \end{proof}
 
-In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\beta$, this added cost rules out the lift and the rate increases strictly. These statements concern optimal first-order performance. The computable rule below uses coordinate intervals, whose sampling cost can increase with the number of bands.
+In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\beta$, this added cost rules out the lift and the rate increases strictly. These are all properties of the optimal rate. The explicit procedure below tests whether coordinates lie in intervals, and so may require more observations as $d$ increases.
