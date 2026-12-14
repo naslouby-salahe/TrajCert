@@ -18,12 +18,12 @@ If the risk of the completion exceeds $\beta$, this is immediate from the defini
 \begin{gathered} \mathcal I(p)=\min_{w\in\mathcal N}\mathrm{KL}(p\Vert w),\\
  \mathrm{KL}(p\Vert w)=\sum_{i:p_i>0}p_i\log(p_i/w_i),\end{gathered}
 \]
-with the convention that a strictly positive numerator over zero is infinite. Taking an i.i.d. distribution with all symbols possible and with $\theta=\beta$, the quantity to be minimized is finite. Since the domain is compact and the objective function is lower semicontinuous, there is a minimizer, and $\mathcal I$ is lower semicontinuous. Its zero set is $\mathcal N$. Now stop at the smallest $n\ge1$ such that
+with the convention that a strictly positive numerator over zero is infinite. Taking $Y$ independent of a full-support $Z$ with $P(Y=1)=\beta$ gives a full-support null law and hence a finite objective. Since the domain is compact and the objective function is lower semicontinuous, there is a minimizer, and $\mathcal I$ is lower semicontinuous. Its zero set is $\mathcal N$. Now stop at the smallest $n\ge1$ such that
 \begin{equation}\label{eq:benchmark}
  n\mathcal I(\widehat p_n)\ge
  \log\{(n+1)^d n(n+1)/\delta\}.
 \end{equation}
-If $w\in\mathcal N$, any particular vector $v$ occurs with probability at most $\exp\{-n\,\mathrm{KL}(v\Vert w)\}$, since the probability of the observations under $w$ is no larger than that under $v$. There are no more than $(n+1)^d$ possible values of $v$, so summing first over these and then over $n$ gives total probability of stopping no greater than $\sum_{n\ge1}\delta/[n(n+1)]=\delta$. If $p$ is not in $\mathcal N$, the strong law of large numbers and lower semicontinuity imply that, with probability one, $\liminf_n\mathcal I(\widehat p_n)\ge\mathcal I(p)>0$, while the cut-off increases only as $\log n$.
+If $w\in\mathcal N$, any particular vector $v$ occurs with probability at most $\exp\{-n\,\mathrm{KL}(v\Vert w)\}$, since every sequence of type $v$ has this same likelihood ratio under $w$ relative to $v$, and the type has probability at most one under $v$. There are no more than $(n+1)^d$ possible values of $v$, so summing first over these and then over $n$ gives total probability of stopping no greater than $\sum_{n\ge1}\delta/[n(n+1)]=\delta$. If $p$ is not in $\mathcal N$, the strong law of large numbers and lower semicontinuity imply that, with probability one, $\liminf_n\mathcal I(\widehat p_n)\ge\mathcal I(p)>0$, while the cut-off increases only as $\log n$.
 \end{proof}
 
 The distinction at equality is important. A known population with upper endpoint $\beta$ meets the safety requirement. Samples from this population can be arbitrarily hard to tell apart from a population that violates it.
@@ -40,38 +40,43 @@ For nested records and a cap valid at the finer resolution, timing changes the p
 There will be no such change of power outside these limits.
 \end{corollary}
 \begin{proof}
-With an equal proportion at all resolutions (Section~\ref{sec:value}), all completions to coarser records would be admissible against the finer cap if timing were unknown. So applying Theorem~\ref{thm:limit} at each resolution, on the strictly increasing branch, $U_j<\beta$ holds exactly below $S_j(\beta-a)$ for a compatible budget, including at the support limit $\beta=a+c$. Each of these ranges includes $q$ and extends no further than $a+c$.
+Every coarse completion extends at the same information cost by splitting each coarse band in the same proportions for both labels (Section~\ref{sec:value}). Thus the fine cap alone imposes no further restriction on a rule observing only coarse records. Apply Theorem~\ref{thm:limit} at both resolutions. For $q<\beta\le a+c$, strict increase above the minimum gives $U_j<\beta$ exactly when $\rho<S_j(\beta-a)$ for compatible budgets. Fine compatibility requires $\rho\ge\tau_F$. The reverse weak inequality for the coarse record gives~\eqref{eq:window}. Both endpoints lie in $[q,a+c]$ when $0<c<1$, and coincide when $c=0$ or $1$.
 \end{proof}
 
 The open and closed intervals in~\eqref{eq:window} reflect the two cases of open and closed endpoints in Theorem~\ref{thm:frontier}. With two bands as in Section~\ref{sec:model}, taking $\beta=0.18$, the cap $0.08$ is greater than the minimum value for the finer record and greater than the frontier for endpoints, but less than the frontier for finer records. Hence some valid rules using two bands would have power one, while all valid rules using only endpoints would have power no greater than $\delta$. If the cap were $0.05$, it would be less than the minimum for the finer record, so the model would be incompatible.
 
 \subsection{The statistical value of finer records}
-As defined in~\eqref{eq:benchmark}, this quantity relates only to the amount of information available, not to the quality of any particular procedure. The underlying change-of-measure argument is standard in the theory of power-one tests, as in the preprints by Agrawal et al.\ and Ramdas discussed in Section~\ref{sec:related}. It is the structure of the resolution problem that dictates when refinement changes its information rate.
+The information rate $\mathcal I(p)$ in the proof of Theorem~\ref{thm:limit} measures separation from the observable null. It depends on the record design. The underlying change-of-measure argument is standard in the theory of power-one tests, as in the preprints by Agrawal et al.\ and Ramdas discussed in Section~\ref{sec:related}. It is the structure of the resolution problem that dictates when refinement changes its information rate.
 
 \begin{theorem}[Sampling cost and equality under refinement]\label{thm:cost}
 Let $p\notin\mathcal N$. Then all valid rules with power one against $p$ must satisfy
 \[
  E_p T_{\rm cert}\ \ge\ \frac{\log(1/\delta)}{\mathcal I(p)}.
 \]
-Applying $\delta\downarrow0$ with $p$ and the partition fixed, the left- and right-hand sides of~\eqref{eq:benchmark} have limiting ratio $1$. For nested partitions, $\mathcal I_F(p_F)\ge\mathcal I_C(p_C)$. If $p_F$ assigns positive mass to all bands, there will be equality if and only if at least one minimizing law under the coarse partition can be extended to $\mathcal N_F$, keeping the proportions of the fine bands, conditional on each observed coarse category and on the label.
+Let $T^*_\delta$ be the first crossing in~\eqref{eq:benchmark}. For fixed $p$, partition, $\rho$ and $\beta$,
+\[
+ \lim_{\delta\downarrow0}
+ \frac{E_p[T^*_\delta]}{\log(1/\delta)}=\frac{1}{\mathcal I(p)}.
+\]
+For nested partitions under the same cap, $\mathcal I_F(p_F)\ge\mathcal I_C(p_C)$. If $p_F$ has full observable support (every $a_k,b_k$ and $c$ strictly positive), equality holds exactly when some minimizing coarse law extends to $\mathcal N_F$ while preserving the conditional fine-category proportions of $p_F$ within every observed coarse category, including its label when resolved.
 \end{theorem}
 \begin{proof}
-There is nothing to prove if $E_p T_{\rm cert}=\infty$. So assume $w\in\mathcal N$ such that $\mathrm{KL}(p\Vert w)<\infty$. Let $A_n$ be the event $T_{\rm cert}\le n$, and $\mathrm{kl}$ the binary relative entropy. The stopped record includes the rule's randomization, whose law is common to both experiments. Whether sample $i$ is included for $i\le n$ is determined by earlier observations and these additional random draws. Conditional on inclusion, its expected log likelihood ratio under $p$ is the categorical divergence $\mathrm{KL}(p\Vert w)$. Summing and then applying the map sending the truncated history to $1\{A_n\}$, data processing gives,
+For the lower bound it suffices to consider $E_p T_{\rm cert}<\infty$. Fix $w\in\mathcal N$ such that $\mathrm{KL}(p\Vert w)<\infty$. Let $A_n$ be the event $T_{\rm cert}\le n$, and $\mathrm{kl}$ the binary relative entropy. The stopped record includes the rule's randomization, whose law is common to both experiments. Whether sample $i$ is included for $i\le n$ is determined by earlier observations and these additional random draws. Conditional on inclusion, its expected log likelihood ratio under $p$ is the categorical divergence $\mathrm{KL}(p\Vert w)$. Summing and then applying the map sending the truncated history to $1\{A_n\}$, data processing gives
 \[
 \begin{aligned}
  E_p(T_{\rm cert}\wedge n)\,\mathrm{KL}(p\Vert w)
  &\ge \mathrm{kl}\big(P_p(A_n)\Vert P_w(A_n)\big).
 \end{aligned}
 \]
-As $n\to\infty$, these approach $1$ and $\alpha\le\delta$ respectively, by power one and Theorem~\ref{thm:limit}. Taking limits using monotone convergence and lower semicontinuity, respectively, the left side is thus at least $\log(1/\alpha)$, and so at least $\log(1/\delta)$. Finally take the minimum over $w\in\mathcal N$.
+As $n\to\infty$, $P_p(A_n)$ and $P_w(A_n)$ approach $1$ and $\alpha\le\delta$ respectively, by power one and Theorem~\ref{thm:limit}. Taking limits using monotone convergence and lower semicontinuity, respectively, the left side is thus at least $\log(1/\alpha)$, and so at least $\log(1/\delta)$. Finally take the minimum over $w\in\mathcal N$.
 
-Now let $0<\eta<\mathcal I(p)$. Then for $q$ in some neighborhood of $p$, $\mathcal I(q)>\mathcal I(p)-\eta$. Elsewhere, the probability of observing empirical frequencies $q$ is no greater than $(n+1)^d e^{-nb}$ for some $b>0$. This follows by considering the log-likelihood ratio, noting that $\mathrm{KL}(q\Vert p)$ is bounded away from $0$ over the closed set complementary to this neighborhood (or bounded below by any positive constant). Fix $\gamma>0$. For all sufficiently small $\delta$ the threshold in~\eqref{eq:benchmark}, divided by $n$, is below $\mathcal I(p)-\eta$ for all
+For the matching upper bound, let $0<\eta<\mathcal I(p)$. Then for $q$ in some neighborhood of $p$, $\mathcal I(q)>\mathcal I(p)-\eta$. The probability that the empirical vector lies outside this neighborhood is no greater than $(n+1)^d e^{-nb}$ for some $b>0$. This follows by summing the type bounds above and noting that $\mathrm{KL}(q\Vert p)$ is bounded away from $0$ over the closed set complementary to this neighborhood (with any positive bound if the set is empty). Fix $\gamma>0$. For all sufficiently small $\delta$ the threshold in~\eqref{eq:benchmark}, divided by $n$, is below $\mathcal I(p)-\eta$ for all
 \[
  n\ge n_0=\left\lceil\frac{(1+\gamma)\log(1/\delta)}{\mathcal I(p)-\eta}\right\rceil,
 \]
-as $\log(n+1)/n$ is decreasing. Hence $T_{\rm cert}>n$ implies the empirical frequencies at time $n$ lie outside this neighborhood. Summing over $n>n_0$ gives $E_p T_{\rm cert}\le n_0+o(1)$. Let $\gamma$ and then $\eta$ tend to $0$.
+as $\log(n+1)/n$ is decreasing. Hence $T^*_\delta>n$ implies the empirical frequencies at time $n$ lie outside this neighborhood. Summing the exponentially small tail over $n\ge n_0$ gives $E_p[T^*_\delta]\le n_0+o(1)$. Divide by $\log(1/\delta)$ and take the upper limit as $\delta\downarrow0$. Let $\gamma$ and then $\eta$ tend to $0$.
 
 Map each $w_F\in\mathcal N_F$ to its induced element of $\mathcal N_C$. By the chain rule, its divergence from the data law, in the order $\mathrm{KL}(p_F\Vert w_F)$, equals the coarse divergence plus the $p_C$-weighted sum of conditional divergences. The infimum is achieved. If $p_F$ has full support, to achieve equality it must be the case that $w_C$ achieves the minimum and all the conditional distributions coincide with those of $p_F$. Conversely the specified lift has exactly the coarse divergence.
 \end{proof}
 
-In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\beta$, this added cost rules out the lift and the rate increases strictly. These are all properties of the optimal rate. The explicit procedure below tests whether coordinates lie in intervals, and so may require more observations as $d$ increases.
+In particular, if sub-band proportions agree for both labels in each coarse band, the lift adds no information about harm and the rates agree. With full support and informative timing, the lift retains the contrast. When every minimizing coarse law needs the entire budget to reach risk at least $\beta$, this added cost rules out the lift and the rate increases strictly. This optimality statement concerns the theoretical crossing rule alone. The coordinatewise procedure below may require more observations as $d$ increases.

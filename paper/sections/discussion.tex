@@ -1,32 +1,14 @@
 \section{Implications for reliable IoT security monitoring}\label{sec:end}
-Review practices differ between sites, so the same detector can call for different verification records. The certificate an auditor can obtain depends on which timing differences the record preserves and which information cap the site can justify.
-
-\begin{table*}[t]
-\caption{Quantities required to interpret a certificate for one monitoring population}\label{tab:audit}
-\centering
-\begin{tabular}{@{}lp{0.74\textwidth}@{}}
-\toprule
-Quantity & Operational meaning\\
-\midrule
-$Y,\theta$ & A specified error on a single decision, and its probability over all eligible cases.\\
-$T,H$ & Time from enrollment to verification, and the fixed horizon after which an enrolled case enters the mature sequence.\\
-$Z,K$ & One of $K$ closing bands, or an unresolved case, which stays in the denominator.\\
-$\rho,\tau$ & The assumed information cap, and the minimum value compatible with the observable law.\\
-$U$ & The largest population risk that remains possible if that law were known exactly.\\
-$\overline V_n$ & A conservative upper bound that accounts for sampling and numerical uncertainty.\\
-$\beta,\delta$ & The risk limit, and the tolerated probability of ever issuing a false certificate under the stated assumptions.\\
-\bottomrule
-\end{tabular}
-\end{table*}
+Sites sharing a detector may need different verification records and different information caps to support the same reliability claim.
 
 \subsection{What an auditor can decide}
-Table~\ref{tab:audit} relates the audit design to the decision. The population, detector version, operating threshold, reference protocol and deadline should be fixed before monitoring begins. The risk limit $\beta$ applies to the resulting decisions and should not be confused with the score threshold that triggers an alert. Choose $\delta$ to limit the total probability of ever issuing a false certificate during this audit.
+Before monitoring, fix the population, detector version, operating threshold, reference protocol and deadline (Table~\ref{tab:audit}). The score threshold triggers individual alerts. The risk limit $\beta$ applies to the resulting population of decisions, and $\delta$ controls the probability of ever falsely certifying compliance during the audit.
 
-For each monitoring decision, the number of observed errors and open cases should be reported, together with the compatibility diagnostic and the upper enclosure alongside the risk limit. A reviewer can then trace any certificate to an explicit comparison, and can distinguish a failed assumption from insufficient evidence. This is enough to explain the population decision. Explaining which features triggered an individual alert requires a separate analysis of the detector.
+For each decision, report resolved counts by band and outcome, the unresolved count, the cap and its justification, and the compatibility diagnostic. The population endpoint $U$ is the maximum risk at a given compatible law. Compare the conservative enclosure $\overline V_n$ across plausible laws with the risk limit. This comparison explains the population decision and distinguishes detected incompatibility from an inconclusive bound. Explaining an individual alert requires separate analysis of the detector.
 
-The support and direct checks should be run before an expensive search. If the upper enclosure still exceeds the limit, certification is withheld. The fixed inputs in Section~\ref{sec:fixed} establish complementary decisions, with no general ordering of runtime or sequential power between them.
+For a fixed limit, the support and direct checks should be run before an expensive search. If the upper enclosure still exceeds the limit, certification is withheld. The fixed inputs in Section~\ref{sec:fixed} establish complementary decisions, with no general ordering of runtime or sequential power between them.
 
-Extending the deadline postpones each observation and may reveal more outcomes. Recording finer times at the same deadline leaves exactly the same cases open, so its value comes only from differences among the cases already closed. If the upper risk exceeds the limit even with the population law known, collecting more of the same records cannot overcome that ambiguity. A finite audit that is inconclusive cannot, on its own, establish that diagnosis.
+A longer deadline may reveal more outcomes but delays each observation. Finer bands preserve the deadline and the unresolved cases. If the population upper risk still exceeds the limit, more records of the same kind cannot eliminate that ambiguity. This is identification uncertainty. In a finite audit, sampling uncertainty about the observable law and computational uncertainty from a loose enclosure can each prevent certification even when the population endpoint lies strictly below the limit.
 
 \subsection{Choosing a defensible range}
 Consider a separate, past audit in which follow-up eventually established outcomes even for cases still open at $H$. Reconstruct the finest proposed record for that audit at the deadline. Let $\tau_{\rm ref},r_{\rm ref},q_{\rm ref},c_{\rm ref}$ denote the corresponding quantities for that cohort, with $0<c_{\rm ref}<1$. If a plausible harm rate $v$ is assumed among its open cases, the corresponding information cost is
@@ -46,18 +28,20 @@ Compare the proposed range with the compatibility floor and the safety frontier.
 Keeping the finest available time stamp preserves the option of merging bands. For a common cap valid at that resolution, Theorem~\ref{thm:cost} shows that free recording cannot increase the optimal first-order sample cost. In the matched control, estimating additional cell probabilities reduced the power of the coordinatewise procedure without changing the population bound. Historical reviews can therefore guide the choice of bands, by showing where resolved error rates differ and whether the proposed budgets intersect the decision window. Fresh cases should be reserved for monitoring, or selection across partitions accounted for.
 
 \subsection{Local assurance after collaborative training}
-A participant in a federated malware detection system could audit its current deployment over a fixed period, during a stable monitoring epoch. Other participants might use the same classifier yet differ in access to device logs, referral practices or the cases selected for review. The substitution control preserves local endpoint probabilities and still introduces errors. Agreement on those probabilities alone is therefore a poor basis for borrowing a timing profile. The failures of local bounds under inadequate budgets also show that retaining local data cannot substitute for justifying the cap.
+Sites in a federated malware detection system can audit a shared classifier locally during a stable epoch. Access to logs, referral practices and case selection can differ. The substitution control preserves local endpoint probabilities and still introduces errors. Agreement on those probabilities alone is therefore a poor basis for borrowing a timing profile. The failures of local bounds under inadequate budgets also show that retaining local data cannot substitute for justifying the cap.
 
-A certificate for one participant applies only to its specified population. A claim about a weighted mixture would depend on a defined target and on evidence appropriate to that mixture. Simultaneous claims for all participants would require joint error control. The single-stream guarantee gives no control over errors from dependence between clients, adaptive client selection or repeated unadjusted decisions across model updates. The evidence here consists of synthetic population contrasts and retrospective reviews, and no results from live federated monitoring are available.
+A local certificate applies only to its specified population. A weighted mixture needs its own target definition and supporting evidence. Simultaneous claims require joint error control across sites and monitoring epochs. Dependence, adaptive client selection and model updates can invalidate a naive extension of the single-stream guarantee. Live federated monitoring remains untested.
 
-Drift can violate the guarantee in two ways. First, if the observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Second, even with stable observed frequencies, a change in the hidden harm rate can move the true risk outside the assumed interval. A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. Such data would give direct guidance on the relevant range of sensitivities.
+Drift can violate the guarantee in two ways. First, if the observed category probabilities change, the next likelihood ratio factor need no longer have conditional expectation one at the original law. Second, even with stable observed frequencies, a change in the hidden harm rate can violate the cap and move the true risk outside the assumed interval. A prospective evaluation would need to establish label quality, document changes in the resolution process and follow a representative sample of open cases through independent adjudication. Such data would give direct guidance on the relevant range of sensitivities.
 
 Reliable ascertainment is essential, because manipulated times, poisoned records and incorrect verdicts can invalidate the premises.
 
 \section{Conclusion}\label{sec:conclusion}
 For an intrusion detector under audit, the timing of verified errors can determine whether a risk limit can be certified. Under a common valid information cap, an observable shift in the information profile locates the thresholds for which finer records make eventual certification attainable. For a known population, equality at the risk limit suffices, whereas sequential certification with power one requires a strict margin. The least favourable observable law determines when refinement also reduces the optimal first-order sampling cost.
 
-In the strong-contrast simulation, two bands crossed the sequential boundary. The matched control shows the finite-sample cost of estimating additional categories when there is no timing contrast. In HITL-IoT, restoring the masked labels revealed the sensitivity of the reviewed cohort's risk to a small change in the cap. Operational certification would require a stable observation process, a justified information cap, correctly ascertained outcomes for resolved cases and conservative numerical enclosures. Sites sharing detection models therefore have reason to retain review times and to seek independent follow-up of open cases in the population for which assurance is needed.
+At a 7\% limit in the strong-contrast simulation, two bands certified 100 of 100 streams by 50,000 observations and endpoint records certified none. The matched control shows the finite-sample cost of extra categories without timing information. The retrospective HITL-IoT replay, using deliberation time as a delay proxy, illustrates how a small change in the information budget affects bounds on disagreement in a selected cohort.
+
+Time-uniform operational assurance requires representative enrollment, a stable observation law, a justified cap, correctly ascertained resolved outcomes and conservative numerical enclosures. The direct checks can settle a threshold without a full search. For sites sharing a collaboratively trained malware detector, local verification records determine which reliability claims the evidence can support. Retaining closure times can make assurance attainable without changing the detector or obtaining another label by the deadline.
 
 \section*{Statements and Declarations}
 \subsection*{Funding}
@@ -69,5 +53,11 @@ The authors declare no competing interests.
 \subsection*{Author contributions}
 All authors contributed to the conceptualization and development of the study. Salaheddine Naslouby led the methodological development, mathematical analysis, experimental evaluation, and manuscript preparation. Mohamed Lachgar and Hamid Hrimech contributed to the scientific development, methodological discussion, interpretation of the results, and manuscript revision.
 
-\subsection*{Code and data availability}
-\url{https://github.com/naslouby-salahe/TrajCert}
+\subsection*{Data availability}
+The HITL-IoT deposit~\cite{Wakili2025} provides the source CSV separately under CC BY 4.0. The replay masks and restores supplied outcomes. Synthetic specifications and reported result tables are in \texttt{configs} and \texttt{results} at revision \texttt{ce8d86d} of the repository below. The reproducibility report identifies \texttt{eeb5afa} for the main campaign. This record does not establish a producing commit for every subsequent calculation.
+
+\subsection*{Code availability}
+The implementation is in \texttt{src} at \texttt{ce8d86d}. The fixed-count and information-rate scripts are in \texttt{paper/scripts} on the \texttt{paper} branch at \texttt{2864f90} of \url{https://github.com/naslouby-salahe/TrajCert}.
+
+\subsection*{Use of artificial intelligence}
+OpenAI Codex assisted with literature searches, manuscript drafting and restructuring, mathematical review, numerical evidence checks and typesetting. Phrasly was used to redraft passages during an earlier revision.
