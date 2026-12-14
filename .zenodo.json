@@ -1,0 +1,39 @@
+{
+  "title": "TrajCert: Sequential Risk Certification for IoT Intrusion Detection under Informative Missingness",
+  "upload_type": "software",
+  "description": "When verification depends on the outcome, reviewed cases can understate an intrusion detector's population error rate. TrajCert compares records of whether cases closed by a deadline with records that also retain closure times. Under an externally justified bound on mutual information between outcomes and resolution records, the software computes sharp population risk bounds and monitors risk over time. The repository includes synthetic experiment configurations, solver comparisons, coverage and certification results, and summary figures. An optional diagnostic replay uses externally supplied HITL-IoT data.",
+  "creators": [
+    {
+      "name": "Naslouby, Salaheddine",
+      "affiliation": "LAMSAD Laboratory, National School of Applied Sciences (ENSA), Hassan First University, Avenue de l'Université, B.P. 218, Berrechid, Morocco",
+      "orcid": "0009-0002-7295-7816"
+    },
+    {
+      "name": "Lachgar, Mohamed",
+      "affiliation": "L2IS Laboratory, Higher Normal School (ENS), Cadi Ayyad University, Hay Hassani, Route d'Essaouira, 40000 Marrakech, Morocco",
+      "orcid": "0000-0002-6155-3309"
+    },
+    {
+      "name": "Hrimech, Hamid",
+      "affiliation": "LAMSAD Laboratory, National School of Applied Sciences (ENSA), Hassan First University, Avenue de l'Université, B.P. 218, Berrechid, Morocco",
+      "orcid": "0000-0002-3980-1214"
+    }
+  ],
+  "keywords": [
+    "IoT intrusion detection",
+    "Reliability assurance",
+    "Risk certification",
+    "Delayed verification",
+    "Informative missingness",
+    "Sequential inference",
+    "Partial identification"
+  ],
+  "license": "apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/naslouby-salahe/TrajCert",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
