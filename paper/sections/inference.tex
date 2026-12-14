@@ -4,7 +4,7 @@ Applying the benchmark in~\eqref{eq:benchmark} would require minimizing divergen
 \subsection{Monitoring a fixed cohort process}
 All quantities describing the source population, time horizon, partition and method of assigning labels are fixed in advance. Order the cases according to their date of entry into the system, and add each case to the sequence when it reaches maturity, including cases still unresolved at the horizon. It is further assumed that, conditional on past observations, each next observation has law $p$; independent sampling under a fixed full law is sufficient. Assume a common target risk and a valid cap for that law. Ordering by time of completion would generally induce another sampling distribution. Bursty traffic, correlation within devices, detector updates or changes in referral practice can violate the conditional law. Thus the distribution should be checked at the start of each new period, and an appropriate share of the total error tolerance allocated.
 
-Write $d=2K+1$. For $n\ge 1$, let $s$ denote the number of cases falling into one of the categories, and $\mathrm B$ the beta function. Then, for any candidate value $x$, use Jeffreys’ prior in the beta--binomial mixture likelihood ratio~\cite{howard2021}
+Write $d=2K+1$. For $n\ge 1$, let $s$ denote the number of cases falling into one of the categories, and $\mathrm B$ the beta function. Then, for any candidate value $x$, use the beta--binomial mixture likelihood ratio~\cite{howard2021} with Jeffreys’ prior
 \begin{equation}\label{eq:mix}
  M_n(x)=
  \frac{\mathrm B(s+1/2,n-s+1/2)}
