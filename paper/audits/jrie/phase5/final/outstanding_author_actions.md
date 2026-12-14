@@ -1,0 +1,6 @@
+# Before submission
+1. Obtain final approval from all three authors, including explicit confirmation from both supervisors of their stated contributions. Confirm author order, correspondence, institutional addresses and email access, ORCID ownership, originality, exclusive submission and any institutional approvals.
+2. Confirm funding and competing interests, including any journal role. Enter the approved contributions and interests in the JRIE interface. The manuscript alone does not populate these fields.
+3. Establish whether the reused human review records, expertise and timing data require an institutional determination, ethics statement, consent documentation or additional privacy safeguards. Confirm permissions and attribution for the actual reuse. Insert only verified statements. The public data license by itself cannot determine these issues.
+4. Check the generative assistance statement against the complete preparation history, add any material missing uses and accept responsibility for the final text, calculations and references.
+5. Confirm the described data and code access given incomplete historical logs. If authentic per-setting records exist outside the project, identify them before making any stronger provenance claim. No public release is presumed. Check applicable funder and institutional access mandates when choosing a publication route.

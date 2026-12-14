@@ -1,0 +1,38 @@
+claim_ids,current_location,evidence_level,verification_method,disposition
+N0001–N0014,§§3–5 running example,identified inputs,entropy arithmetic and ordering of floors and frontiers,retain
+N0015–N0017,Remark 4.3,illustrative odds model,terminal masses and odds arithmetic,retain
+N0018–N0019,§1,Yang article,text check of investigation paragraph,retain context
+N0020–N0089,Table A1 and §§7.1–7.5,prepared law inventories and configuration,all 70 parameter cells against both sources,retain
+N0090–N0142,§7.1 and Fig. 3 and §A.1,grid records,filter by K and actual joint information using terminal masses,retain invalid-cap counterexample
+N0143–N0151,§7.2 and §A.1,design and source,compare archived config and stream namespace,retain
+N0152–N0261,§7.2 and Fig. 4 and abstract,main power records,cumulative certificates by look and exact binomial tail arithmetic,retain scenario-specific claims
+N0262–N0352,Table A2,main power records,all final counts schedules omissions and budgets vs configuration,retain
+N0353–N0364,§7.2 and abstract,power summary,upper risks by law and arithmetic on unrounded values,keep change as bound reduction
+N0365–N0372,§A.1,power summary,valid subset then upper and two-sided CP criterion,scope zero false certificates to TrajCert
+N0373–N0378,§7.2 and §A.1,comparator summaries and checkpoints,check cumulative counts and look schedule,distinguish violated ignorability from unadjusted fixed-time limits
+N0379–N0419,§1 and §7.4 and abstract and §8.2,HITL-IoT raw CSV README and replay output,recount labels and compute containment with recorded tolerance,keep reviewed denominator and count discrepancy
+N0420–N0436,§7.5 and §8.4,foreign information control records,cycle threshold compatibility and incremental errors from 280 local cases,keep different denominators
+N0437–N0472,§A.2,stress summary and batches,7 individual exact binomial upper tails and failure attribution,retain
+N0473–N0488,§A.3 and §6,validation summaries and configuration,check maxima counts tolerances and deterministic history rows,scope assurance to tested cases
+N0489–N0508,§A.3,scaling summary and execution-8334da,convert milliseconds and inspect measured components and CPU restriction,retain batch timing only
+N0509–N0510,§A.3,historical summary only,8c25990 report L57,retain with qualification
+N0511–N0515,§A.3,projection test source,verify grid candidates gap and node cap,protocol only
+N0516–N0517,§A.3 removed,no original pairs,check for absent gap extremes,do not reinstate
+N0518–N0525,§7.3,historical summary only,8c25990 report L17 and inclusion-exclusion,aggregate only
+N0526–N0535,§7.3,fixed-count script,static protocol inspection,no run-level claim
+N0536,§7.3,analytic bracket,see finalization/seven_gaps.md,retain at five decimal places
+N0537,§7.3 removed,missing symmetric search output,check for absent upper risk and stop reason,do not reinstate
+N0538–N0539,§7.3 removed,missing per-setting identities,manual attribution review,aggregate only
+N0540,§7.3,analytic guard proof,see finalization/seven_gaps.md,retain applicability
+N0541–N0551,§7.2,historical summary only,6a47fb8 report L38 and quotient approximation,qualify estimates and distinguish from observed times
+N0552,§7.2,analytic and observable endpoint,endpoint upper exceeds threshold and hence belongs to null,retain zero
+N0553–N0555,§7.2,rate script,static inspection of grid and solver tolerance,retain protocol
+N0556,§7.2,historical summary only,6a47fb8 report L38 and source,grid minimizer only
+N0557–N0561,§A.3,analytic cutoff,compare binary divergence and feasible null cross entropy,exclude upper tail only
+N0562,§6.3 and §7.3,symmetric illustrative inputs,zero-cap independence arithmetic,retain
+P5N01,§7.2,main power summary N0353 and N0355,100 times one minus U2 divided by U1 gives 25.73293 percent,relative reduction in upper bound only
+P5N02,§7.4,pooled eight-band 15 s replay and reviewed counts,100 times one minus 0.02342007434944238 divided by 0.027280727486066296 gives 14.15158 percent,about 14 percent
+P5N03,§7.5,foreign control N0428–N0434,3/218 and 60/237 give 1.38 and 25.32 percent,different compatible subsets
+P5N04,§7.2 and §A.1,main batches under outputs/experiments/anytime-certification-power/checkpoints,32 times 100 gives 3200 evaluations with 91 exclusions including 46 empty intersections,avoid counting independent histories across conditions
+P5N05,§A.2,stress batches under outputs/experiments/anytime-coverage-stress/checkpoints,7 times 500 gives 3500 evaluations with two empties at independent index 212 and high unresolvedness 352,do not infer perfect coverage
+P5N06,§7.2,6a47fb8 report L38,0.01035/0.00083 and 0.01536/0.00083 give 12.47 and 18.51 from displayed estimates,information ratios only

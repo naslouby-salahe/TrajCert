@@ -1,0 +1,14 @@
+{
+  "branch": "paper",
+  "head": "2864f90aecc4c349e759829a44b01d2a1ab1fb4d",
+  "snapshot": "git HEAD clean, see manuscript.sha256",
+  "pages": 26,
+  "figures": 4,
+  "tables": 4,
+  "references": 38,
+  "keywords": 6,
+  "texcount_sum": 13100,
+  "abstract": 248,
+  "warnings": [],
+  "underfull": 72
+}

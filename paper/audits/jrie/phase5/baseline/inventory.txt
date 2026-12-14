@@ -1,0 +1,81 @@
+main.tex:28:\keywords{IoT intrusion detection, Reliability assurance, Risk certification, Delayed verification, Informative missingness, Sequential inference}
+main.tex:31:\section{Introduction}
+sections/appendix.tex:1:\section{Study design and numerical diagnostics}\label{sec:diagnostics}
+sections/appendix.tex:3:\subsection{Population and stream designs}\label{sec:designs}
+sections/appendix.tex:7:\begin{table*}[!tb]
+sections/appendix.tex:8:\caption{Synthetic laws by ID. Rows 1--6 form the decision grid. The risk $\theta$, non-resolution probabilities $\pi_\ell$ and timing slopes $\lambda_\ell$ all refer to the generating population. The last four laws extend the numerical and comparator checks}\label{tab:laws}
+sections/appendix.tex:36:\begin{table*}[!tb]
+sections/appendix.tex:37:\caption{Number of streams ever certified through the final look, out of 100 per entry. A dash marks a partition that was not tested. Looks are given in thousands of matured cases, with $*$ denoting increments of 250 up to 2,000 and of 500 thereafter up to 10,000}\label{tab:powerall}
+sections/appendix.tex:67:\subsection{Short-stream stress tests}
+sections/appendix.tex:73:\subsection{Accuracy and computational cost}\label{sec:costcheck}
+sections/discussion.tex:1:\section{Implications for reliable IoT security monitoring}\label{sec:end}
+sections/discussion.tex:4:\begin{table*}[t]
+sections/discussion.tex:5:\caption{Quantities required to interpret a certificate for one monitoring population}\label{tab:audit}
+sections/discussion.tex:22:\subsection{What an auditor can decide}
+sections/discussion.tex:31:\subsection{Choosing a defensible range}
+sections/discussion.tex:34:\begin{aligned}
+sections/discussion.tex:45:\subsection{Recording and analysing review times}
+sections/discussion.tex:48:\subsection{Local assurance after collaborative training}
+sections/discussion.tex:57:\section{Conclusion}\label{sec:conclusion}
+sections/discussion.tex:62:\section*{Statements and Declarations}
+sections/discussion.tex:63:\subsection*{Funding}
+sections/discussion.tex:66:\subsection*{Competing interests}
+sections/discussion.tex:69:\subsection*{Author contributions}
+sections/discussion.tex:72:\subsection*{Code and data availability}
+sections/identification.tex:1:\section{What the observed record identifies}\label{sec:model}
+sections/identification.tex:12:\subsection{The information restriction}
+sections/identification.tex:19:\begin{equation}\label{eq:profile}
+sections/identification.tex:23:\begin{equation}\label{eq:split}
+sections/identification.tex:24: \begin{aligned}S_p(u)&=\tau+J(u),\\
+sections/identification.tex:29:\begin{theorem}[Sharp interval]\label{thm:sharp}
+sections/identification.tex:49:\section{Exactly when timing changes a decision}\label{sec:value}
+sections/identification.tex:54:\begin{proposition}[Translation and strict gain]\label{prop:gain}
+sections/identification.tex:67:\begin{theorem}[Safety frontier]\label{thm:frontier}
+sections/identification.tex:69:\begin{equation}\label{eq:front}
+sections/identification.tex:86:\begin{remark}[Band-specific and endpoint odds restrictions]
+sections/inference.tex:1:\section{Sequential risk certification}\label{sec:seq}
+sections/inference.tex:4:\subsection{Monitoring a fixed cohort process}
+sections/inference.tex:8:\begin{equation}\label{eq:mix}
+sections/inference.tex:20:\begin{theorem}[Time-uniform projection]\label{thm:seq}
+sections/inference.tex:34:\subsection{An enclosure that survives early termination}
+sections/inference.tex:36:\begin{equation}\label{eq:box}
+sections/inference.tex:41:\begin{proposition}[Search invariant]\label{prop:search}
+sections/inference.tex:54:\subsection{Reading a monitoring decision}
+sections/inference.tex:56:\begin{figure*}[t]
+sections/inference.tex:74:\caption{Monitoring after a successful calculation. The gate requires enough mature and resolved cases. The lower bounds $\underline\tau$ on the compatibility floor and $\underline q$ on the resolved harm rate test the cap $\rho$ and risk limit $\beta$ with guard $g$. The first excess rules out the model, the second rules out certification for compatible laws. Failing this, the upper risk enclosure $\overline V_n$ determines whether certification can be declared or further cases awaited}\label{fig:states}
+sections/introduction.tex:3:\begin{figure*}[t]
+sections/introduction.tex:20:\caption{Two sources of uncertainty. Each observable law compatible with the cap contributes a risk interval. The union of all corresponding intervals is bounded by a single upper bound at each monitoring time}\label{fig:framework}
+sections/limits.tex:1:\section{What any monitoring rule can achieve}\label{sec:limits}
+sections/limits.tex:9:\subsection{The boundary between information and sample size}
+sections/limits.tex:12:\begin{theorem}[Certification boundary]\label{thm:limit}
+sections/limits.tex:22:\begin{equation}\label{eq:benchmark}
+sections/limits.tex:31:\begin{corollary}[When timing makes power one possible]\label{cor:switch}
+sections/limits.tex:36:\begin{equation}\label{eq:window}
+sections/limits.tex:48:\subsection{The statistical value of finer records}
+sections/limits.tex:51:\begin{theorem}[Sampling cost and equality under refinement]\label{thm:cost}
+sections/limits.tex:61:\begin{aligned}
+sections/related_work.tex:1:\section{Related work}\label{sec:related}
+sections/related_work.tex:4:\subsection{Trust in a prediction and assurance about a population}
+sections/related_work.tex:9:\subsection{Detection and verification in distributed systems}
+sections/related_work.tex:14:\subsection{Evidence after deployment}
+sections/related_work.tex:19:\subsection{Verification patterns and missing outcomes}
+sections/related_work.tex:28:\subsection{Information restrictions and their interpretation}
+sections/related_work.tex:33:\subsection{Repeated inference with delayed observations}
+sections/results.tex:1:\section{Evaluation of timing-aware risk certification}\label{sec:experiments}
+sections/results.tex:5:\subsection{Sensitivity in synthetic populations}
+sections/results.tex:16:\begin{figure*}[tbp]
+sections/results.tex:19:\caption{Sensitivity to the information budget in the population with late resolution of harm. (a) Minimum information is marked by squares. The solid curve uses one band and the dashed curve eight. The right-hand intersections with $\rho=0.05$ give the sharp upper risks (filled circles). (b) Each curve begins at its compatibility floor (square). Open circles indicate the maximum information allowed if $\beta=0.06$ is to be certified. Filled circles in (b) mark the same risks as in (a)}\label{fig:sensitivity}
+sections/results.tex:26:\subsection{Sequential certification in simulated streams}\label{sec:streams}
+sections/results.tex:32:\begin{figure*}[tbp]
+sections/results.tex:35:\caption{Proportion of 100 simulated sequences certified by selected looks at $\rho=0.08$. Whiskers are pointwise exact binomial 95\% intervals. Panels (a) and (b) share the same endpoint law at $\beta=0.09$. The label “Null” in (b) denotes the matched control without timing contrast and should not be confused with the composite testing null. In (c) the threshold $\beta=0.07$ falls below the endpoint upper risk, and the first look occurs at 10,000 observations. Circles, squares, triangles and diamonds denote one, two, four and eight bands, with small offsets at each look to avoid overlap}\label{fig:power}
+sections/results.tex:52:\subsection{What can be decided without a search?}\label{sec:fixed}
+sections/results.tex:65:\subsection{Retrospective verification in HITL-IoT}\label{sec:replay}
+sections/results.tex:69:\begin{table*}[tb]
+sections/results.tex:70:\caption{Reviewed cohort divided into eight equal time bands. At the compatibility floor $\tau$ the interval reduces to the resolved disagreement rate. The last column gives the sharp interval at the empirical information of the labelled cohort. Both information columns are in nats}\label{tab:replay}
+sections/results.tex:91:\subsection{Can another population supply the timing evidence?}\label{sec:local}
+sections/threshold.tex:1:\subsection{A direct certificate at a chosen threshold}\label{sec:direct}
+sections/threshold.tex:3:\begin{equation}\label{eq:rate}
+sections/threshold.tex:12:\begin{proposition}[Two linear-time checks]\label{prop:direct}
+sections/threshold.tex:18:\begin{align*}
+sections/threshold.tex:20: &+\sum_k\left[\begin{aligned}&
+sections/threshold.tex:39:\begin{proposition}[Eventual certification on coverage]\label{prop:eventual}
