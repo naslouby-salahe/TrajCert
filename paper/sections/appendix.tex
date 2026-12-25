@@ -76,13 +76,13 @@ For the strong contrast in Section~\ref{sec:streams}, restricting the risk searc
 \[
  \mathrm{KL}(p\Vert w)\ge\mathrm{kl}(0.784\Vert 0.40)>0.306 .
 \]
-For comparison, keep the marginal distribution of $Z$ and take an independent Bernoulli outcome with mean $\beta$. This feasible null law has observable divergence
+As a benchmark, consider $Z$ with the same marginal distribution, and an independent Bernoulli outcome of mean $\beta$. The observable divergence from this, which is a feasible null law, is
 \[
  -0.014\log\beta-0.784\log(1-\beta)-D_p<0.108
 \]
-for both thresholds, since the resolved harm mass is $0.014$ and the resolved entropy sum $D_p$ is nonnegative. This excludes the omitted region at every resolution. Within the grid range, any exactly feasible objective value would bound the minimum from above. The floating-point search establishes neither exact feasibility nor global optimality, so the numerical quotients remain estimates.
+for either value of the threshold. The coefficient $0.014$ is the resolved harm mass, and the resolved entropy sum $D_p$ is nonnegative. So the minimum cannot lie in the omitted region at any resolution. Over the range searched, any exactly feasible value of the objective function would be an upper bound on the true minimum. No claim is made that any of the values found are exactly feasible, or that the true minimum has been found, so the numerical quotients remain estimates.
 
-A separate population solver computed the joint mutual information to 100 digits of precision, minimized it by golden section search, and bracketed each of the two boundaries to width $10^{-14}$, requiring equality to within $10^{-12}$ at the minimum. For each of the 14 laws, four partitions and five offsets (280 in total), the two solvers agreed on the states, and absolute upper-risk differences were below $4.62\times10^{-13}$. All 54 nesting checks and 18 strict-gain checks also agreed with the theoretical criteria. These tests concern only the scalar population calculation. In addition, thirty hand cases checked the sequential decision logic.
+A separate population solver calculated the joint mutual information to 100 digits of precision. Using golden section minimization, each of the two boundaries was located to within $10^{-14}$, with equality required to within $10^{-12}$ at the minimum. For all 14 laws, four partitions and five offsets (280 combinations), the same states were identified by both solvers, with absolute differences in upper risk below $4.62\times10^{-13}$. All 54 tests for nesting, and 18 for strict gain, were satisfied. These tests relate only to the scalar population calculation. A further thirty hand cases checked the sequential decision logic.
 
 The historical verification report records the following checks. For all 120 count vectors, the raw confidence limits matched independent arbitrary-precision bisection to bit precision. Six projections (one- and two-band) were compared with the existence of feasible risks over a $21\times21$ grid in $(a,b)$, with local refinement around up to eight solutions. The search targeted a gap of $0.005$ with a limit of 400 nodes. The gap between an upper enclosure and the largest feasible risk found includes any shortfall of the feasible search. It is neither a measure of the exact optimization error nor a uniform guarantee.
 
